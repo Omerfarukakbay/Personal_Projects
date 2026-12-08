@@ -87,6 +87,8 @@ Team of six · Academic supervisor: Dr. Vakur B. Ertürk · Industry mentor: Aks
 
 Professional certifications and course completions.
 
+- **Neural Networks and Deep Learning** — DeepLearning.AI / Coursera (Andrew Ng), May 2026 · [certificate](./Certificates/Coursera_Neural_Networks_and_Deep_Learning.pdf) · [verify](https://coursera.org/verify/PCI9DZ29BQ23)
+
 ---
 
 ## 🧰 Tech
