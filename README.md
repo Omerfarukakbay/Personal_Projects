@@ -83,6 +83,14 @@ Team of six · Academic supervisor: Dr. Vakur B. Ertürk · Industry mentor: Aks
 |---|---|
 | [Wideband Amplifier with AGC](./Electronics/Wideband%20Amplifier) | 200 kHz – 2 MHz amplifier with automatic gain control. LTSpice simulation → DipTrace schematic & PCB → fabrication → bench validation. Stable 1 V peak output at < 100 mA. [Demo video](https://youtu.be/c0oU9KI2KH8) |
 
+### 🤝 [Vibe Coding](./Vibe%20Coding)
+
+Projects built together with an AI assistant (Claude).
+
+| Project | What it covers |
+|---|---|
+| [Motor Control HIL on Basys 3 and Tiva C](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C) | Hardware-in-the-loop motor test bench: the FPGA simulates a DC motor in 1 µs steps, the Tiva C controls it in bare-metal C — bit-exact against simulation, fault injection, live dashboard, [video](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C/video/motor_hil.mp4) |
+
 ### 📜 [Certificates](./Certificates)
 
 Professional certifications and course completions.

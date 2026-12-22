@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Motor HIL</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+:root{color-scheme:dark;--bg:#111;--card:#191919;--grid:#2b2b2b;--t1:#efefef;--t2:#9c9c9c;--s1:#338ced;--s2:#e76624;--good:#0aac23;--crit:#dc3c3d;--warn:#fbb315}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t1);font:15px/1.4 system-ui,"Ubuntu",sans-serif;padding:18px;max-width:1280px;margin:auto}
+h1{font-size:20px;margin:0 0 2px}p{margin:0 0 14px;color:var(--t2)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
+.tile,.card{background:var(--card);border-radius:10px;padding:10px 14px}.tile b{display:block;font-size:22px;font-weight:600}.tile span,.card h2{color:var(--t2);font-size:13px;font-weight:400;margin:0}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;background:var(--t2)}
+.main{display:grid;grid-template-columns:1fr 270px;gap:12px}@media(max-width:800px){.main{grid-template-columns:1fr}}
+canvas{width:100%;height:148px;display:block}.card{margin-bottom:10px}.key{float:right;font-size:13px;color:var(--t2)}.key i{display:inline-block;width:16px;height:0;border-top:2px solid;vertical-align:middle;margin:0 5px 0 12px}
+label{display:block;margin:4px 0 12px}input[type=range]{width:100%;accent-color:var(--s1)}output{float:right}
+button{width:100%;margin:0 0 8px;padding:9px;border-radius:8px;border:1px solid #444;background:#242424;color:var(--t1);font:inherit;cursor:pointer;text-align:left}button:hover{background:#303030}button.go{background:var(--s1);border-color:var(--s1);color:#fff}
+</style></head><body>
+<h1>Motor hardware-in-the-loop</h1><p id="src">Connecting…</p>
+<div class="tiles"><div class="tile"><span>Controller</span><b><i class="dot" id="dot"></i><t id="state">–</t></b></div>
+<div class="tile"><span>Diagnosis</span><b id="fault">–</b></div><div class="tile"><span>Motor speed</span><b id="rpm">–</b></div>
+<div class="tile"><span>Control periods run</span><b id="tick">–</b></div><div class="tile"><span>Differences to simulated twin</span><b id="mis">–</b></div></div>
+<div class="main"><div>
+<div class="card"><h2>Speed (rad/s)<span class="key"><i style="border-color:var(--s1)"></i>motor<i style="border-color:var(--t2);border-top-style:dashed"></i>reference</span></h2><canvas id="c0"></canvas></div>
+<div class="card"><h2>Current (A)<span class="key"><i style="border-color:var(--s2)"></i>motor<i style="border-color:var(--t2);border-top-style:dashed"></i>reference</span></h2><canvas id="c1"></canvas></div>
+<div class="card"><h2>PWM duty (%)</h2><canvas id="c2"></canvas></div></div>
+<div><div class="card"><label>Target speed <output id="to">150 rad/s</output><input id="target" type="range" min="-400" max="400" step="10" value="150"></label>
+<label><span title="Pulls backwards all the time, like a hanging weight. 1 A equals 0.05 Nm.">Load, like a hanging weight</span> <output id="lo">0 A</output><input id="load" type="range" min="-8" max="8" step="0.5" value="0"></label></div>
+<div class="card"><h2 style="margin-bottom:8px">Break something</h2><button data-c="fault" data-v="enc_freeze">Cut the encoder cable</button><button data-c="fault" data-v="enc_a">Encoder line A stuck</button><button data-c="fault" data-v="adc_zero">Kill the current sensor</button><button data-c="jam">Jam the rotor</button><button class="go" data-c="restart">Repair and restart</button></div></div></div>
+<script>
+const $=i=>document.getElementById(i),css=n=>getComputedStyle(document.documentElement).getPropertyValue(n);let D=[],since=0,hover=null;
+const send=(cmd,value)=>fetch('/cmd',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cmd,value})});
+$('target').oninput=e=>{$('to').textContent=e.target.value+' rad/s';send('target',+e.target.value)};
+$('load').oninput=e=>{$('lo').textContent=e.target.value+' A';send('load',+e.target.value)};
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.c=='restart'){$('load').value=0;$('lo').textContent='0 A'}send(b.dataset.c,b.dataset.v)});
+const charts=[{c:$('c0'),y:1,r:2,col:'--s1',min:50,u:'rad/s'},{c:$('c1'),y:3,r:4,col:'--s2',min:2,u:'A'},{c:$('c2'),y:5,col:'--s1',min:100,u:'%'}];
+charts.forEach(k=>{k.c.onmousemove=e=>hover=(e.offsetX-46)/(k.c.clientWidth-56);k.c.onmouseleave=()=>hover=null});
+function nice(m){const p=10**Math.floor(Math.log10(m));return[1,2,5,10].map(x=>x*p).find(x=>x>=m)}
+function draw(k){const c=k.c,g=c.getContext('2d'),r=devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight;c.width=W*r;c.height=H*r;g.scale(r,r);if(!D.length)return;
+ const x1=D[D.length-1][0],x0=x1-2500;let m=k.min;for(const d of D){m=Math.max(m,Math.abs(d[k.y]),k.r?Math.abs(d[k.r]):0)}m=k.min==100?100:nice(m);
+ const X=t=>46+(t-x0)/2500*(W-56),Y=v=>10+(m-v)/(2*m)*(H-32);g.font='12px system-ui,Ubuntu,sans-serif';g.lineWidth=1;g.textAlign='right';
+ for(const v of[-m,0,m]){g.strokeStyle=css('--grid');g.beginPath();g.moveTo(46,Y(v));g.lineTo(W-10,Y(v));g.stroke();g.fillStyle=css('--t2');g.fillText(v,40,Y(v)+4)}
+ g.textAlign='center';for(let t=Math.ceil(x0/500)*500;t<=x1;t+=500)if(t>=0)g.fillText((t/10)+' ms',Math.min(X(t),W-28),H-4);
+ const line=(i,col,dash)=>{g.strokeStyle=col;g.lineWidth=dash?1.5:2;g.setLineDash(dash?[6,4]:[]);g.lineJoin='round';g.beginPath();let f=1;for(const d of D){if(d[0]<x0)continue;f?g.moveTo(X(d[0]),Y(d[i])):g.lineTo(X(d[0]),Y(d[i]));f=0}g.stroke();g.setLineDash([])};
+ if(k.r)line(k.r,css('--t2'),1);line(k.y,css(k.col));
+ if(hover!==null&&hover>=0&&hover<=1){const t=x0+hover*2500,d=D.reduce((a,b)=>Math.abs(b[0]-t)<Math.abs(a[0]-t)?b:a);g.strokeStyle=css('--t2');g.lineWidth=1;g.beginPath();g.moveTo(X(d[0]),10);g.lineTo(X(d[0]),H-22);g.stroke();
+  const s=`${(d[0]/10).toFixed(1)} ms   ${d[k.y].toFixed(1)} ${k.u}`+(k.r?`   (ref ${d[k.r].toFixed(1)})`:'');g.textAlign='left';const w=g.measureText(s).width+16,px=Math.min(X(d[0])+8,W-w-4);g.fillStyle='#333';g.fillRect(px,12,w,22);g.fillStyle=css('--t1');g.fillText(s,px+8,27)}}
+async function tick(){try{const j=await(await fetch('/data?since='+since)).json(),i=j.info;D.push(...j.rows);if(D.length)since=D[D.length-1][0];D=D.filter(d=>d[0]>since-2600);
+ $('src').textContent=i.source=='hardware'?`Basys 3 simulates the motor, Tiva C controls it. ${i.rate} control periods per second over USB, slowest control step ${(i.cycles/80).toFixed(1)} µs, ${i.retries} retries.`:'Simulation only, no boards.';
+ $('state').textContent=i.state;$('dot').style.background=css({RUN:'--good',FAULT:'--crit',STOPPED:'--crit',CALIB:'--warn'}[i.state]||'--t2');$('fault').textContent=i.fault;$('tick').textContent=i.tick.toLocaleString('en');$('mis').textContent=i.mismatches;
+ if(D.length)$('rpm').textContent=Math.round(D[D.length-1][1]*9.5493).toLocaleString('en')+' rpm';charts.forEach(draw)}catch(e){$('src').textContent='No connection to live.py'}setTimeout(tick,60)}tick();
+</script></body></html>

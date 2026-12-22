@@ -1,0 +1,600 @@
+{
+ "date": "2026-12-22 01:10",
+ "scenarios": [
+  {
+   "key": "current",
+   "title": "Current steps, +5 A then -5 A",
+   "ticks": 500,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 1.03,
+   "retries": 1,
+   "corrupted": 0,
+   "max_cycles": 378,
+   "checks": [
+    {
+     "name": "rise time to 90 %",
+     "value": 1.0,
+     "limit": "<= 1",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "overshoot",
+     "value": 6.678,
+     "limit": "<= 10",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 5 %",
+     "value": 1.5,
+     "limit": "<= 3",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "speed",
+   "title": "Speed step to 200 rad/s, then a 4 A load",
+   "ticks": 2000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 4.13,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 478,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.72,
+     "limit": "<= 5",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 2 %",
+     "value": 32.1,
+     "limit": "<= 60",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "steady-state error",
+     "value": 0.069,
+     "limit": "<= 0.5",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "speed dip at 4 A load",
+     "value": 25.451,
+     "limit": "<= 40",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "load recovery to 2 %",
+     "value": 8.7,
+     "limit": "<= 20",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "reverse",
+   "title": "Full-speed reversal",
+   "ticks": 2000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 4.14,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 478,
+   "checks": [
+    {
+     "name": "reversal +300 to -300 settled in",
+     "value": 81.0,
+     "limit": "<= 100",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "peak current",
+     "value": 4.393,
+     "limit": "<= 12",
+     "unit": "A",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "position",
+   "title": "Position: two turns forward, then back",
+   "ticks": 3300,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 6.94,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 592,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.0,
+     "limit": "<= 4",
+     "unit": "counts",
+     "passed": true
+    },
+    {
+     "name": "two turns settled in",
+     "value": 109.1,
+     "limit": "<= 130",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "final error",
+     "value": 2.775,
+     "limit": "<= 4",
+     "unit": "counts",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "hot",
+   "title": "Hot winding (resistance +40 %)",
+   "ticks": 2000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 4.36,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 478,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.809,
+     "limit": "<= 5",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 2 %",
+     "value": 32.3,
+     "limit": "<= 60",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "steady-state error",
+     "value": 0.057,
+     "limit": "<= 0.5",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "speed dip at 4 A load",
+     "value": 26.352,
+     "limit": "<= 40",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "load recovery to 2 %",
+     "value": 8.6,
+     "limit": "<= 20",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "inertia",
+   "title": "Double inertia",
+   "ticks": 2000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 4.16,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 478,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 5.099,
+     "limit": "<= 8",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 2 %",
+     "value": 39.6,
+     "limit": "<= 60",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "steady-state error",
+     "value": 0.102,
+     "limit": "<= 0.5",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "speed dip at 4 A load",
+     "value": 17.886,
+     "limit": "<= 40",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "load recovery to 2 %",
+     "value": 14.2,
+     "limit": "<= 25",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "enc_freeze",
+   "title": "Fault: encoder cable breaks",
+   "ticks": 1200,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "ENCODER",
+   "wall": 2.49,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 492,
+   "checks": [
+    {
+     "name": "detected within",
+     "value": 9.2,
+     "limit": "<= 30",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "bridge switched off",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "enc_a",
+   "title": "Fault: encoder line A stuck low",
+   "ticks": 1200,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "ENCODER",
+   "wall": 2.47,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 492,
+   "checks": [
+    {
+     "name": "detected within",
+     "value": 9.2,
+     "limit": "<= 30",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "bridge switched off",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "adc_zero",
+   "title": "Fault: current sensor dead",
+   "ticks": 1200,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "SENSOR",
+   "wall": 2.46,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 492,
+   "checks": [
+    {
+     "name": "detected within",
+     "value": 11.3,
+     "limit": "<= 50",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "bridge switched off",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "stall",
+   "title": "Fault: rotor jammed",
+   "ticks": 4000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "STALL",
+   "wall": 8.25,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 498,
+   "checks": [
+    {
+     "name": "detected within",
+     "value": 261.3,
+     "limit": "<= 300",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "bridge switched off",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "undervolt",
+   "title": "Fault: supply drops to 14 V",
+   "ticks": 1000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "UNDERVOLT",
+   "wall": 2.09,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 478,
+   "checks": [
+    {
+     "name": "detected within",
+     "value": 0.0,
+     "limit": "<= 1",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "bridge switched off",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "calib",
+   "title": "Fault: current sensor offset at start-up",
+   "ticks": 200,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "CALIB",
+   "wall": 0.41,
+   "retries": 0,
+   "corrupted": 0,
+   "max_cycles": 158,
+   "checks": [
+    {
+     "name": "detected within",
+     "value": 6.4,
+     "limit": "<= 10",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "bridge switched off",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "noisy",
+   "title": "Speed step again, over a damaged serial link",
+   "ticks": 2000,
+   "passed": true,
+   "mismatches": 0,
+   "faults": "none",
+   "wall": 7.96,
+   "retries": 177,
+   "corrupted": 178,
+   "max_cycles": 492,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.72,
+     "limit": "<= 5",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 2 %",
+     "value": 32.1,
+     "limit": "<= 60",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "steady-state error",
+     "value": 0.069,
+     "limit": "<= 0.5",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "speed dip at 4 A load",
+     "value": 25.451,
+     "limit": "<= 40",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "load recovery to 2 %",
+     "value": 8.7,
+     "limit": "<= 20",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  }
+ ]
+}
