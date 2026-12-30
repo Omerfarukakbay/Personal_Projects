@@ -3,7 +3,7 @@ boards ignore repeats, so a lost or damaged frame never changes the result."""
 import glob, struct, time
 import serial
 from . import protocol as P
-from .params import REG, coeffs
+from .params import REG, coeffs, W_FS, I_FS
 
 
 def find_port(kind):
@@ -69,6 +69,36 @@ class Fpga(Link):
         for k, v in coeffs(motor).items():
             self.write(k, v)
 
+    # ---- direct link: recorder and status
+    def status(self):
+        g = self.request(P.frame(P.READ, 0, struct.pack("<HH", 0xFFFF, 0)), (P.FSTAT,), 0)
+        return P.unpack_fstat(g[P.FSTAT][0])
+
+    def record(self, events=()):
+        """Arms the recorder; it starts when the bridge is switched on. events: up to four (tick, register, value)."""
+        self.write("TRACE", 2)
+        for t, name, v in sorted(events):
+            self.write("EV_AT", REG[name] << 16 | t)
+            self.write("EV_VALUE", v)
+        self.write("TRACE", 1)
+
+    def recording(self, n):
+        """Reads n recorded control periods, asking again for lost rows. -> dict of arrays"""
+        import numpy as np
+        rows = {}
+        while len(rows) < n:
+            a = next(k for k in range(n) if k not in rows)
+            self.send(P.frame(P.READ, 0, struct.pack("<HH", a, min(256, n - a))))
+            t_end = time.perf_counter() + 0.1
+            while time.perf_counter() < t_end and not all(k in rows for k in range(a, min(n, a + 256))):
+                for t, s, pay, _ in self.parser.feed(self.ser.read(max(1, self.ser.in_waiting))):
+                    if t == P.TRACE:
+                        rows[s] = pay
+        w, i, pos, d = np.array([struct.unpack("<hhHH", rows[k]) for k in range(n)]).T
+        duty = d & 0x7FFF
+        duty = np.where(duty >= 0x4000, duty - 0x8000, duty)
+        return dict(w=w / 2**15 * W_FS, i=i / 2**15 * I_FS, pos=pos, duty=duty / 100.0, enable=d >> 15)
+
     def step_raw(self, raw, seq):
         """Forward a STEP frame byte for byte. -> (raw SENSE frame, sense tuple, truth tuple)"""
         g = self.request(raw, (P.SENSE, P.TRUTH), seq)
@@ -93,6 +123,10 @@ class Tiva(Link):
         self.pseq = (self.pseq + 1) & 0xFFFF
         g = self.request(P.frame(P.GET, self.pseq), (P.TELEM,), self.pseq)
         return P.unpack_telem(g[P.TELEM][0])
+
+    def stats(self):
+        self.pseq = (self.pseq + 1) & 0xFFFF
+        return P.unpack_stats(self.request(P.frame(P.STATS, self.pseq), (P.STATS_R,), self.pseq)[P.STATS_R][0])
 
     def control_raw(self, sense_raw, seq):
         """Forward the FPGA's SENSE frame. -> (raw STEP frame, (duty, enable), telemetry)"""

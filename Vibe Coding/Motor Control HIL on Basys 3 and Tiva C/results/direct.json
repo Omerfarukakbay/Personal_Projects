@@ -1,0 +1,584 @@
+{
+ "date": "2026-12-30 02:20",
+ "scenarios": [
+  {
+   "key": "speed",
+   "title": "Speed step to 200 rad/s, then a 4 A load",
+   "passed": true,
+   "faults": "none",
+   "dw": 1.237,
+   "di": 0.588,
+   "max_us": 21.73,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.859,
+     "limit": "<= 5",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 2 %",
+     "value": 31.6,
+     "limit": "<= 60",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "steady-state error",
+     "value": 0.005,
+     "limit": "<= 0.5",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "speed dip at 4 A load",
+     "value": 25.0,
+     "limit": "<= 40",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "load recovery to 2 %",
+     "value": 8.9,
+     "limit": "<= 20",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "hot",
+   "title": "Hot winding (resistance +40 %)",
+   "passed": true,
+   "faults": "none",
+   "dw": 1.07,
+   "di": 0.533,
+   "max_us": 21.65,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.891,
+     "limit": "<= 5",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 2 %",
+     "value": 31.9,
+     "limit": "<= 60",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "steady-state error",
+     "value": 0.007,
+     "limit": "<= 0.5",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "speed dip at 4 A load",
+     "value": 25.875,
+     "limit": "<= 40",
+     "unit": "rad/s",
+     "passed": true
+    },
+    {
+     "name": "load recovery to 2 %",
+     "value": 8.6,
+     "limit": "<= 20",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "current",
+   "title": "Current step to 5 A, rotor held",
+   "passed": true,
+   "faults": "none",
+   "dw": 0.0,
+   "di": 0.766,
+   "max_us": 20.48,
+   "checks": [
+    {
+     "name": "rise time to 90 %",
+     "value": 0.4,
+     "limit": "<= 1",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "overshoot",
+     "value": 2.07,
+     "limit": "<= 10",
+     "unit": "%",
+     "passed": true
+    },
+    {
+     "name": "settling to 5 %",
+     "value": 0.5,
+     "limit": "<= 3",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "position",
+   "title": "Position: two turns",
+   "passed": true,
+   "faults": "none",
+   "dw": 1.745,
+   "di": 0.829,
+   "max_us": 22.88,
+   "checks": [
+    {
+     "name": "overshoot",
+     "value": 0.0,
+     "limit": "<= 4",
+     "unit": "counts",
+     "passed": true
+    },
+    {
+     "name": "two turns settled in",
+     "value": 108.5,
+     "limit": "<= 130",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "final error",
+     "value": 0.0,
+     "limit": "<= 4",
+     "unit": "counts",
+     "passed": true
+    },
+    {
+     "name": "no fault raised",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "enc_freeze",
+   "title": "Fault: encoder cable breaks",
+   "passed": true,
+   "faults": "ENCODER",
+   "dw": 1.271,
+   "di": 0.683,
+   "max_us": 21.73,
+   "checks": [
+    {
+     "name": "bridge off within",
+     "value": 9.3,
+     "limit": "<= 30",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "FPGA stopwatch agrees",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "enc_a",
+   "title": "Fault: encoder line A stuck low",
+   "passed": true,
+   "faults": "ENCODER",
+   "dw": 1.379,
+   "di": 0.675,
+   "max_us": 21.93,
+   "checks": [
+    {
+     "name": "bridge off within",
+     "value": 9.3,
+     "limit": "<= 30",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "FPGA stopwatch agrees",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "adc_zero",
+   "title": "Fault: current sensor dead",
+   "passed": true,
+   "faults": "SENSOR",
+   "dw": 8.953,
+   "di": 4.611,
+   "max_us": 21.65,
+   "checks": [
+    {
+     "name": "bridge off within",
+     "value": 11.1,
+     "limit": "<= 50",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "FPGA stopwatch agrees",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "stall",
+   "title": "Fault: rotor jammed",
+   "passed": true,
+   "faults": "STALL",
+   "dw": 1.441,
+   "di": 0.857,
+   "max_us": 22.05,
+   "checks": [
+    {
+     "name": "bridge off within",
+     "value": 257.7,
+     "limit": "<= 300",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "FPGA stopwatch agrees",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "key": "undervolt",
+   "title": "Fault: supply drops to 14 V",
+   "passed": true,
+   "faults": "UNDERVOLT",
+   "dw": 1.706,
+   "di": 0.612,
+   "max_us": 21.73,
+   "checks": [
+    {
+     "name": "bridge off within",
+     "value": 0.0,
+     "limit": "<= 1",
+     "unit": "ms",
+     "passed": true
+    },
+    {
+     "name": "no false alarm before",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "correct diagnosis",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "diagnosis shown by the FPGA",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "no damaged sensor message",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "complete recording",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    },
+    {
+     "name": "FPGA stopwatch agrees",
+     "value": 1.0,
+     "limit": "true",
+     "unit": "",
+     "passed": true
+    }
+   ]
+  }
+ ],
+ "endurance": {
+  "seconds": 120.6,
+  "periods": 1206138,
+  "bad": 0,
+  "max_us": 21.8,
+  "fpga_samples": 1206161,
+  "encoder_counts_lost": 0,
+  "state": "RUN",
+  "faults": "none",
+  "passed": true
+ }
+}

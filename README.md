@@ -89,7 +89,7 @@ Projects built together with an AI assistant (Claude).
 
 | Project | What it covers |
 |---|---|
-| [Motor Control HIL on Basys 3 and Tiva C](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C) | Hardware-in-the-loop motor test bench: the FPGA simulates a DC motor in 1 µs steps, the Tiva C controls it in bare-metal C — bit-exact against simulation, fault injection, live dashboard, [video](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C/video/motor_hil.mp4) |
+| [Motor Control HIL on Basys 3 and Tiva C](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C) | Hardware-in-the-loop motor test bench: the FPGA simulates a DC motor in 1 µs steps, the Tiva C, plugged straight into it, controls it in real time in bare-metal C — fault injection, live VGA scope drawn by the FPGA, checked with a logic analyzer and bit-exact against simulation, [video](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C/video/motor_hil.mp4) |
 
 ### 📜 [Certificates](./Certificates)
 

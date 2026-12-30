@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22 01:10",
+ "date": "2026-12-30 02:17",
  "scenarios": [
   {
    "key": "current",
@@ -8,10 +8,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "none",
-   "wall": 1.03,
-   "retries": 1,
+   "wall": 1.04,
+   "retries": 0,
    "corrupted": 0,
-   "max_cycles": 378,
+   "max_cycles": 400,
    "checks": [
     {
      "name": "rise time to 90 %",
@@ -53,7 +53,7 @@
    "wall": 4.13,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 478,
+   "max_cycles": 512,
    "checks": [
     {
      "name": "overshoot",
@@ -106,10 +106,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "none",
-   "wall": 4.14,
+   "wall": 4.16,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 478,
+   "max_cycles": 530,
    "checks": [
     {
      "name": "reversal +300 to -300 settled in",
@@ -141,10 +141,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "none",
-   "wall": 6.94,
+   "wall": 6.96,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 592,
+   "max_cycles": 606,
    "checks": [
     {
      "name": "overshoot",
@@ -183,10 +183,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "none",
-   "wall": 4.36,
+   "wall": 4.09,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 478,
+   "max_cycles": 512,
    "checks": [
     {
      "name": "overshoot",
@@ -239,10 +239,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "none",
-   "wall": 4.16,
+   "wall": 4.14,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 478,
+   "max_cycles": 520,
    "checks": [
     {
      "name": "overshoot",
@@ -295,10 +295,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "ENCODER",
-   "wall": 2.49,
+   "wall": 2.48,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 492,
+   "max_cycles": 520,
    "checks": [
     {
      "name": "detected within",
@@ -337,10 +337,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "ENCODER",
-   "wall": 2.47,
+   "wall": 2.48,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 492,
+   "max_cycles": 516,
    "checks": [
     {
      "name": "detected within",
@@ -379,10 +379,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "SENSOR",
-   "wall": 2.46,
+   "wall": 2.48,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 492,
+   "max_cycles": 512,
    "checks": [
     {
      "name": "detected within",
@@ -421,14 +421,14 @@
    "passed": true,
    "mismatches": 0,
    "faults": "STALL",
-   "wall": 8.25,
+   "wall": 8.45,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 498,
+   "max_cycles": 526,
    "checks": [
     {
      "name": "detected within",
-     "value": 261.3,
+     "value": 257.9,
      "limit": "<= 300",
      "unit": "ms",
      "passed": true
@@ -463,10 +463,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "UNDERVOLT",
-   "wall": 2.09,
+   "wall": 2.06,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 478,
+   "max_cycles": 520,
    "checks": [
     {
      "name": "detected within",
@@ -505,10 +505,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "CALIB",
-   "wall": 0.41,
+   "wall": 0.42,
    "retries": 0,
    "corrupted": 0,
-   "max_cycles": 158,
+   "max_cycles": 156,
    "checks": [
     {
      "name": "detected within",
@@ -547,10 +547,10 @@
    "passed": true,
    "mismatches": 0,
    "faults": "none",
-   "wall": 7.96,
+   "wall": 7.94,
    "retries": 177,
    "corrupted": 178,
-   "max_cycles": 492,
+   "max_cycles": 514,
    "checks": [
     {
      "name": "overshoot",

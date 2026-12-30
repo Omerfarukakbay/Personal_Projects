@@ -2,11 +2,12 @@
 `timescale 1ns/1ps
 module tb_lockstep;
     localparam DIV = 10;                            // fast UART keeps the simulation short
+    tri1 pc, pd;
     reg clk = 0; always #5 clk = ~clk;
     reg rx_line = 1; wire tx_line; wire [15:0] led; wire [6:0] seg; wire [3:0] an;
-    hil_top #(.DIV(DIV), .GAP(20000)) dut (.clk(clk), .btnC(1'b0), .sw(16'd0), .RsRx(rx_line), .RsTx(tx_line),
-        .ja_pwm(1'b0), .ja_dir(1'b0), .ja_en(1'b0), .ja_sck(1'b0), .ja_cs_n(1'b1),
-        .ja_enc_a(), .ja_enc_b(), .ja_miso(), .led(led), .seg(seg), .an(an));
+    hil_top #(.DIV(DIV), .GAP(20000)) dut (.clk(clk), .btnC(1'b0), .sw(16'h00FF), .RsRx(rx_line), .RsTx(tx_line),
+        .jc_pwm(1'b0), .jc_dir(1'b0), .jc_en(1'b0), .jc_sample(1'b0), .jc_reset_n(1'b1), .jc_enc_a(), .jc_enc_b(), .jc_data(),
+        .vga_r(), .vga_g(), .vga_b(), .vga_hs(), .vga_vs(), .ps2_clk(pc), .ps2_data(pd), .led(led), .seg(seg), .an(an));
 
     integer fs, fe, r, got = 0, errors = 0, idle; reg [7:0] op; integer arg, want; integer b;
     string sfile, efile;

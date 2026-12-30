@@ -1,0 +1,3841 @@
+position,tiva_header,tiva_pin,port,port_pin,fpga_pin,type,level,note
+1,J2.3,PE0,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+1,J2.4,PF0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+1,J2.5,RESET,JC,10,R18,IO,1,reset line on an FPGA pin: must stay an input
+1,J2.6,PB7,JC,9,P17,IO,0,signal
+1,J2.7,PB6,JC,8,M19,IO,0,signal
+1,J2.8,PA4,JC,7,L17,IO,0,signal
+1,J4.3,PB3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+1,J4.4,PC4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+1,J4.5,PC5,JC,4,P18,IO,0,signal
+1,J4.6,PC6,JC,3,N17,IO,0,signal
+1,J4.7,PC7,JC,2,M18,IO,0,signal
+1,J4.8,PD6,JC,1,K17,IO,0,signal
+2,J2.3,PE0,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+2,J2.4,PF0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+2,J2.5,RESET,JA,10,G3,IO,1,reset line on an FPGA pin: must stay an input
+2,J2.6,PB7,JA,9,H2,IO,0,signal
+2,J2.7,PB6,JA,8,K2,IO,0,signal
+2,J2.8,PA4,JA,7,H1,IO,0,signal
+2,J4.3,PB3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+2,J4.4,PC4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+2,J4.5,PC5,JA,4,G2,IO,0,signal
+2,J4.6,PC6,JA,3,J2,IO,0,signal
+2,J4.7,PC7,JA,2,L2,IO,0,signal
+2,J4.8,PD6,JA,1,J1,IO,0,signal
+3,J2.2,PB2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+3,J2.3,PE0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+3,J2.4,PF0,JC,10,R18,IO,0,signal
+3,J2.5,RESET,JC,9,P17,IO,1,reset line on an FPGA pin: must stay an input
+3,J2.6,PB7,JC,8,M19,IO,0,signal
+3,J2.7,PB6,JC,7,L17,IO,0,signal
+3,J4.2,PF3,JC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+3,J4.3,PB3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+3,J4.4,PC4,JC,4,P18,IO,0,signal
+3,J4.5,PC5,JC,3,N17,IO,0,signal
+3,J4.6,PC6,JC,2,M18,IO,0,signal
+3,J4.7,PC7,JC,1,K17,IO,0,signal
+4,J2.2,PB2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+4,J2.3,PE0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+4,J2.4,PF0,JA,10,G3,IO,0,signal
+4,J2.5,RESET,JA,9,H2,IO,1,reset line on an FPGA pin: must stay an input
+4,J2.6,PB7,JA,8,K2,IO,0,signal
+4,J2.7,PB6,JA,7,H1,IO,0,signal
+4,J4.2,PF3,JA,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+4,J4.3,PB3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+4,J4.4,PC4,JA,4,G2,IO,0,signal
+4,J4.5,PC5,JA,3,J2,IO,0,signal
+4,J4.6,PC6,JA,2,L2,IO,0,signal
+4,J4.7,PC7,JA,1,J1,IO,0,signal
+5,J2.7,PB6,JB,1,A14,IO,0,signal
+5,J2.8,PA4,JB,2,A16,IO,0,signal
+5,J2.9,PA3,JB,3,B15,IO,0,signal
+5,J2.10,PA2,JB,4,B16,IO,0,signal
+5,J4.7,PC7,JB,7,A15,IO,0,signal
+5,J4.8,PD6,JB,8,A17,IO,0,signal
+5,J4.9,PD7,JB,9,C15,IO,0,signal
+5,J4.10,PF4,JB,10,C16,IO,0,signal
+6,J2.6,PB7,JB,1,A14,IO,0,signal
+6,J2.7,PB6,JB,2,A16,IO,0,signal
+6,J2.8,PA4,JB,3,B15,IO,0,signal
+6,J2.9,PA3,JB,4,B16,IO,0,signal
+6,J2.10,PA2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+6,J4.6,PC6,JB,7,A15,IO,0,signal
+6,J4.7,PC7,JB,8,A17,IO,0,signal
+6,J4.8,PD6,JB,9,C15,IO,0,signal
+6,J4.9,PD7,JB,10,C16,IO,0,signal
+6,J4.10,PF4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+7,J2.4,PF0,JB,1,A14,IO,0,signal
+7,J2.5,RESET,JB,2,A16,IO,1,reset line on an FPGA pin: must stay an input
+7,J2.6,PB7,JB,3,B15,IO,0,signal
+7,J2.7,PB6,JB,4,B16,IO,0,signal
+7,J2.8,PA4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+7,J2.9,PA3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+7,J4.4,PC4,JB,7,A15,IO,0,signal
+7,J4.5,PC5,JB,8,A17,IO,0,signal
+7,J4.6,PC6,JB,9,C15,IO,0,signal
+7,J4.7,PC7,JB,10,C16,IO,0,signal
+7,J4.8,PD6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+7,J4.9,PD7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+8,J2.3,PE0,JB,1,A14,IO,0,signal
+8,J2.4,PF0,JB,2,A16,IO,0,signal
+8,J2.5,RESET,JB,3,B15,IO,1,reset line on an FPGA pin: must stay an input
+8,J2.6,PB7,JB,4,B16,IO,0,signal
+8,J2.7,PB6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+8,J2.8,PA4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+8,J4.3,PB3,JB,7,A15,IO,0,signal
+8,J4.4,PC4,JB,8,A17,IO,0,signal
+8,J4.5,PC5,JB,9,C15,IO,0,signal
+8,J4.6,PC6,JB,10,C16,IO,0,signal
+8,J4.7,PC7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+8,J4.8,PD6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+9,J2.7,PB6,JXADC,1,J3,IO,0,signal
+9,J2.8,PA4,JXADC,2,L3,IO,0,signal
+9,J2.9,PA3,JXADC,3,M2,IO,0,signal
+9,J2.10,PA2,JXADC,4,N2,IO,0,signal
+9,J4.7,PC7,JXADC,7,K3,IO,0,signal
+9,J4.8,PD6,JXADC,8,M3,IO,0,signal
+9,J4.9,PD7,JXADC,9,M1,IO,0,signal
+9,J4.10,PF4,JXADC,10,N1,IO,0,signal
+10,J2.6,PB7,JXADC,1,J3,IO,0,signal
+10,J2.7,PB6,JXADC,2,L3,IO,0,signal
+10,J2.8,PA4,JXADC,3,M2,IO,0,signal
+10,J2.9,PA3,JXADC,4,N2,IO,0,signal
+10,J2.10,PA2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+10,J4.6,PC6,JXADC,7,K3,IO,0,signal
+10,J4.7,PC7,JXADC,8,M3,IO,0,signal
+10,J4.8,PD6,JXADC,9,M1,IO,0,signal
+10,J4.9,PD7,JXADC,10,N1,IO,0,signal
+10,J4.10,PF4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+11,J2.4,PF0,JXADC,1,J3,IO,0,signal
+11,J2.5,RESET,JXADC,2,L3,IO,1,reset line on an FPGA pin: must stay an input
+11,J2.6,PB7,JXADC,3,M2,IO,0,signal
+11,J2.7,PB6,JXADC,4,N2,IO,0,signal
+11,J2.8,PA4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+11,J2.9,PA3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+11,J4.4,PC4,JXADC,7,K3,IO,0,signal
+11,J4.5,PC5,JXADC,8,M3,IO,0,signal
+11,J4.6,PC6,JXADC,9,M1,IO,0,signal
+11,J4.7,PC7,JXADC,10,N1,IO,0,signal
+11,J4.8,PD6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+11,J4.9,PD7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+12,J2.3,PE0,JXADC,1,J3,IO,0,signal
+12,J2.4,PF0,JXADC,2,L3,IO,0,signal
+12,J2.5,RESET,JXADC,3,M2,IO,1,reset line on an FPGA pin: must stay an input
+12,J2.6,PB7,JXADC,4,N2,IO,0,signal
+12,J2.7,PB6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+12,J2.8,PA4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+12,J4.3,PB3,JXADC,7,K3,IO,0,signal
+12,J4.4,PC4,JXADC,8,M3,IO,0,signal
+12,J4.5,PC5,JXADC,9,M1,IO,0,signal
+12,J4.6,PC6,JXADC,10,N1,IO,0,signal
+12,J4.7,PC7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+12,J4.8,PD6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+13,J2.1,GND,JB,4,B16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+13,J2.2,PB2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+13,J2.3,PE0,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+13,J2.7,PB6,JC,1,K17,IO,0,signal
+13,J2.8,PA4,JC,2,M18,IO,0,signal
+13,J2.9,PA3,JC,3,N17,IO,0,signal
+13,J2.10,PA2,JC,4,P18,IO,0,signal
+13,J4.1,PF2,JB,10,C16,IO,0,signal
+13,J4.2,PF3,JB,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+13,J4.3,PB3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+13,J4.7,PC7,JC,7,L17,IO,0,signal
+13,J4.8,PD6,JC,8,M19,IO,0,signal
+13,J4.9,PD7,JC,9,P17,IO,0,signal
+13,J4.10,PF4,JC,10,R18,IO,0,signal
+14,J2.1,GND,JXADC,4,N2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+14,J2.2,PB2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+14,J2.3,PE0,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+14,J2.7,PB6,JA,1,J1,IO,0,signal
+14,J2.8,PA4,JA,2,L2,IO,0,signal
+14,J2.9,PA3,JA,3,J2,IO,0,signal
+14,J2.10,PA2,JA,4,G2,IO,0,signal
+14,J4.1,PF2,JXADC,10,N1,IO,0,signal
+14,J4.2,PF3,JXADC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+14,J4.3,PB3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+14,J4.7,PC7,JA,7,H1,IO,0,signal
+14,J4.8,PD6,JA,8,K2,IO,0,signal
+14,J4.9,PD7,JA,9,H2,IO,0,signal
+14,J4.10,PF4,JA,10,G3,IO,0,signal
+15,J2.1,GND,JC,8,M19,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+15,J2.2,PB2,JC,7,L17,IO,0,signal
+15,J2.6,PB7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+15,J2.7,PB6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+15,J2.8,PA4,JB,10,C16,IO,0,signal
+15,J2.9,PA3,JB,9,C15,IO,0,signal
+15,J2.10,PA2,JB,8,A17,IO,0,signal
+15,J4.1,PF2,JC,2,M18,IO,0,signal
+15,J4.2,PF3,JC,1,K17,IO,0,signal
+15,J4.6,PC6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+15,J4.7,PC7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+15,J4.8,PD6,JB,4,B16,IO,0,signal
+15,J4.9,PD7,JB,3,B15,IO,0,signal
+15,J4.10,PF4,JB,2,A16,IO,0,signal
+16,J2.3,PE0,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+16,J2.4,PF0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+16,J2.5,RESET,JB,10,C16,IO,1,reset line on an FPGA pin: must stay an input
+16,J2.6,PB7,JB,9,C15,IO,0,signal
+16,J2.7,PB6,JB,8,A17,IO,0,signal
+16,J2.8,PA4,JB,7,A15,IO,0,signal
+16,J4.3,PB3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+16,J4.4,PC4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+16,J4.5,PC5,JB,4,B16,IO,0,signal
+16,J4.6,PC6,JB,3,B15,IO,0,signal
+16,J4.7,PC7,JB,2,A16,IO,0,signal
+16,J4.8,PD6,JB,1,A14,IO,0,signal
+17,J2.1,GND,JA,8,K2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+17,J2.2,PB2,JA,7,H1,IO,0,signal
+17,J2.6,PB7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+17,J2.7,PB6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+17,J2.8,PA4,JXADC,10,N1,IO,0,signal
+17,J2.9,PA3,JXADC,9,M1,IO,0,signal
+17,J2.10,PA2,JXADC,8,M3,IO,0,signal
+17,J4.1,PF2,JA,2,L2,IO,0,signal
+17,J4.2,PF3,JA,1,J1,IO,0,signal
+17,J4.6,PC6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+17,J4.7,PC7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+17,J4.8,PD6,JXADC,4,N2,IO,0,signal
+17,J4.9,PD7,JXADC,3,M2,IO,0,signal
+17,J4.10,PF4,JXADC,2,L3,IO,0,signal
+18,J2.3,PE0,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+18,J2.4,PF0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+18,J2.5,RESET,JXADC,10,N1,IO,1,reset line on an FPGA pin: must stay an input
+18,J2.6,PB7,JXADC,9,M1,IO,0,signal
+18,J2.7,PB6,JXADC,8,M3,IO,0,signal
+18,J2.8,PA4,JXADC,7,K3,IO,0,signal
+18,J4.3,PB3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+18,J4.4,PC4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+18,J4.5,PC5,JXADC,4,N2,IO,0,signal
+18,J4.6,PC6,JXADC,3,M2,IO,0,signal
+18,J4.7,PC7,JXADC,2,L3,IO,0,signal
+18,J4.8,PD6,JXADC,1,J3,IO,0,signal
+19,J2.2,PB2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+19,J2.3,PE0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+19,J2.4,PF0,JB,10,C16,IO,0,signal
+19,J2.5,RESET,JB,9,C15,IO,1,reset line on an FPGA pin: must stay an input
+19,J2.6,PB7,JB,8,A17,IO,0,signal
+19,J2.7,PB6,JB,7,A15,IO,0,signal
+19,J4.2,PF3,JB,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+19,J4.3,PB3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+19,J4.4,PC4,JB,4,B16,IO,0,signal
+19,J4.5,PC5,JB,3,B15,IO,0,signal
+19,J4.6,PC6,JB,2,A16,IO,0,signal
+19,J4.7,PC7,JB,1,A14,IO,0,signal
+20,J2.2,PB2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+20,J2.3,PE0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+20,J2.4,PF0,JXADC,10,N1,IO,0,signal
+20,J2.5,RESET,JXADC,9,M1,IO,1,reset line on an FPGA pin: must stay an input
+20,J2.6,PB7,JXADC,8,M3,IO,0,signal
+20,J2.7,PB6,JXADC,7,K3,IO,0,signal
+20,J4.2,PF3,JXADC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+20,J4.3,PB3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+20,J4.4,PC4,JXADC,4,N2,IO,0,signal
+20,J4.5,PC5,JXADC,3,M2,IO,0,signal
+20,J4.6,PC6,JXADC,2,L3,IO,0,signal
+20,J4.7,PC7,JXADC,1,J3,IO,0,signal
+21,J2.4,PF0,JC,1,K17,IO,0,signal
+21,J2.5,RESET,JC,2,M18,IO,1,reset line on an FPGA pin: must stay an input
+21,J2.6,PB7,JC,3,N17,IO,0,signal
+21,J2.7,PB6,JC,4,P18,IO,0,signal
+21,J2.8,PA4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+21,J2.9,PA3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+21,J4.4,PC4,JC,7,L17,IO,0,signal
+21,J4.5,PC5,JC,8,M19,IO,0,signal
+21,J4.6,PC6,JC,9,P17,IO,0,signal
+21,J4.7,PC7,JC,10,R18,IO,0,signal
+21,J4.8,PD6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+21,J4.9,PD7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+22,J2.3,PE0,JC,1,K17,IO,0,signal
+22,J2.4,PF0,JC,2,M18,IO,0,signal
+22,J2.5,RESET,JC,3,N17,IO,1,reset line on an FPGA pin: must stay an input
+22,J2.6,PB7,JC,4,P18,IO,0,signal
+22,J2.7,PB6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+22,J2.8,PA4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+22,J4.3,PB3,JC,7,L17,IO,0,signal
+22,J4.4,PC4,JC,8,M19,IO,0,signal
+22,J4.5,PC5,JC,9,P17,IO,0,signal
+22,J4.6,PC6,JC,10,R18,IO,0,signal
+22,J4.7,PC7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+22,J4.8,PD6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+23,J2.4,PF0,JA,1,J1,IO,0,signal
+23,J2.5,RESET,JA,2,L2,IO,1,reset line on an FPGA pin: must stay an input
+23,J2.6,PB7,JA,3,J2,IO,0,signal
+23,J2.7,PB6,JA,4,G2,IO,0,signal
+23,J2.8,PA4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+23,J2.9,PA3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+23,J4.4,PC4,JA,7,H1,IO,0,signal
+23,J4.5,PC5,JA,8,K2,IO,0,signal
+23,J4.6,PC6,JA,9,H2,IO,0,signal
+23,J4.7,PC7,JA,10,G3,IO,0,signal
+23,J4.8,PD6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+23,J4.9,PD7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+24,J2.3,PE0,JA,1,J1,IO,0,signal
+24,J2.4,PF0,JA,2,L2,IO,0,signal
+24,J2.5,RESET,JA,3,J2,IO,1,reset line on an FPGA pin: must stay an input
+24,J2.6,PB7,JA,4,G2,IO,0,signal
+24,J2.7,PB6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+24,J2.8,PA4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+24,J4.3,PB3,JA,7,H1,IO,0,signal
+24,J4.4,PC4,JA,8,K2,IO,0,signal
+24,J4.5,PC5,JA,9,H2,IO,0,signal
+24,J4.6,PC6,JA,10,G3,IO,0,signal
+24,J4.7,PC7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+24,J4.8,PD6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+25,J2.1,GND,JB,5,,GND,0,ground to ground
+25,J2.2,PB2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+25,J2.6,PB7,JC,1,K17,IO,0,signal
+25,J2.7,PB6,JC,2,M18,IO,0,signal
+25,J2.8,PA4,JC,3,N17,IO,0,signal
+25,J2.9,PA3,JC,4,P18,IO,0,signal
+25,J2.10,PA2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+25,J4.1,PF2,JB,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+25,J4.2,PF3,JB,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+25,J4.6,PC6,JC,7,L17,IO,0,signal
+25,J4.7,PC7,JC,8,M19,IO,0,signal
+25,J4.8,PD6,JC,9,P17,IO,0,signal
+25,J4.9,PD7,JC,10,R18,IO,0,signal
+25,J4.10,PF4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+26,J2.1,GND,JXADC,5,,GND,0,ground to ground
+26,J2.2,PB2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+26,J2.6,PB7,JA,1,J1,IO,0,signal
+26,J2.7,PB6,JA,2,L2,IO,0,signal
+26,J2.8,PA4,JA,3,J2,IO,0,signal
+26,J2.9,PA3,JA,4,G2,IO,0,signal
+26,J2.10,PA2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+26,J4.1,PF2,JXADC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+26,J4.2,PF3,JXADC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+26,J4.6,PC6,JA,7,H1,IO,0,signal
+26,J4.7,PC7,JA,8,K2,IO,0,signal
+26,J4.8,PD6,JA,9,H2,IO,0,signal
+26,J4.9,PD7,JA,10,G3,IO,0,signal
+26,J4.10,PF4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+27,J2.1,GND,JB,8,A17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+27,J2.2,PB2,JB,7,A15,IO,0,signal
+27,J4.1,PF2,JB,2,A16,IO,0,signal
+27,J4.2,PF3,JB,1,A14,IO,0,signal
+28,J2.1,GND,JB,7,A15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+28,J4.1,PF2,JB,1,A14,IO,0,signal
+29,J2.1,GND,JXADC,8,M3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+29,J2.2,PB2,JXADC,7,K3,IO,0,signal
+29,J4.1,PF2,JXADC,2,L3,IO,0,signal
+29,J4.2,PF3,JXADC,1,J3,IO,0,signal
+30,J2.1,GND,JXADC,7,K3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+30,J4.1,PF2,JXADC,1,J3,IO,0,signal
+31,J2.1,GND,JB,11,,GND,0,ground to ground
+31,J2.2,PB2,JB,10,C16,IO,0,signal
+31,J2.3,PE0,JB,9,C15,IO,0,signal
+31,J2.4,PF0,JB,8,A17,IO,0,signal
+31,J2.5,RESET,JB,7,A15,IO,1,reset line on an FPGA pin: must stay an input
+31,J4.1,PF2,JB,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+31,J4.2,PF3,JB,4,B16,IO,0,signal
+31,J4.3,PB3,JB,3,B15,IO,0,signal
+31,J4.4,PC4,JB,2,A16,IO,0,signal
+31,J4.5,PC5,JB,1,A14,IO,0,signal
+32,J2.1,GND,JXADC,11,,GND,0,ground to ground
+32,J2.2,PB2,JXADC,10,N1,IO,0,signal
+32,J2.3,PE0,JXADC,9,M1,IO,0,signal
+32,J2.4,PF0,JXADC,8,M3,IO,0,signal
+32,J2.5,RESET,JXADC,7,K3,IO,1,reset line on an FPGA pin: must stay an input
+32,J4.1,PF2,JXADC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+32,J4.2,PF3,JXADC,4,N2,IO,0,signal
+32,J4.3,PB3,JXADC,3,M2,IO,0,signal
+32,J4.4,PC4,JXADC,2,L3,IO,0,signal
+32,J4.5,PC5,JXADC,1,J3,IO,0,signal
+33,J4.7,PC7,JB,1,A14,IO,0,signal
+33,J4.8,PD6,JB,2,A16,IO,0,signal
+33,J4.9,PD7,JB,3,B15,IO,0,signal
+33,J4.10,PF4,JB,4,B16,IO,0,signal
+34,J4.8,PD6,JB,1,A14,IO,0,signal
+34,J4.9,PD7,JB,2,A16,IO,0,signal
+34,J4.10,PF4,JB,3,B15,IO,0,signal
+35,J4.9,PD7,JB,1,A14,IO,0,signal
+35,J4.10,PF4,JB,2,A16,IO,0,signal
+36,J4.10,PF4,JB,1,A14,IO,0,signal
+37,J4.1,PF2,JB,1,A14,IO,0,signal
+37,J4.2,PF3,JB,2,A16,IO,0,signal
+37,J4.3,PB3,JB,3,B15,IO,0,signal
+37,J4.4,PC4,JB,4,B16,IO,0,signal
+37,J4.5,PC5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+37,J4.6,PC6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+37,J4.10,PF4,JC,1,K17,IO,0,signal
+38,J4.1,PF2,JB,2,A16,IO,0,signal
+38,J4.2,PF3,JB,3,B15,IO,0,signal
+38,J4.3,PB3,JB,4,B16,IO,0,signal
+38,J4.4,PC4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+38,J4.5,PC5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+38,J4.9,PD7,JC,1,K17,IO,0,signal
+38,J4.10,PF4,JC,2,M18,IO,0,signal
+39,J4.1,PF2,JB,3,B15,IO,0,signal
+39,J4.2,PF3,JB,4,B16,IO,0,signal
+39,J4.3,PB3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+39,J4.4,PC4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+39,J4.8,PD6,JC,1,K17,IO,0,signal
+39,J4.9,PD7,JC,2,M18,IO,0,signal
+39,J4.10,PF4,JC,3,N17,IO,0,signal
+40,J3.3,PD0,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+40,J3.4,PD1,JC,5,,GND,1,Tiva pin on ground: must stay an input
+40,J3.5,PD2,JC,4,P18,IO,0,signal
+40,J3.6,PD3,JC,3,N17,IO,0,signal
+40,J3.7,PE1,JC,2,M18,IO,0,signal
+40,J3.8,PE2,JC,1,K17,IO,0,signal
+41,J3.4,PD1,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+41,J3.5,PD2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+41,J3.6,PD3,JC,4,P18,IO,0,signal
+41,J3.7,PE1,JC,3,N17,IO,0,signal
+41,J3.8,PE2,JC,2,M18,IO,0,signal
+41,J3.9,PE3,JC,1,K17,IO,0,signal
+42,J3.5,PD2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+42,J3.6,PD3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+42,J3.7,PE1,JC,4,P18,IO,0,signal
+42,J3.8,PE2,JC,3,N17,IO,0,signal
+42,J3.9,PE3,JC,2,M18,IO,0,signal
+42,J3.10,PF1,JC,1,K17,IO,0,signal
+43,J3.3,PD0,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+43,J3.4,PD1,JA,5,,GND,1,Tiva pin on ground: must stay an input
+43,J3.5,PD2,JA,4,G2,IO,0,signal
+43,J3.6,PD3,JA,3,J2,IO,0,signal
+43,J3.7,PE1,JA,2,L2,IO,0,signal
+43,J3.8,PE2,JA,1,J1,IO,0,signal
+44,J3.4,PD1,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+44,J3.5,PD2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+44,J3.6,PD3,JA,4,G2,IO,0,signal
+44,J3.7,PE1,JA,3,J2,IO,0,signal
+44,J3.8,PE2,JA,2,L2,IO,0,signal
+44,J3.9,PE3,JA,1,J1,IO,0,signal
+45,J3.5,PD2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+45,J3.6,PD3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+45,J3.7,PE1,JA,4,G2,IO,0,signal
+45,J3.8,PE2,JA,3,J2,IO,0,signal
+45,J3.9,PE3,JA,2,L2,IO,0,signal
+45,J3.10,PF1,JA,1,J1,IO,0,signal
+46,J4.4,PC4,JB,1,A14,IO,0,signal
+46,J4.5,PC5,JB,2,A16,IO,0,signal
+46,J4.6,PC6,JB,3,B15,IO,0,signal
+46,J4.7,PC7,JB,4,B16,IO,0,signal
+46,J4.8,PD6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+46,J4.9,PD7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+47,J4.3,PB3,JB,1,A14,IO,0,signal
+47,J4.4,PC4,JB,2,A16,IO,0,signal
+47,J4.5,PC5,JB,3,B15,IO,0,signal
+47,J4.6,PC6,JB,4,B16,IO,0,signal
+47,J4.7,PC7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+47,J4.8,PD6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+48,J4.2,PF3,JB,1,A14,IO,0,signal
+48,J4.3,PB3,JB,2,A16,IO,0,signal
+48,J4.4,PC4,JB,3,B15,IO,0,signal
+48,J4.5,PC5,JB,4,B16,IO,0,signal
+48,J4.6,PC6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+48,J4.7,PC7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+49,J4.4,PC4,JC,1,K17,IO,0,signal
+49,J4.5,PC5,JC,2,M18,IO,0,signal
+49,J4.6,PC6,JC,3,N17,IO,0,signal
+49,J4.7,PC7,JC,4,P18,IO,0,signal
+49,J4.8,PD6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+49,J4.9,PD7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+50,J4.3,PB3,JC,1,K17,IO,0,signal
+50,J4.4,PC4,JC,2,M18,IO,0,signal
+50,J4.5,PC5,JC,3,N17,IO,0,signal
+50,J4.6,PC6,JC,4,P18,IO,0,signal
+50,J4.7,PC7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+50,J4.8,PD6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+51,J4.2,PF3,JC,1,K17,IO,0,signal
+51,J4.3,PB3,JC,2,M18,IO,0,signal
+51,J4.4,PC4,JC,3,N17,IO,0,signal
+51,J4.5,PC5,JC,4,P18,IO,0,signal
+51,J4.6,PC6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+51,J4.7,PC7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+52,J4.1,PF2,JC,1,K17,IO,0,signal
+52,J4.2,PF3,JC,2,M18,IO,0,signal
+52,J4.3,PB3,JC,3,N17,IO,0,signal
+52,J4.4,PC4,JC,4,P18,IO,0,signal
+52,J4.5,PC5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+52,J4.6,PC6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+53,J4.4,PC4,JA,1,J1,IO,0,signal
+53,J4.5,PC5,JA,2,L2,IO,0,signal
+53,J4.6,PC6,JA,3,J2,IO,0,signal
+53,J4.7,PC7,JA,4,G2,IO,0,signal
+53,J4.8,PD6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+53,J4.9,PD7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+54,J4.3,PB3,JA,1,J1,IO,0,signal
+54,J4.4,PC4,JA,2,L2,IO,0,signal
+54,J4.5,PC5,JA,3,J2,IO,0,signal
+54,J4.6,PC6,JA,4,G2,IO,0,signal
+54,J4.7,PC7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+54,J4.8,PD6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+55,J4.2,PF3,JA,1,J1,IO,0,signal
+55,J4.3,PB3,JA,2,L2,IO,0,signal
+55,J4.4,PC4,JA,3,J2,IO,0,signal
+55,J4.5,PC5,JA,4,G2,IO,0,signal
+55,J4.6,PC6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+55,J4.7,PC7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+56,J4.1,PF2,JA,1,J1,IO,0,signal
+56,J4.2,PF3,JA,2,L2,IO,0,signal
+56,J4.3,PB3,JA,3,J2,IO,0,signal
+56,J4.4,PC4,JA,4,G2,IO,0,signal
+56,J4.5,PC5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+56,J4.6,PC6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+57,J4.1,PF2,JC,2,M18,IO,0,signal
+57,J4.2,PF3,JC,3,N17,IO,0,signal
+57,J4.3,PB3,JC,4,P18,IO,0,signal
+57,J4.4,PC4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+57,J4.5,PC5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+58,J4.1,PF2,JA,2,L2,IO,0,signal
+58,J4.2,PF3,JA,3,J2,IO,0,signal
+58,J4.3,PB3,JA,4,G2,IO,0,signal
+58,J4.4,PC4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+58,J4.5,PC5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+59,J3.7,PE1,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+59,J3.8,PE2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+59,J3.9,PE3,JC,4,P18,IO,0,signal
+59,J3.10,PF1,JC,3,N17,IO,0,signal
+60,J3.7,PE1,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+60,J3.8,PE2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+60,J3.9,PE3,JA,4,G2,IO,0,signal
+60,J3.10,PF1,JA,3,J2,IO,0,signal
+61,J3.8,PE2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+61,J3.9,PE3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+61,J3.10,PF1,JC,4,P18,IO,0,signal
+62,J3.8,PE2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+62,J3.9,PE3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+62,J3.10,PF1,JA,4,G2,IO,0,signal
+63,J2.2,PB2,JC,1,K17,IO,0,signal
+63,J2.3,PE0,JC,2,M18,IO,0,signal
+63,J2.4,PF0,JC,3,N17,IO,0,signal
+63,J2.5,RESET,JC,4,P18,IO,1,reset line on an FPGA pin: must stay an input
+63,J2.6,PB7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+63,J2.7,PB6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+63,J4.2,PF3,JC,7,L17,IO,0,signal
+63,J4.3,PB3,JC,8,M19,IO,0,signal
+63,J4.4,PC4,JC,9,P17,IO,0,signal
+63,J4.5,PC5,JC,10,R18,IO,0,signal
+63,J4.6,PC6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+63,J4.7,PC7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+64,J2.2,PB2,JA,1,J1,IO,0,signal
+64,J2.3,PE0,JA,2,L2,IO,0,signal
+64,J2.4,PF0,JA,3,J2,IO,0,signal
+64,J2.5,RESET,JA,4,G2,IO,1,reset line on an FPGA pin: must stay an input
+64,J2.6,PB7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+64,J2.7,PB6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+64,J4.2,PF3,JA,7,H1,IO,0,signal
+64,J4.3,PB3,JA,8,K2,IO,0,signal
+64,J4.4,PC4,JA,9,H2,IO,0,signal
+64,J4.5,PC5,JA,10,G3,IO,0,signal
+64,J4.6,PC6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+64,J4.7,PC7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+65,J4.7,PC7,JXADC,1,J3,IO,0,signal
+65,J4.8,PD6,JXADC,2,L3,IO,0,signal
+65,J4.9,PD7,JXADC,3,M2,IO,0,signal
+65,J4.10,PF4,JXADC,4,N2,IO,0,signal
+66,J4.8,PD6,JXADC,1,J3,IO,0,signal
+66,J4.9,PD7,JXADC,2,L3,IO,0,signal
+66,J4.10,PF4,JXADC,3,M2,IO,0,signal
+67,J4.9,PD7,JXADC,1,J3,IO,0,signal
+67,J4.10,PF4,JXADC,2,L3,IO,0,signal
+68,J4.10,PF4,JXADC,1,J3,IO,0,signal
+69,J4.1,PF2,JXADC,1,J3,IO,0,signal
+69,J4.2,PF3,JXADC,2,L3,IO,0,signal
+69,J4.3,PB3,JXADC,3,M2,IO,0,signal
+69,J4.4,PC4,JXADC,4,N2,IO,0,signal
+69,J4.5,PC5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+69,J4.6,PC6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+69,J4.10,PF4,JA,1,J1,IO,0,signal
+70,J4.1,PF2,JXADC,2,L3,IO,0,signal
+70,J4.2,PF3,JXADC,3,M2,IO,0,signal
+70,J4.3,PB3,JXADC,4,N2,IO,0,signal
+70,J4.4,PC4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+70,J4.5,PC5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+70,J4.9,PD7,JA,1,J1,IO,0,signal
+70,J4.10,PF4,JA,2,L2,IO,0,signal
+71,J4.1,PF2,JXADC,3,M2,IO,0,signal
+71,J4.2,PF3,JXADC,4,N2,IO,0,signal
+71,J4.3,PB3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+71,J4.4,PC4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+71,J4.8,PD6,JA,1,J1,IO,0,signal
+71,J4.9,PD7,JA,2,L2,IO,0,signal
+71,J4.10,PF4,JA,3,J2,IO,0,signal
+72,J4.4,PC4,JXADC,1,J3,IO,0,signal
+72,J4.5,PC5,JXADC,2,L3,IO,0,signal
+72,J4.6,PC6,JXADC,3,M2,IO,0,signal
+72,J4.7,PC7,JXADC,4,N2,IO,0,signal
+72,J4.8,PD6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+72,J4.9,PD7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+73,J4.3,PB3,JXADC,1,J3,IO,0,signal
+73,J4.4,PC4,JXADC,2,L3,IO,0,signal
+73,J4.5,PC5,JXADC,3,M2,IO,0,signal
+73,J4.6,PC6,JXADC,4,N2,IO,0,signal
+73,J4.7,PC7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+73,J4.8,PD6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+74,J4.2,PF3,JXADC,1,J3,IO,0,signal
+74,J4.3,PB3,JXADC,2,L3,IO,0,signal
+74,J4.4,PC4,JXADC,3,M2,IO,0,signal
+74,J4.5,PC5,JXADC,4,N2,IO,0,signal
+74,J4.6,PC6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+74,J4.7,PC7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+75,J3.10,PF1,JC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+76,J3.10,PF1,JA,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+77,J4.1,PF2,JC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+78,J4.1,PF2,JA,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+79,J4.1,PF2,JB,4,B16,IO,0,signal
+79,J4.2,PF3,JB,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+79,J4.3,PB3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+79,J4.7,PC7,JC,1,K17,IO,0,signal
+79,J4.8,PD6,JC,2,M18,IO,0,signal
+79,J4.9,PD7,JC,3,N17,IO,0,signal
+79,J4.10,PF4,JC,4,P18,IO,0,signal
+80,J3.9,PE3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+80,J3.10,PF1,JC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+81,J3.9,PE3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+81,J3.10,PF1,JA,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+82,J4.1,PF2,JC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+82,J4.2,PF3,JC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+83,J4.1,PF2,JA,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+83,J4.2,PF3,JA,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+84,J4.1,PF2,JB,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+84,J4.2,PF3,JB,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+84,J4.6,PC6,JC,1,K17,IO,0,signal
+84,J4.7,PC7,JC,2,M18,IO,0,signal
+84,J4.8,PD6,JC,3,N17,IO,0,signal
+84,J4.9,PD7,JC,4,P18,IO,0,signal
+84,J4.10,PF4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+85,J2.1,GND,JC,5,,GND,0,ground to ground
+85,J2.2,PB2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+85,J4.1,PF2,JC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+85,J4.2,PF3,JC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+86,J2.1,GND,JA,5,,GND,0,ground to ground
+86,J2.2,PB2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+86,J4.1,PF2,JA,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+86,J4.2,PF3,JA,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+87,J4.1,PF2,JXADC,4,N2,IO,0,signal
+87,J4.2,PF3,JXADC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+87,J4.3,PB3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+87,J4.7,PC7,JA,1,J1,IO,0,signal
+87,J4.8,PD6,JA,2,L2,IO,0,signal
+87,J4.9,PD7,JA,3,J2,IO,0,signal
+87,J4.10,PF4,JA,4,G2,IO,0,signal
+88,J4.1,PF2,JXADC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+88,J4.2,PF3,JXADC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+88,J4.6,PC6,JA,1,J1,IO,0,signal
+88,J4.7,PC7,JA,2,L2,IO,0,signal
+88,J4.8,PD6,JA,3,J2,IO,0,signal
+88,J4.9,PD7,JA,4,G2,IO,0,signal
+88,J4.10,PF4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+89,J1.7,PB4,JB,7,A15,IO,0,signal
+89,J1.8,PA5,JB,8,A17,IO,0,signal
+89,J1.9,PA6,JB,9,C15,IO,0,signal
+89,J1.10,PA7,JB,10,C16,IO,0,signal
+89,J3.7,PE1,JB,1,A14,IO,0,signal
+89,J3.8,PE2,JB,2,A16,IO,0,signal
+89,J3.9,PE3,JB,3,B15,IO,0,signal
+89,J3.10,PF1,JB,4,B16,IO,0,signal
+90,J1.8,PA5,JB,7,A15,IO,0,signal
+90,J1.9,PA6,JB,8,A17,IO,0,signal
+90,J1.10,PA7,JB,9,C15,IO,0,signal
+90,J3.8,PE2,JB,1,A14,IO,0,signal
+90,J3.9,PE3,JB,2,A16,IO,0,signal
+90,J3.10,PF1,JB,3,B15,IO,0,signal
+91,J1.9,PA6,JB,7,A15,IO,0,signal
+91,J1.10,PA7,JB,8,A17,IO,0,signal
+91,J3.9,PE3,JB,1,A14,IO,0,signal
+91,J3.10,PF1,JB,2,A16,IO,0,signal
+92,J1.7,PB4,JB,1,A14,IO,0,signal
+92,J1.8,PA5,JB,2,A16,IO,0,signal
+92,J1.9,PA6,JB,3,B15,IO,0,signal
+92,J1.10,PA7,JB,4,B16,IO,0,signal
+93,J3.7,PE1,JB,7,A15,IO,0,signal
+93,J3.8,PE2,JB,8,A17,IO,0,signal
+93,J3.9,PE3,JB,9,C15,IO,0,signal
+93,J3.10,PF1,JB,10,C16,IO,0,signal
+94,J4.1,PF2,JB,10,C16,IO,0,signal
+94,J4.2,PF3,JB,9,C15,IO,0,signal
+94,J4.3,PB3,JB,8,A17,IO,0,signal
+94,J4.4,PC4,JB,7,A15,IO,0,signal
+95,J1.8,PA5,JB,1,A14,IO,0,signal
+95,J1.9,PA6,JB,2,A16,IO,0,signal
+95,J1.10,PA7,JB,3,B15,IO,0,signal
+96,J3.8,PE2,JB,7,A15,IO,0,signal
+96,J3.9,PE3,JB,8,A17,IO,0,signal
+96,J3.10,PF1,JB,9,C15,IO,0,signal
+97,J4.1,PF2,JB,9,C15,IO,0,signal
+97,J4.2,PF3,JB,8,A17,IO,0,signal
+97,J4.3,PB3,JB,7,A15,IO,0,signal
+98,J1.10,PA7,JB,7,A15,IO,0,signal
+98,J3.10,PF1,JB,1,A14,IO,0,signal
+99,J1.9,PA6,JB,1,A14,IO,0,signal
+99,J1.10,PA7,JB,2,A16,IO,0,signal
+100,J3.9,PE3,JB,7,A15,IO,0,signal
+100,J3.10,PF1,JB,8,A17,IO,0,signal
+101,J4.1,PF2,JB,8,A17,IO,0,signal
+101,J4.2,PF3,JB,7,A15,IO,0,signal
+102,J1.10,PA7,JB,1,A14,IO,0,signal
+103,J3.10,PF1,JB,7,A15,IO,0,signal
+104,J4.1,PF2,JB,7,A15,IO,0,signal
+105,J2.1,GND,JB,10,C16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+105,J2.2,PB2,JB,9,C15,IO,0,signal
+105,J2.3,PE0,JB,8,A17,IO,0,signal
+105,J2.4,PF0,JB,7,A15,IO,0,signal
+105,J4.1,PF2,JB,4,B16,IO,0,signal
+105,J4.2,PF3,JB,3,B15,IO,0,signal
+105,J4.3,PB3,JB,2,A16,IO,0,signal
+105,J4.4,PC4,JB,1,A14,IO,0,signal
+106,J2.1,GND,JB,9,C15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+106,J2.2,PB2,JB,8,A17,IO,0,signal
+106,J2.3,PE0,JB,7,A15,IO,0,signal
+106,J4.1,PF2,JB,3,B15,IO,0,signal
+106,J4.2,PF3,JB,2,A16,IO,0,signal
+106,J4.3,PB3,JB,1,A14,IO,0,signal
+107,J1.6,PE5,JB,1,A14,IO,0,signal
+107,J1.7,PB4,JB,2,A16,IO,0,signal
+107,J1.8,PA5,JB,3,B15,IO,0,signal
+107,J1.9,PA6,JB,4,B16,IO,0,signal
+107,J1.10,PA7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+108,J2.1,GND,JB,4,B16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+108,J2.2,PB2,JB,3,B15,IO,0,signal
+108,J2.3,PE0,JB,2,A16,IO,0,signal
+108,J2.4,PF0,JB,1,A14,IO,0,signal
+109,J2.1,GND,JB,5,,GND,0,ground to ground
+109,J2.2,PB2,JB,4,B16,IO,0,signal
+109,J2.3,PE0,JB,3,B15,IO,0,signal
+109,J2.4,PF0,JB,2,A16,IO,0,signal
+109,J2.5,RESET,JB,1,A14,IO,1,reset line on an FPGA pin: must stay an input
+110,J2.1,GND,JB,3,B15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+110,J2.2,PB2,JB,2,A16,IO,0,signal
+110,J2.3,PE0,JB,1,A14,IO,0,signal
+111,J2.1,GND,JB,2,A16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+111,J2.2,PB2,JB,1,A14,IO,0,signal
+112,J2.1,GND,JB,1,A14,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+113,J2.10,PA2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+114,J2.10,PA2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+115,J4.1,PF2,JC,7,L17,IO,0,signal
+115,J4.5,PC5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+115,J4.6,PC6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+115,J4.7,PC7,JB,10,C16,IO,0,signal
+115,J4.8,PD6,JB,9,C15,IO,0,signal
+115,J4.9,PD7,JB,8,A17,IO,0,signal
+115,J4.10,PF4,JB,7,A15,IO,0,signal
+116,J4.1,PF2,JC,8,M19,IO,0,signal
+116,J4.2,PF3,JC,7,L17,IO,0,signal
+116,J4.6,PC6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+116,J4.7,PC7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+116,J4.8,PD6,JB,10,C16,IO,0,signal
+116,J4.9,PD7,JB,9,C15,IO,0,signal
+116,J4.10,PF4,JB,8,A17,IO,0,signal
+117,J4.1,PF2,JC,9,P17,IO,0,signal
+117,J4.2,PF3,JC,8,M19,IO,0,signal
+117,J4.3,PB3,JC,7,L17,IO,0,signal
+117,J4.7,PC7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+117,J4.8,PD6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+117,J4.9,PD7,JB,10,C16,IO,0,signal
+117,J4.10,PF4,JB,9,C15,IO,0,signal
+118,J4.1,PF2,JC,10,R18,IO,0,signal
+118,J4.2,PF3,JC,9,P17,IO,0,signal
+118,J4.3,PB3,JC,8,M19,IO,0,signal
+118,J4.4,PC4,JC,7,L17,IO,0,signal
+118,J4.8,PD6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+118,J4.9,PD7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+118,J4.10,PF4,JB,10,C16,IO,0,signal
+119,J1.5,PE4,JB,1,A14,IO,0,signal
+119,J1.6,PE5,JB,2,A16,IO,0,signal
+119,J1.7,PB4,JB,3,B15,IO,0,signal
+119,J1.8,PA5,JB,4,B16,IO,0,signal
+119,J1.9,PA6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+119,J1.10,PA7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+120,J1.4,PB1,JB,1,A14,IO,0,signal
+120,J1.5,PE4,JB,2,A16,IO,0,signal
+120,J1.6,PE5,JB,3,B15,IO,0,signal
+120,J1.7,PB4,JB,4,B16,IO,0,signal
+120,J1.8,PA5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+120,J1.9,PA6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+121,J3.4,PD1,JB,7,A15,IO,0,signal
+121,J3.5,PD2,JB,8,A17,IO,0,signal
+121,J3.6,PD3,JB,9,C15,IO,0,signal
+121,J3.7,PE1,JB,10,C16,IO,0,signal
+121,J3.8,PE2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+121,J3.9,PE3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+122,J1.3,PB0,JB,1,A14,IO,0,signal
+122,J1.4,PB1,JB,2,A16,IO,0,signal
+122,J1.5,PE4,JB,3,B15,IO,0,signal
+122,J1.6,PE5,JB,4,B16,IO,0,signal
+122,J1.7,PB4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+122,J1.8,PA5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+123,J3.3,PD0,JB,7,A15,IO,0,signal
+123,J3.4,PD1,JB,8,A17,IO,0,signal
+123,J3.5,PD2,JB,9,C15,IO,0,signal
+123,J3.6,PD3,JB,10,C16,IO,0,signal
+123,J3.7,PE1,JB,11,,GND,1,Tiva pin on ground: must stay an input
+123,J3.8,PE2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+124,J1.2,PB5,JB,1,A14,IO,0,signal
+124,J1.3,PB0,JB,2,A16,IO,0,signal
+124,J1.4,PB1,JB,3,B15,IO,0,signal
+124,J1.5,PE4,JB,4,B16,IO,0,signal
+124,J1.6,PE5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+124,J1.7,PB4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+125,J1.4,PB1,JC,1,K17,IO,0,signal
+125,J1.5,PE4,JC,2,M18,IO,0,signal
+125,J1.6,PE5,JC,3,N17,IO,0,signal
+125,J1.7,PB4,JC,4,P18,IO,0,signal
+125,J1.8,PA5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+125,J1.9,PA6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+126,J3.4,PD1,JC,7,L17,IO,0,signal
+126,J3.5,PD2,JC,8,M19,IO,0,signal
+126,J3.6,PD3,JC,9,P17,IO,0,signal
+126,J3.7,PE1,JC,10,R18,IO,0,signal
+126,J3.8,PE2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+126,J3.9,PE3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+127,J1.3,PB0,JC,1,K17,IO,0,signal
+127,J1.4,PB1,JC,2,M18,IO,0,signal
+127,J1.5,PE4,JC,3,N17,IO,0,signal
+127,J1.6,PE5,JC,4,P18,IO,0,signal
+127,J1.7,PB4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+127,J1.8,PA5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+128,J3.3,PD0,JC,7,L17,IO,0,signal
+128,J3.4,PD1,JC,8,M19,IO,0,signal
+128,J3.5,PD2,JC,9,P17,IO,0,signal
+128,J3.6,PD3,JC,10,R18,IO,0,signal
+128,J3.7,PE1,JC,11,,GND,1,Tiva pin on ground: must stay an input
+128,J3.8,PE2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+129,J1.2,PB5,JC,1,K17,IO,0,signal
+129,J1.3,PB0,JC,2,M18,IO,0,signal
+129,J1.4,PB1,JC,3,N17,IO,0,signal
+129,J1.5,PE4,JC,4,P18,IO,0,signal
+129,J1.6,PE5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+129,J1.7,PB4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+130,J1.4,PB1,JA,1,J1,IO,0,signal
+130,J1.5,PE4,JA,2,L2,IO,0,signal
+130,J1.6,PE5,JA,3,J2,IO,0,signal
+130,J1.7,PB4,JA,4,G2,IO,0,signal
+130,J1.8,PA5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+130,J1.9,PA6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+131,J3.4,PD1,JA,7,H1,IO,0,signal
+131,J3.5,PD2,JA,8,K2,IO,0,signal
+131,J3.6,PD3,JA,9,H2,IO,0,signal
+131,J3.7,PE1,JA,10,G3,IO,0,signal
+131,J3.8,PE2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+131,J3.9,PE3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+132,J1.3,PB0,JA,1,J1,IO,0,signal
+132,J1.4,PB1,JA,2,L2,IO,0,signal
+132,J1.5,PE4,JA,3,J2,IO,0,signal
+132,J1.6,PE5,JA,4,G2,IO,0,signal
+132,J1.7,PB4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+132,J1.8,PA5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+133,J3.3,PD0,JA,7,H1,IO,0,signal
+133,J3.4,PD1,JA,8,K2,IO,0,signal
+133,J3.5,PD2,JA,9,H2,IO,0,signal
+133,J3.6,PD3,JA,10,G3,IO,0,signal
+133,J3.7,PE1,JA,11,,GND,1,Tiva pin on ground: must stay an input
+133,J3.8,PE2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+134,J1.2,PB5,JA,1,J1,IO,0,signal
+134,J1.3,PB0,JA,2,L2,IO,0,signal
+134,J1.4,PB1,JA,3,J2,IO,0,signal
+134,J1.5,PE4,JA,4,G2,IO,0,signal
+134,J1.6,PE5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+134,J1.7,PB4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+135,J4.3,PB3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+135,J4.4,PC4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+135,J4.5,PC5,JB,10,C16,IO,0,signal
+135,J4.6,PC6,JB,9,C15,IO,0,signal
+135,J4.7,PC7,JB,8,A17,IO,0,signal
+135,J4.8,PD6,JB,7,A15,IO,0,signal
+136,J4.4,PC4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+136,J4.5,PC5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+136,J4.6,PC6,JB,10,C16,IO,0,signal
+136,J4.7,PC7,JB,9,C15,IO,0,signal
+136,J4.8,PD6,JB,8,A17,IO,0,signal
+136,J4.9,PD7,JB,7,A15,IO,0,signal
+137,J4.3,PB3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+137,J4.4,PC4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+137,J4.5,PC5,JC,10,R18,IO,0,signal
+137,J4.6,PC6,JC,9,P17,IO,0,signal
+137,J4.7,PC7,JC,8,M19,IO,0,signal
+137,J4.8,PD6,JC,7,L17,IO,0,signal
+138,J4.4,PC4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+138,J4.5,PC5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+138,J4.6,PC6,JC,10,R18,IO,0,signal
+138,J4.7,PC7,JC,9,P17,IO,0,signal
+138,J4.8,PD6,JC,8,M19,IO,0,signal
+138,J4.9,PD7,JC,7,L17,IO,0,signal
+139,J4.5,PC5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+139,J4.6,PC6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+139,J4.7,PC7,JC,10,R18,IO,0,signal
+139,J4.8,PD6,JC,9,P17,IO,0,signal
+139,J4.9,PD7,JC,8,M19,IO,0,signal
+139,J4.10,PF4,JC,7,L17,IO,0,signal
+140,J4.3,PB3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+140,J4.4,PC4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+140,J4.5,PC5,JA,10,G3,IO,0,signal
+140,J4.6,PC6,JA,9,H2,IO,0,signal
+140,J4.7,PC7,JA,8,K2,IO,0,signal
+140,J4.8,PD6,JA,7,H1,IO,0,signal
+141,J4.4,PC4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+141,J4.5,PC5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+141,J4.6,PC6,JA,10,G3,IO,0,signal
+141,J4.7,PC7,JA,9,H2,IO,0,signal
+141,J4.8,PD6,JA,8,K2,IO,0,signal
+141,J4.9,PD7,JA,7,H1,IO,0,signal
+142,J4.5,PC5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+142,J4.6,PC6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+142,J4.7,PC7,JA,10,G3,IO,0,signal
+142,J4.8,PD6,JA,9,H2,IO,0,signal
+142,J4.9,PD7,JA,8,K2,IO,0,signal
+142,J4.10,PF4,JA,7,H1,IO,0,signal
+143,J2.6,PB7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+143,J2.7,PB6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+143,J2.8,PA4,JC,4,P18,IO,0,signal
+143,J2.9,PA3,JC,3,N17,IO,0,signal
+143,J2.10,PA2,JC,2,M18,IO,0,signal
+144,J4.6,PC6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+144,J4.7,PC7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+144,J4.8,PD6,JC,10,R18,IO,0,signal
+144,J4.9,PD7,JC,9,P17,IO,0,signal
+144,J4.10,PF4,JC,8,M19,IO,0,signal
+145,J2.6,PB7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+145,J2.7,PB6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+145,J2.8,PA4,JA,4,G2,IO,0,signal
+145,J2.9,PA3,JA,3,J2,IO,0,signal
+145,J2.10,PA2,JA,2,L2,IO,0,signal
+146,J4.6,PC6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+146,J4.7,PC7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+146,J4.8,PD6,JA,10,G3,IO,0,signal
+146,J4.9,PD7,JA,9,H2,IO,0,signal
+146,J4.10,PF4,JA,8,K2,IO,0,signal
+147,J2.7,PB6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+147,J2.8,PA4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+147,J2.9,PA3,JC,4,P18,IO,0,signal
+147,J2.10,PA2,JC,3,N17,IO,0,signal
+148,J4.7,PC7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+148,J4.8,PD6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+148,J4.9,PD7,JC,10,R18,IO,0,signal
+148,J4.10,PF4,JC,9,P17,IO,0,signal
+149,J2.7,PB6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+149,J2.8,PA4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+149,J2.9,PA3,JA,4,G2,IO,0,signal
+149,J2.10,PA2,JA,3,J2,IO,0,signal
+150,J4.7,PC7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+150,J4.8,PD6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+150,J4.9,PD7,JA,10,G3,IO,0,signal
+150,J4.10,PF4,JA,9,H2,IO,0,signal
+151,J2.8,PA4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+151,J2.9,PA3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+151,J2.10,PA2,JC,4,P18,IO,0,signal
+152,J4.8,PD6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+152,J4.9,PD7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+152,J4.10,PF4,JC,10,R18,IO,0,signal
+153,J2.8,PA4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+153,J2.9,PA3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+153,J2.10,PA2,JA,4,G2,IO,0,signal
+154,J4.8,PD6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+154,J4.9,PD7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+154,J4.10,PF4,JA,10,G3,IO,0,signal
+155,J2.9,PA3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+155,J2.10,PA2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+156,J4.9,PD7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+156,J4.10,PF4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+157,J2.9,PA3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+157,J2.10,PA2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+158,J4.9,PD7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+158,J4.10,PF4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+159,J1.1,3V3,JB,1,A14,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+159,J1.2,PB5,JB,2,A16,IO,0,signal
+159,J1.3,PB0,JB,3,B15,IO,0,signal
+159,J1.4,PB1,JB,4,B16,IO,0,signal
+159,J1.5,PE4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+159,J1.6,PE5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+159,J1.10,PA7,JC,1,K17,IO,0,signal
+160,J1.1,3V3,JB,2,A16,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+160,J1.2,PB5,JB,3,B15,IO,0,signal
+160,J1.3,PB0,JB,4,B16,IO,0,signal
+160,J1.4,PB1,JB,5,,GND,1,Tiva pin on ground: must stay an input
+160,J1.5,PE4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+160,J1.9,PA6,JC,1,K17,IO,0,signal
+160,J1.10,PA7,JC,2,M18,IO,0,signal
+161,J1.1,3V3,JB,3,B15,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+161,J1.2,PB5,JB,4,B16,IO,0,signal
+161,J1.3,PB0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+161,J1.4,PB1,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+161,J1.8,PA5,JC,1,K17,IO,0,signal
+161,J1.9,PA6,JC,2,M18,IO,0,signal
+161,J1.10,PA7,JC,3,N17,IO,0,signal
+162,J1.1,3V3,JB,4,B16,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+162,J1.2,PB5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+162,J1.3,PB0,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+162,J1.7,PB4,JC,1,K17,IO,0,signal
+162,J1.8,PA5,JC,2,M18,IO,0,signal
+162,J1.9,PA6,JC,3,N17,IO,0,signal
+162,J1.10,PA7,JC,4,P18,IO,0,signal
+163,J2.1,GND,JC,2,M18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+163,J2.2,PB2,JC,1,K17,IO,0,signal
+163,J2.6,PB7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+163,J2.7,PB6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+163,J2.8,PA4,JB,4,B16,IO,0,signal
+163,J2.9,PA3,JB,3,B15,IO,0,signal
+163,J2.10,PA2,JB,2,A16,IO,0,signal
+164,J2.1,GND,JC,3,N17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+164,J2.2,PB2,JC,2,M18,IO,0,signal
+164,J2.3,PE0,JC,1,K17,IO,0,signal
+164,J2.7,PB6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+164,J2.8,PA4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+164,J2.9,PA3,JB,4,B16,IO,0,signal
+164,J2.10,PA2,JB,3,B15,IO,0,signal
+165,J2.1,GND,JC,4,P18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+165,J2.2,PB2,JC,3,N17,IO,0,signal
+165,J2.3,PE0,JC,2,M18,IO,0,signal
+165,J2.4,PF0,JC,1,K17,IO,0,signal
+165,J2.8,PA4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+165,J2.9,PA3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+165,J2.10,PA2,JB,4,B16,IO,0,signal
+166,J3.2,GND,JB,7,A15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+166,J3.3,PD0,JB,8,A17,IO,0,signal
+166,J3.4,PD1,JB,9,C15,IO,0,signal
+166,J3.5,PD2,JB,10,C16,IO,0,signal
+166,J3.6,PD3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+166,J3.7,PE1,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+167,J3.2,GND,JC,7,L17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+167,J3.3,PD0,JC,8,M19,IO,0,signal
+167,J3.4,PD1,JC,9,P17,IO,0,signal
+167,J3.5,PD2,JC,10,R18,IO,0,signal
+167,J3.6,PD3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+167,J3.7,PE1,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+168,J1.1,3V3,JC,1,K17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+168,J1.2,PB5,JC,2,M18,IO,0,signal
+168,J1.3,PB0,JC,3,N17,IO,0,signal
+168,J1.4,PB1,JC,4,P18,IO,0,signal
+168,J1.5,PE4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+168,J1.6,PE5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+169,J3.2,GND,JA,7,H1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+169,J3.3,PD0,JA,8,K2,IO,0,signal
+169,J3.4,PD1,JA,9,H2,IO,0,signal
+169,J3.5,PD2,JA,10,G3,IO,0,signal
+169,J3.6,PD3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+169,J3.7,PE1,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+170,J1.1,3V3,JA,1,J1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+170,J1.2,PB5,JA,2,L2,IO,0,signal
+170,J1.3,PB0,JA,3,J2,IO,0,signal
+170,J1.4,PB1,JA,4,G2,IO,0,signal
+170,J1.5,PE4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+170,J1.6,PE5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+171,J2.2,PB2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+171,J2.3,PE0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+171,J2.4,PF0,JB,4,B16,IO,0,signal
+171,J2.5,RESET,JB,3,B15,IO,1,reset line on an FPGA pin: must stay an input
+171,J2.6,PB7,JB,2,A16,IO,0,signal
+171,J2.7,PB6,JB,1,A14,IO,0,signal
+172,J2.3,PE0,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+172,J2.4,PF0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+172,J2.5,RESET,JB,4,B16,IO,1,reset line on an FPGA pin: must stay an input
+172,J2.6,PB7,JB,3,B15,IO,0,signal
+172,J2.7,PB6,JB,2,A16,IO,0,signal
+172,J2.8,PA4,JB,1,A14,IO,0,signal
+173,J2.1,GND,JC,5,,GND,0,ground to ground
+173,J2.2,PB2,JC,4,P18,IO,0,signal
+173,J2.3,PE0,JC,3,N17,IO,0,signal
+173,J2.4,PF0,JC,2,M18,IO,0,signal
+173,J2.5,RESET,JC,1,K17,IO,1,reset line on an FPGA pin: must stay an input
+173,J2.9,PA3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+173,J2.10,PA2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+174,J2.2,PB2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+174,J2.3,PE0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+174,J2.4,PF0,JC,4,P18,IO,0,signal
+174,J2.5,RESET,JC,3,N17,IO,1,reset line on an FPGA pin: must stay an input
+174,J2.6,PB7,JC,2,M18,IO,0,signal
+174,J2.7,PB6,JC,1,K17,IO,0,signal
+175,J2.3,PE0,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+175,J2.4,PF0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+175,J2.5,RESET,JC,4,P18,IO,1,reset line on an FPGA pin: must stay an input
+175,J2.6,PB7,JC,3,N17,IO,0,signal
+175,J2.7,PB6,JC,2,M18,IO,0,signal
+175,J2.8,PA4,JC,1,K17,IO,0,signal
+176,J2.2,PB2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+176,J2.3,PE0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+176,J2.4,PF0,JA,4,G2,IO,0,signal
+176,J2.5,RESET,JA,3,J2,IO,1,reset line on an FPGA pin: must stay an input
+176,J2.6,PB7,JA,2,L2,IO,0,signal
+176,J2.7,PB6,JA,1,J1,IO,0,signal
+177,J2.3,PE0,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+177,J2.4,PF0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+177,J2.5,RESET,JA,4,G2,IO,1,reset line on an FPGA pin: must stay an input
+177,J2.6,PB7,JA,3,J2,IO,0,signal
+177,J2.7,PB6,JA,2,L2,IO,0,signal
+177,J2.8,PA4,JA,1,J1,IO,0,signal
+178,J1.1,3V3,JC,2,M18,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+178,J1.2,PB5,JC,3,N17,IO,0,signal
+178,J1.3,PB0,JC,4,P18,IO,0,signal
+178,J1.4,PB1,JC,5,,GND,1,Tiva pin on ground: must stay an input
+178,J1.5,PE4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+179,J1.1,3V3,JA,2,L2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+179,J1.2,PB5,JA,3,J2,IO,0,signal
+179,J1.3,PB0,JA,4,G2,IO,0,signal
+179,J1.4,PB1,JA,5,,GND,1,Tiva pin on ground: must stay an input
+179,J1.5,PE4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+180,J1.1,3V3,JC,3,N17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+180,J1.2,PB5,JC,4,P18,IO,0,signal
+180,J1.3,PB0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+180,J1.4,PB1,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+181,J1.1,3V3,JA,3,J2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+181,J1.2,PB5,JA,4,G2,IO,0,signal
+181,J1.3,PB0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+181,J1.4,PB1,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+182,J1.1,3V3,JC,4,P18,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+182,J1.2,PB5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+182,J1.3,PB0,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+183,J1.1,3V3,JA,4,G2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+183,J1.2,PB5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+183,J1.3,PB0,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+184,J1.4,PB1,JB,7,A15,IO,0,signal
+184,J1.5,PE4,JB,8,A17,IO,0,signal
+184,J1.6,PE5,JB,9,C15,IO,0,signal
+184,J1.7,PB4,JB,10,C16,IO,0,signal
+184,J1.8,PA5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+184,J1.9,PA6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+184,J3.4,PD1,JB,1,A14,IO,0,signal
+184,J3.5,PD2,JB,2,A16,IO,0,signal
+184,J3.6,PD3,JB,3,B15,IO,0,signal
+184,J3.7,PE1,JB,4,B16,IO,0,signal
+184,J3.8,PE2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+184,J3.9,PE3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+185,J1.3,PB0,JB,7,A15,IO,0,signal
+185,J1.4,PB1,JB,8,A17,IO,0,signal
+185,J1.5,PE4,JB,9,C15,IO,0,signal
+185,J1.6,PE5,JB,10,C16,IO,0,signal
+185,J1.7,PB4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+185,J1.8,PA5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+185,J3.3,PD0,JB,1,A14,IO,0,signal
+185,J3.4,PD1,JB,2,A16,IO,0,signal
+185,J3.5,PD2,JB,3,B15,IO,0,signal
+185,J3.6,PD3,JB,4,B16,IO,0,signal
+185,J3.7,PE1,JB,5,,GND,1,Tiva pin on ground: must stay an input
+185,J3.8,PE2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+186,J1.4,PB1,JC,7,L17,IO,0,signal
+186,J1.5,PE4,JC,8,M19,IO,0,signal
+186,J1.6,PE5,JC,9,P17,IO,0,signal
+186,J1.7,PB4,JC,10,R18,IO,0,signal
+186,J1.8,PA5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+186,J1.9,PA6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+186,J3.4,PD1,JC,1,K17,IO,0,signal
+186,J3.5,PD2,JC,2,M18,IO,0,signal
+186,J3.6,PD3,JC,3,N17,IO,0,signal
+186,J3.7,PE1,JC,4,P18,IO,0,signal
+186,J3.8,PE2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+186,J3.9,PE3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+187,J1.3,PB0,JC,7,L17,IO,0,signal
+187,J1.4,PB1,JC,8,M19,IO,0,signal
+187,J1.5,PE4,JC,9,P17,IO,0,signal
+187,J1.6,PE5,JC,10,R18,IO,0,signal
+187,J1.7,PB4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+187,J1.8,PA5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+187,J3.3,PD0,JC,1,K17,IO,0,signal
+187,J3.4,PD1,JC,2,M18,IO,0,signal
+187,J3.5,PD2,JC,3,N17,IO,0,signal
+187,J3.6,PD3,JC,4,P18,IO,0,signal
+187,J3.7,PE1,JC,5,,GND,1,Tiva pin on ground: must stay an input
+187,J3.8,PE2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+188,J1.4,PB1,JA,7,H1,IO,0,signal
+188,J1.5,PE4,JA,8,K2,IO,0,signal
+188,J1.6,PE5,JA,9,H2,IO,0,signal
+188,J1.7,PB4,JA,10,G3,IO,0,signal
+188,J1.8,PA5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+188,J1.9,PA6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+188,J3.4,PD1,JA,1,J1,IO,0,signal
+188,J3.5,PD2,JA,2,L2,IO,0,signal
+188,J3.6,PD3,JA,3,J2,IO,0,signal
+188,J3.7,PE1,JA,4,G2,IO,0,signal
+188,J3.8,PE2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+188,J3.9,PE3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+189,J1.3,PB0,JA,7,H1,IO,0,signal
+189,J1.4,PB1,JA,8,K2,IO,0,signal
+189,J1.5,PE4,JA,9,H2,IO,0,signal
+189,J1.6,PE5,JA,10,G3,IO,0,signal
+189,J1.7,PB4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+189,J1.8,PA5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+189,J3.3,PD0,JA,1,J1,IO,0,signal
+189,J3.4,PD1,JA,2,L2,IO,0,signal
+189,J3.5,PD2,JA,3,J2,IO,0,signal
+189,J3.6,PD3,JA,4,G2,IO,0,signal
+189,J3.7,PE1,JA,5,,GND,1,Tiva pin on ground: must stay an input
+189,J3.8,PE2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+190,J2.6,PB7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+190,J2.7,PB6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+190,J2.8,PA4,JC,10,R18,IO,0,signal
+190,J2.9,PA3,JC,9,P17,IO,0,signal
+190,J2.10,PA2,JC,8,M19,IO,0,signal
+190,J4.6,PC6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+190,J4.7,PC7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+190,J4.8,PD6,JC,4,P18,IO,0,signal
+190,J4.9,PD7,JC,3,N17,IO,0,signal
+190,J4.10,PF4,JC,2,M18,IO,0,signal
+191,J2.6,PB7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+191,J2.7,PB6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+191,J2.8,PA4,JA,10,G3,IO,0,signal
+191,J2.9,PA3,JA,9,H2,IO,0,signal
+191,J2.10,PA2,JA,8,K2,IO,0,signal
+191,J4.6,PC6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+191,J4.7,PC7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+191,J4.8,PD6,JA,4,G2,IO,0,signal
+191,J4.9,PD7,JA,3,J2,IO,0,signal
+191,J4.10,PF4,JA,2,L2,IO,0,signal
+192,J2.7,PB6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+192,J2.8,PA4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+192,J2.9,PA3,JC,10,R18,IO,0,signal
+192,J2.10,PA2,JC,9,P17,IO,0,signal
+192,J4.7,PC7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+192,J4.8,PD6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+192,J4.9,PD7,JC,4,P18,IO,0,signal
+192,J4.10,PF4,JC,3,N17,IO,0,signal
+193,J2.7,PB6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+193,J2.8,PA4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+193,J2.9,PA3,JA,10,G3,IO,0,signal
+193,J2.10,PA2,JA,9,H2,IO,0,signal
+193,J4.7,PC7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+193,J4.8,PD6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+193,J4.9,PD7,JA,4,G2,IO,0,signal
+193,J4.10,PF4,JA,3,J2,IO,0,signal
+194,J2.8,PA4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+194,J2.9,PA3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+194,J2.10,PA2,JC,10,R18,IO,0,signal
+194,J4.8,PD6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+194,J4.9,PD7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+194,J4.10,PF4,JC,4,P18,IO,0,signal
+195,J2.8,PA4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+195,J2.9,PA3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+195,J2.10,PA2,JA,10,G3,IO,0,signal
+195,J4.8,PD6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+195,J4.9,PD7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+195,J4.10,PF4,JA,4,G2,IO,0,signal
+196,J2.9,PA3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+196,J2.10,PA2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+196,J4.9,PD7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+196,J4.10,PF4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+197,J2.9,PA3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+197,J2.10,PA2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+197,J4.9,PD7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+197,J4.10,PF4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+198,J2.1,GND,JC,9,P17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+198,J2.2,PB2,JC,8,M19,IO,0,signal
+198,J2.3,PE0,JC,7,L17,IO,0,signal
+198,J2.7,PB6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+198,J2.8,PA4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+198,J2.9,PA3,JB,10,C16,IO,0,signal
+198,J2.10,PA2,JB,9,C15,IO,0,signal
+198,J4.1,PF2,JC,3,N17,IO,0,signal
+198,J4.2,PF3,JC,2,M18,IO,0,signal
+198,J4.3,PB3,JC,1,K17,IO,0,signal
+198,J4.7,PC7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+198,J4.8,PD6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+198,J4.9,PD7,JB,4,B16,IO,0,signal
+198,J4.10,PF4,JB,3,B15,IO,0,signal
+199,J2.1,GND,JC,10,R18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+199,J2.2,PB2,JC,9,P17,IO,0,signal
+199,J2.3,PE0,JC,8,M19,IO,0,signal
+199,J2.4,PF0,JC,7,L17,IO,0,signal
+199,J2.8,PA4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+199,J2.9,PA3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+199,J2.10,PA2,JB,10,C16,IO,0,signal
+199,J4.1,PF2,JC,4,P18,IO,0,signal
+199,J4.2,PF3,JC,3,N17,IO,0,signal
+199,J4.3,PB3,JC,2,M18,IO,0,signal
+199,J4.4,PC4,JC,1,K17,IO,0,signal
+199,J4.8,PD6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+199,J4.9,PD7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+199,J4.10,PF4,JB,4,B16,IO,0,signal
+200,J1.2,PB5,JB,7,A15,IO,0,signal
+200,J1.3,PB0,JB,8,A17,IO,0,signal
+200,J1.4,PB1,JB,9,C15,IO,0,signal
+200,J1.5,PE4,JB,10,C16,IO,0,signal
+200,J1.6,PE5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+200,J1.7,PB4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+200,J3.2,GND,JB,1,A14,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+200,J3.3,PD0,JB,2,A16,IO,0,signal
+200,J3.4,PD1,JB,3,B15,IO,0,signal
+200,J3.5,PD2,JB,4,B16,IO,0,signal
+200,J3.6,PD3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+200,J3.7,PE1,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+201,J1.2,PB5,JC,7,L17,IO,0,signal
+201,J1.3,PB0,JC,8,M19,IO,0,signal
+201,J1.4,PB1,JC,9,P17,IO,0,signal
+201,J1.5,PE4,JC,10,R18,IO,0,signal
+201,J1.6,PE5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+201,J1.7,PB4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+201,J3.2,GND,JC,1,K17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+201,J3.3,PD0,JC,2,M18,IO,0,signal
+201,J3.4,PD1,JC,3,N17,IO,0,signal
+201,J3.5,PD2,JC,4,P18,IO,0,signal
+201,J3.6,PD3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+201,J3.7,PE1,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+202,J1.2,PB5,JA,7,H1,IO,0,signal
+202,J1.3,PB0,JA,8,K2,IO,0,signal
+202,J1.4,PB1,JA,9,H2,IO,0,signal
+202,J1.5,PE4,JA,10,G3,IO,0,signal
+202,J1.6,PE5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+202,J1.7,PB4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+202,J3.2,GND,JA,1,J1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+202,J3.3,PD0,JA,2,L2,IO,0,signal
+202,J3.4,PD1,JA,3,J2,IO,0,signal
+202,J3.5,PD2,JA,4,G2,IO,0,signal
+202,J3.6,PD3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+202,J3.7,PE1,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+203,J1.7,PB4,JXADC,7,K3,IO,0,signal
+203,J1.8,PA5,JXADC,8,M3,IO,0,signal
+203,J1.9,PA6,JXADC,9,M1,IO,0,signal
+203,J1.10,PA7,JXADC,10,N1,IO,0,signal
+203,J3.7,PE1,JXADC,1,J3,IO,0,signal
+203,J3.8,PE2,JXADC,2,L3,IO,0,signal
+203,J3.9,PE3,JXADC,3,M2,IO,0,signal
+203,J3.10,PF1,JXADC,4,N2,IO,0,signal
+204,J1.8,PA5,JXADC,7,K3,IO,0,signal
+204,J1.9,PA6,JXADC,8,M3,IO,0,signal
+204,J1.10,PA7,JXADC,9,M1,IO,0,signal
+204,J3.8,PE2,JXADC,1,J3,IO,0,signal
+204,J3.9,PE3,JXADC,2,L3,IO,0,signal
+204,J3.10,PF1,JXADC,3,M2,IO,0,signal
+205,J1.9,PA6,JXADC,7,K3,IO,0,signal
+205,J1.10,PA7,JXADC,8,M3,IO,0,signal
+205,J3.9,PE3,JXADC,1,J3,IO,0,signal
+205,J3.10,PF1,JXADC,2,L3,IO,0,signal
+206,J1.7,PB4,JXADC,1,J3,IO,0,signal
+206,J1.8,PA5,JXADC,2,L3,IO,0,signal
+206,J1.9,PA6,JXADC,3,M2,IO,0,signal
+206,J1.10,PA7,JXADC,4,N2,IO,0,signal
+207,J3.7,PE1,JXADC,7,K3,IO,0,signal
+207,J3.8,PE2,JXADC,8,M3,IO,0,signal
+207,J3.9,PE3,JXADC,9,M1,IO,0,signal
+207,J3.10,PF1,JXADC,10,N1,IO,0,signal
+208,J4.1,PF2,JXADC,10,N1,IO,0,signal
+208,J4.2,PF3,JXADC,9,M1,IO,0,signal
+208,J4.3,PB3,JXADC,8,M3,IO,0,signal
+208,J4.4,PC4,JXADC,7,K3,IO,0,signal
+209,J1.8,PA5,JXADC,1,J3,IO,0,signal
+209,J1.9,PA6,JXADC,2,L3,IO,0,signal
+209,J1.10,PA7,JXADC,3,M2,IO,0,signal
+210,J3.8,PE2,JXADC,7,K3,IO,0,signal
+210,J3.9,PE3,JXADC,8,M3,IO,0,signal
+210,J3.10,PF1,JXADC,9,M1,IO,0,signal
+211,J4.1,PF2,JXADC,9,M1,IO,0,signal
+211,J4.2,PF3,JXADC,8,M3,IO,0,signal
+211,J4.3,PB3,JXADC,7,K3,IO,0,signal
+212,J1.10,PA7,JXADC,7,K3,IO,0,signal
+212,J3.10,PF1,JXADC,1,J3,IO,0,signal
+213,J1.9,PA6,JXADC,1,J3,IO,0,signal
+213,J1.10,PA7,JXADC,2,L3,IO,0,signal
+214,J3.9,PE3,JXADC,7,K3,IO,0,signal
+214,J3.10,PF1,JXADC,8,M3,IO,0,signal
+215,J4.1,PF2,JXADC,8,M3,IO,0,signal
+215,J4.2,PF3,JXADC,7,K3,IO,0,signal
+216,J1.10,PA7,JXADC,1,J3,IO,0,signal
+217,J3.10,PF1,JXADC,7,K3,IO,0,signal
+218,J4.1,PF2,JXADC,7,K3,IO,0,signal
+219,J2.1,GND,JXADC,10,N1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+219,J2.2,PB2,JXADC,9,M1,IO,0,signal
+219,J2.3,PE0,JXADC,8,M3,IO,0,signal
+219,J2.4,PF0,JXADC,7,K3,IO,0,signal
+219,J4.1,PF2,JXADC,4,N2,IO,0,signal
+219,J4.2,PF3,JXADC,3,M2,IO,0,signal
+219,J4.3,PB3,JXADC,2,L3,IO,0,signal
+219,J4.4,PC4,JXADC,1,J3,IO,0,signal
+220,J2.1,GND,JXADC,9,M1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+220,J2.2,PB2,JXADC,8,M3,IO,0,signal
+220,J2.3,PE0,JXADC,7,K3,IO,0,signal
+220,J4.1,PF2,JXADC,3,M2,IO,0,signal
+220,J4.2,PF3,JXADC,2,L3,IO,0,signal
+220,J4.3,PB3,JXADC,1,J3,IO,0,signal
+221,J1.6,PE5,JXADC,1,J3,IO,0,signal
+221,J1.7,PB4,JXADC,2,L3,IO,0,signal
+221,J1.8,PA5,JXADC,3,M2,IO,0,signal
+221,J1.9,PA6,JXADC,4,N2,IO,0,signal
+221,J1.10,PA7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+222,J2.1,GND,JXADC,4,N2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+222,J2.2,PB2,JXADC,3,M2,IO,0,signal
+222,J2.3,PE0,JXADC,2,L3,IO,0,signal
+222,J2.4,PF0,JXADC,1,J3,IO,0,signal
+223,J2.1,GND,JXADC,5,,GND,0,ground to ground
+223,J2.2,PB2,JXADC,4,N2,IO,0,signal
+223,J2.3,PE0,JXADC,3,M2,IO,0,signal
+223,J2.4,PF0,JXADC,2,L3,IO,0,signal
+223,J2.5,RESET,JXADC,1,J3,IO,1,reset line on an FPGA pin: must stay an input
+224,J2.1,GND,JXADC,3,M2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+224,J2.2,PB2,JXADC,2,L3,IO,0,signal
+224,J2.3,PE0,JXADC,1,J3,IO,0,signal
+225,J2.1,GND,JXADC,2,L3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+225,J2.2,PB2,JXADC,1,J3,IO,0,signal
+226,J2.1,GND,JXADC,1,J3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+227,J4.1,PF2,JA,7,H1,IO,0,signal
+227,J4.5,PC5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+227,J4.6,PC6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+227,J4.7,PC7,JXADC,10,N1,IO,0,signal
+227,J4.8,PD6,JXADC,9,M1,IO,0,signal
+227,J4.9,PD7,JXADC,8,M3,IO,0,signal
+227,J4.10,PF4,JXADC,7,K3,IO,0,signal
+228,J4.1,PF2,JA,8,K2,IO,0,signal
+228,J4.2,PF3,JA,7,H1,IO,0,signal
+228,J4.6,PC6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+228,J4.7,PC7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+228,J4.8,PD6,JXADC,10,N1,IO,0,signal
+228,J4.9,PD7,JXADC,9,M1,IO,0,signal
+228,J4.10,PF4,JXADC,8,M3,IO,0,signal
+229,J4.1,PF2,JA,9,H2,IO,0,signal
+229,J4.2,PF3,JA,8,K2,IO,0,signal
+229,J4.3,PB3,JA,7,H1,IO,0,signal
+229,J4.7,PC7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+229,J4.8,PD6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+229,J4.9,PD7,JXADC,10,N1,IO,0,signal
+229,J4.10,PF4,JXADC,9,M1,IO,0,signal
+230,J4.1,PF2,JA,10,G3,IO,0,signal
+230,J4.2,PF3,JA,9,H2,IO,0,signal
+230,J4.3,PB3,JA,8,K2,IO,0,signal
+230,J4.4,PC4,JA,7,H1,IO,0,signal
+230,J4.8,PD6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+230,J4.9,PD7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+230,J4.10,PF4,JXADC,10,N1,IO,0,signal
+231,J1.5,PE4,JXADC,1,J3,IO,0,signal
+231,J1.6,PE5,JXADC,2,L3,IO,0,signal
+231,J1.7,PB4,JXADC,3,M2,IO,0,signal
+231,J1.8,PA5,JXADC,4,N2,IO,0,signal
+231,J1.9,PA6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+231,J1.10,PA7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+232,J1.4,PB1,JXADC,1,J3,IO,0,signal
+232,J1.5,PE4,JXADC,2,L3,IO,0,signal
+232,J1.6,PE5,JXADC,3,M2,IO,0,signal
+232,J1.7,PB4,JXADC,4,N2,IO,0,signal
+232,J1.8,PA5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+232,J1.9,PA6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+233,J3.4,PD1,JXADC,7,K3,IO,0,signal
+233,J3.5,PD2,JXADC,8,M3,IO,0,signal
+233,J3.6,PD3,JXADC,9,M1,IO,0,signal
+233,J3.7,PE1,JXADC,10,N1,IO,0,signal
+233,J3.8,PE2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+233,J3.9,PE3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+234,J1.3,PB0,JXADC,1,J3,IO,0,signal
+234,J1.4,PB1,JXADC,2,L3,IO,0,signal
+234,J1.5,PE4,JXADC,3,M2,IO,0,signal
+234,J1.6,PE5,JXADC,4,N2,IO,0,signal
+234,J1.7,PB4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+234,J1.8,PA5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+235,J3.3,PD0,JXADC,7,K3,IO,0,signal
+235,J3.4,PD1,JXADC,8,M3,IO,0,signal
+235,J3.5,PD2,JXADC,9,M1,IO,0,signal
+235,J3.6,PD3,JXADC,10,N1,IO,0,signal
+235,J3.7,PE1,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+235,J3.8,PE2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+236,J1.2,PB5,JXADC,1,J3,IO,0,signal
+236,J1.3,PB0,JXADC,2,L3,IO,0,signal
+236,J1.4,PB1,JXADC,3,M2,IO,0,signal
+236,J1.5,PE4,JXADC,4,N2,IO,0,signal
+236,J1.6,PE5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+236,J1.7,PB4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+237,J4.3,PB3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+237,J4.4,PC4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+237,J4.5,PC5,JXADC,10,N1,IO,0,signal
+237,J4.6,PC6,JXADC,9,M1,IO,0,signal
+237,J4.7,PC7,JXADC,8,M3,IO,0,signal
+237,J4.8,PD6,JXADC,7,K3,IO,0,signal
+238,J4.4,PC4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+238,J4.5,PC5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+238,J4.6,PC6,JXADC,10,N1,IO,0,signal
+238,J4.7,PC7,JXADC,9,M1,IO,0,signal
+238,J4.8,PD6,JXADC,8,M3,IO,0,signal
+238,J4.9,PD7,JXADC,7,K3,IO,0,signal
+239,J1.1,3V3,JXADC,1,J3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+239,J1.2,PB5,JXADC,2,L3,IO,0,signal
+239,J1.3,PB0,JXADC,3,M2,IO,0,signal
+239,J1.4,PB1,JXADC,4,N2,IO,0,signal
+239,J1.5,PE4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+239,J1.6,PE5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+239,J1.10,PA7,JA,1,J1,IO,0,signal
+240,J1.1,3V3,JXADC,2,L3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+240,J1.2,PB5,JXADC,3,M2,IO,0,signal
+240,J1.3,PB0,JXADC,4,N2,IO,0,signal
+240,J1.4,PB1,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+240,J1.5,PE4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+240,J1.9,PA6,JA,1,J1,IO,0,signal
+240,J1.10,PA7,JA,2,L2,IO,0,signal
+241,J1.1,3V3,JXADC,3,M2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+241,J1.2,PB5,JXADC,4,N2,IO,0,signal
+241,J1.3,PB0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+241,J1.4,PB1,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+241,J1.8,PA5,JA,1,J1,IO,0,signal
+241,J1.9,PA6,JA,2,L2,IO,0,signal
+241,J1.10,PA7,JA,3,J2,IO,0,signal
+242,J1.1,3V3,JXADC,4,N2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+242,J1.2,PB5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+242,J1.3,PB0,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+242,J1.7,PB4,JA,1,J1,IO,0,signal
+242,J1.8,PA5,JA,2,L2,IO,0,signal
+242,J1.9,PA6,JA,3,J2,IO,0,signal
+242,J1.10,PA7,JA,4,G2,IO,0,signal
+243,J2.1,GND,JA,2,L2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+243,J2.2,PB2,JA,1,J1,IO,0,signal
+243,J2.6,PB7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+243,J2.7,PB6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+243,J2.8,PA4,JXADC,4,N2,IO,0,signal
+243,J2.9,PA3,JXADC,3,M2,IO,0,signal
+243,J2.10,PA2,JXADC,2,L3,IO,0,signal
+244,J2.1,GND,JA,3,J2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+244,J2.2,PB2,JA,2,L2,IO,0,signal
+244,J2.3,PE0,JA,1,J1,IO,0,signal
+244,J2.7,PB6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+244,J2.8,PA4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+244,J2.9,PA3,JXADC,4,N2,IO,0,signal
+244,J2.10,PA2,JXADC,3,M2,IO,0,signal
+245,J2.1,GND,JA,4,G2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+245,J2.2,PB2,JA,3,J2,IO,0,signal
+245,J2.3,PE0,JA,2,L2,IO,0,signal
+245,J2.4,PF0,JA,1,J1,IO,0,signal
+245,J2.8,PA4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+245,J2.9,PA3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+245,J2.10,PA2,JXADC,4,N2,IO,0,signal
+246,J3.2,GND,JXADC,7,K3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+246,J3.3,PD0,JXADC,8,M3,IO,0,signal
+246,J3.4,PD1,JXADC,9,M1,IO,0,signal
+246,J3.5,PD2,JXADC,10,N1,IO,0,signal
+246,J3.6,PD3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+246,J3.7,PE1,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+247,J2.2,PB2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+247,J2.3,PE0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+247,J2.4,PF0,JXADC,4,N2,IO,0,signal
+247,J2.5,RESET,JXADC,3,M2,IO,1,reset line on an FPGA pin: must stay an input
+247,J2.6,PB7,JXADC,2,L3,IO,0,signal
+247,J2.7,PB6,JXADC,1,J3,IO,0,signal
+248,J2.3,PE0,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+248,J2.4,PF0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+248,J2.5,RESET,JXADC,4,N2,IO,1,reset line on an FPGA pin: must stay an input
+248,J2.6,PB7,JXADC,3,M2,IO,0,signal
+248,J2.7,PB6,JXADC,2,L3,IO,0,signal
+248,J2.8,PA4,JXADC,1,J3,IO,0,signal
+249,J2.1,GND,JA,5,,GND,0,ground to ground
+249,J2.2,PB2,JA,4,G2,IO,0,signal
+249,J2.3,PE0,JA,3,J2,IO,0,signal
+249,J2.4,PF0,JA,2,L2,IO,0,signal
+249,J2.5,RESET,JA,1,J1,IO,1,reset line on an FPGA pin: must stay an input
+249,J2.9,PA3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+249,J2.10,PA2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+250,J1.4,PB1,JXADC,7,K3,IO,0,signal
+250,J1.5,PE4,JXADC,8,M3,IO,0,signal
+250,J1.6,PE5,JXADC,9,M1,IO,0,signal
+250,J1.7,PB4,JXADC,10,N1,IO,0,signal
+250,J1.8,PA5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+250,J1.9,PA6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+250,J3.4,PD1,JXADC,1,J3,IO,0,signal
+250,J3.5,PD2,JXADC,2,L3,IO,0,signal
+250,J3.6,PD3,JXADC,3,M2,IO,0,signal
+250,J3.7,PE1,JXADC,4,N2,IO,0,signal
+250,J3.8,PE2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+250,J3.9,PE3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+251,J1.3,PB0,JXADC,7,K3,IO,0,signal
+251,J1.4,PB1,JXADC,8,M3,IO,0,signal
+251,J1.5,PE4,JXADC,9,M1,IO,0,signal
+251,J1.6,PE5,JXADC,10,N1,IO,0,signal
+251,J1.7,PB4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+251,J1.8,PA5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+251,J3.3,PD0,JXADC,1,J3,IO,0,signal
+251,J3.4,PD1,JXADC,2,L3,IO,0,signal
+251,J3.5,PD2,JXADC,3,M2,IO,0,signal
+251,J3.6,PD3,JXADC,4,N2,IO,0,signal
+251,J3.7,PE1,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+251,J3.8,PE2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+252,J2.1,GND,JA,9,H2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+252,J2.2,PB2,JA,8,K2,IO,0,signal
+252,J2.3,PE0,JA,7,H1,IO,0,signal
+252,J2.7,PB6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+252,J2.8,PA4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+252,J2.9,PA3,JXADC,10,N1,IO,0,signal
+252,J2.10,PA2,JXADC,9,M1,IO,0,signal
+252,J4.1,PF2,JA,3,J2,IO,0,signal
+252,J4.2,PF3,JA,2,L2,IO,0,signal
+252,J4.3,PB3,JA,1,J1,IO,0,signal
+252,J4.7,PC7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+252,J4.8,PD6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+252,J4.9,PD7,JXADC,4,N2,IO,0,signal
+252,J4.10,PF4,JXADC,3,M2,IO,0,signal
+253,J2.1,GND,JA,10,G3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+253,J2.2,PB2,JA,9,H2,IO,0,signal
+253,J2.3,PE0,JA,8,K2,IO,0,signal
+253,J2.4,PF0,JA,7,H1,IO,0,signal
+253,J2.8,PA4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+253,J2.9,PA3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+253,J2.10,PA2,JXADC,10,N1,IO,0,signal
+253,J4.1,PF2,JA,4,G2,IO,0,signal
+253,J4.2,PF3,JA,3,J2,IO,0,signal
+253,J4.3,PB3,JA,2,L2,IO,0,signal
+253,J4.4,PC4,JA,1,J1,IO,0,signal
+253,J4.8,PD6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+253,J4.9,PD7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+253,J4.10,PF4,JXADC,4,N2,IO,0,signal
+254,J1.2,PB5,JXADC,7,K3,IO,0,signal
+254,J1.3,PB0,JXADC,8,M3,IO,0,signal
+254,J1.4,PB1,JXADC,9,M1,IO,0,signal
+254,J1.5,PE4,JXADC,10,N1,IO,0,signal
+254,J1.6,PE5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+254,J1.7,PB4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+254,J3.2,GND,JXADC,1,J3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+254,J3.3,PD0,JXADC,2,L3,IO,0,signal
+254,J3.4,PD1,JXADC,3,M2,IO,0,signal
+254,J3.5,PD2,JXADC,4,N2,IO,0,signal
+254,J3.6,PD3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+254,J3.7,PE1,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+255,J3.6,PD3,JB,7,A15,IO,0,signal
+255,J3.7,PE1,JB,8,A17,IO,0,signal
+255,J3.8,PE2,JB,9,C15,IO,0,signal
+255,J3.9,PE3,JB,10,C16,IO,0,signal
+255,J3.10,PF1,JB,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+256,J4.1,PF2,JB,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+256,J4.2,PF3,JB,10,C16,IO,0,signal
+256,J4.3,PB3,JB,9,C15,IO,0,signal
+256,J4.4,PC4,JB,8,A17,IO,0,signal
+256,J4.5,PC5,JB,7,A15,IO,0,signal
+257,J1.6,PE5,JB,7,A15,IO,0,signal
+257,J1.7,PB4,JB,8,A17,IO,0,signal
+257,J1.8,PA5,JB,9,C15,IO,0,signal
+257,J1.9,PA6,JB,10,C16,IO,0,signal
+257,J1.10,PA7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+257,J3.6,PD3,JB,1,A14,IO,0,signal
+257,J3.7,PE1,JB,2,A16,IO,0,signal
+257,J3.8,PE2,JB,3,B15,IO,0,signal
+257,J3.9,PE3,JB,4,B16,IO,0,signal
+257,J3.10,PF1,JB,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+258,J3.5,PD2,JB,7,A15,IO,0,signal
+258,J3.6,PD3,JB,8,A17,IO,0,signal
+258,J3.7,PE1,JB,9,C15,IO,0,signal
+258,J3.8,PE2,JB,10,C16,IO,0,signal
+258,J3.9,PE3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+258,J3.10,PF1,JB,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+259,J4.1,PF2,JB,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+259,J4.2,PF3,JB,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+259,J4.3,PB3,JB,10,C16,IO,0,signal
+259,J4.4,PC4,JB,9,C15,IO,0,signal
+259,J4.5,PC5,JB,8,A17,IO,0,signal
+259,J4.6,PC6,JB,7,A15,IO,0,signal
+260,J4.2,PF3,JB,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+260,J4.3,PB3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+260,J4.4,PC4,JB,10,C16,IO,0,signal
+260,J4.5,PC5,JB,9,C15,IO,0,signal
+260,J4.6,PC6,JB,8,A17,IO,0,signal
+260,J4.7,PC7,JB,7,A15,IO,0,signal
+261,J4.2,PF3,JC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+261,J4.3,PB3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+261,J4.4,PC4,JC,10,R18,IO,0,signal
+261,J4.5,PC5,JC,9,P17,IO,0,signal
+261,J4.6,PC6,JC,8,M19,IO,0,signal
+261,J4.7,PC7,JC,7,L17,IO,0,signal
+262,J4.2,PF3,JA,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+262,J4.3,PB3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+262,J4.4,PC4,JA,10,G3,IO,0,signal
+262,J4.5,PC5,JA,9,H2,IO,0,signal
+262,J4.6,PC6,JA,8,K2,IO,0,signal
+262,J4.7,PC7,JA,7,H1,IO,0,signal
+263,J4.1,PF2,JC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+263,J4.2,PF3,JC,10,R18,IO,0,signal
+263,J4.3,PB3,JC,9,P17,IO,0,signal
+263,J4.4,PC4,JC,8,M19,IO,0,signal
+263,J4.5,PC5,JC,7,L17,IO,0,signal
+263,J4.9,PD7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+263,J4.10,PF4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+264,J1.5,PE4,JB,7,A15,IO,0,signal
+264,J1.6,PE5,JB,8,A17,IO,0,signal
+264,J1.7,PB4,JB,9,C15,IO,0,signal
+264,J1.8,PA5,JB,10,C16,IO,0,signal
+264,J1.9,PA6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+264,J1.10,PA7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+264,J3.5,PD2,JB,1,A14,IO,0,signal
+264,J3.6,PD3,JB,2,A16,IO,0,signal
+264,J3.7,PE1,JB,3,B15,IO,0,signal
+264,J3.8,PE2,JB,4,B16,IO,0,signal
+264,J3.9,PE3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+264,J3.10,PF1,JB,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+265,J2.1,GND,JC,11,,GND,0,ground to ground
+265,J2.2,PB2,JC,10,R18,IO,0,signal
+265,J2.3,PE0,JC,9,P17,IO,0,signal
+265,J2.4,PF0,JC,8,M19,IO,0,signal
+265,J2.5,RESET,JC,7,L17,IO,1,reset line on an FPGA pin: must stay an input
+265,J2.9,PA3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+265,J2.10,PA2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+265,J4.1,PF2,JC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+265,J4.2,PF3,JC,4,P18,IO,0,signal
+265,J4.3,PB3,JC,3,N17,IO,0,signal
+265,J4.4,PC4,JC,2,M18,IO,0,signal
+265,J4.5,PC5,JC,1,K17,IO,0,signal
+265,J4.9,PD7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+265,J4.10,PF4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+266,J3.6,PD3,JXADC,7,K3,IO,0,signal
+266,J3.7,PE1,JXADC,8,M3,IO,0,signal
+266,J3.8,PE2,JXADC,9,M1,IO,0,signal
+266,J3.9,PE3,JXADC,10,N1,IO,0,signal
+266,J3.10,PF1,JXADC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+267,J4.1,PF2,JXADC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+267,J4.2,PF3,JXADC,10,N1,IO,0,signal
+267,J4.3,PB3,JXADC,9,M1,IO,0,signal
+267,J4.4,PC4,JXADC,8,M3,IO,0,signal
+267,J4.5,PC5,JXADC,7,K3,IO,0,signal
+268,J1.6,PE5,JXADC,7,K3,IO,0,signal
+268,J1.7,PB4,JXADC,8,M3,IO,0,signal
+268,J1.8,PA5,JXADC,9,M1,IO,0,signal
+268,J1.9,PA6,JXADC,10,N1,IO,0,signal
+268,J1.10,PA7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+268,J3.6,PD3,JXADC,1,J3,IO,0,signal
+268,J3.7,PE1,JXADC,2,L3,IO,0,signal
+268,J3.8,PE2,JXADC,3,M2,IO,0,signal
+268,J3.9,PE3,JXADC,4,N2,IO,0,signal
+268,J3.10,PF1,JXADC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+269,J3.5,PD2,JXADC,7,K3,IO,0,signal
+269,J3.6,PD3,JXADC,8,M3,IO,0,signal
+269,J3.7,PE1,JXADC,9,M1,IO,0,signal
+269,J3.8,PE2,JXADC,10,N1,IO,0,signal
+269,J3.9,PE3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+269,J3.10,PF1,JXADC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+270,J4.1,PF2,JXADC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+270,J4.2,PF3,JXADC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+270,J4.3,PB3,JXADC,10,N1,IO,0,signal
+270,J4.4,PC4,JXADC,9,M1,IO,0,signal
+270,J4.5,PC5,JXADC,8,M3,IO,0,signal
+270,J4.6,PC6,JXADC,7,K3,IO,0,signal
+271,J4.2,PF3,JXADC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+271,J4.3,PB3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+271,J4.4,PC4,JXADC,10,N1,IO,0,signal
+271,J4.5,PC5,JXADC,9,M1,IO,0,signal
+271,J4.6,PC6,JXADC,8,M3,IO,0,signal
+271,J4.7,PC7,JXADC,7,K3,IO,0,signal
+272,J4.1,PF2,JA,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+272,J4.2,PF3,JA,10,G3,IO,0,signal
+272,J4.3,PB3,JA,9,H2,IO,0,signal
+272,J4.4,PC4,JA,8,K2,IO,0,signal
+272,J4.5,PC5,JA,7,H1,IO,0,signal
+272,J4.9,PD7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+272,J4.10,PF4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+273,J1.5,PE4,JXADC,7,K3,IO,0,signal
+273,J1.6,PE5,JXADC,8,M3,IO,0,signal
+273,J1.7,PB4,JXADC,9,M1,IO,0,signal
+273,J1.8,PA5,JXADC,10,N1,IO,0,signal
+273,J1.9,PA6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+273,J1.10,PA7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+273,J3.5,PD2,JXADC,1,J3,IO,0,signal
+273,J3.6,PD3,JXADC,2,L3,IO,0,signal
+273,J3.7,PE1,JXADC,3,M2,IO,0,signal
+273,J3.8,PE2,JXADC,4,N2,IO,0,signal
+273,J3.9,PE3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+273,J3.10,PF1,JXADC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+274,J2.1,GND,JA,11,,GND,0,ground to ground
+274,J2.2,PB2,JA,10,G3,IO,0,signal
+274,J2.3,PE0,JA,9,H2,IO,0,signal
+274,J2.4,PF0,JA,8,K2,IO,0,signal
+274,J2.5,RESET,JA,7,H1,IO,1,reset line on an FPGA pin: must stay an input
+274,J2.9,PA3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+274,J2.10,PA2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+274,J4.1,PF2,JA,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+274,J4.2,PF3,JA,4,G2,IO,0,signal
+274,J4.3,PB3,JA,3,J2,IO,0,signal
+274,J4.4,PC4,JA,2,L2,IO,0,signal
+274,J4.5,PC5,JA,1,J1,IO,0,signal
+274,J4.9,PD7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+274,J4.10,PF4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+275,J2.8,PA4,JB,1,A14,IO,0,signal
+275,J2.9,PA3,JB,2,A16,IO,0,signal
+275,J2.10,PA2,JB,3,B15,IO,0,signal
+275,J4.8,PD6,JB,7,A15,IO,0,signal
+275,J4.9,PD7,JB,8,A17,IO,0,signal
+275,J4.10,PF4,JB,9,C15,IO,0,signal
+276,J2.9,PA3,JB,1,A14,IO,0,signal
+276,J2.10,PA2,JB,2,A16,IO,0,signal
+276,J4.9,PD7,JB,7,A15,IO,0,signal
+276,J4.10,PF4,JB,8,A17,IO,0,signal
+277,J2.7,PB6,JB,7,A15,IO,0,signal
+277,J2.8,PA4,JB,8,A17,IO,0,signal
+277,J2.9,PA3,JB,9,C15,IO,0,signal
+277,J2.10,PA2,JB,10,C16,IO,0,signal
+278,J2.8,PA4,JB,7,A15,IO,0,signal
+278,J2.9,PA3,JB,8,A17,IO,0,signal
+278,J2.10,PA2,JB,9,C15,IO,0,signal
+279,J2.10,PA2,JB,1,A14,IO,0,signal
+279,J4.10,PF4,JB,7,A15,IO,0,signal
+280,J2.9,PA3,JB,7,A15,IO,0,signal
+280,J2.10,PA2,JB,8,A17,IO,0,signal
+281,J2.10,PA2,JB,7,A15,IO,0,signal
+282,J4.6,PC6,JB,1,A14,IO,0,signal
+282,J4.7,PC7,JB,2,A16,IO,0,signal
+282,J4.8,PD6,JB,3,B15,IO,0,signal
+282,J4.9,PD7,JB,4,B16,IO,0,signal
+282,J4.10,PF4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+283,J2.6,PB7,JB,7,A15,IO,0,signal
+283,J2.7,PB6,JB,8,A17,IO,0,signal
+283,J2.8,PA4,JB,9,C15,IO,0,signal
+283,J2.9,PA3,JB,10,C16,IO,0,signal
+283,J2.10,PA2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+284,J1.1,3V3,JB,10,C16,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+284,J1.2,PB5,JB,9,C15,IO,0,signal
+284,J1.3,PB0,JB,8,A17,IO,0,signal
+284,J1.4,PB1,JB,7,A15,IO,0,signal
+285,J1.1,3V3,JB,9,C15,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+285,J1.2,PB5,JB,8,A17,IO,0,signal
+285,J1.3,PB0,JB,7,A15,IO,0,signal
+286,J1.1,3V3,JB,8,A17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+286,J1.2,PB5,JB,7,A15,IO,0,signal
+287,J1.1,3V3,JB,7,A15,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+288,J1.10,PA7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+289,J1.10,PA7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+290,J2.1,GND,JC,11,,GND,0,ground to ground
+290,J2.2,PB2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+291,J2.1,GND,JA,11,,GND,0,ground to ground
+291,J2.2,PB2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+292,J1.2,PB5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+292,J1.3,PB0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+292,J1.4,PB1,JB,10,C16,IO,0,signal
+292,J1.5,PE4,JB,9,C15,IO,0,signal
+292,J1.6,PE5,JB,8,A17,IO,0,signal
+292,J1.7,PB4,JB,7,A15,IO,0,signal
+293,J3.3,PD0,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+293,J3.4,PD1,JB,5,,GND,1,Tiva pin on ground: must stay an input
+293,J3.5,PD2,JB,4,B16,IO,0,signal
+293,J3.6,PD3,JB,3,B15,IO,0,signal
+293,J3.7,PE1,JB,2,A16,IO,0,signal
+293,J3.8,PE2,JB,1,A14,IO,0,signal
+294,J1.3,PB0,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+294,J1.4,PB1,JB,11,,GND,1,Tiva pin on ground: must stay an input
+294,J1.5,PE4,JB,10,C16,IO,0,signal
+294,J1.6,PE5,JB,9,C15,IO,0,signal
+294,J1.7,PB4,JB,8,A17,IO,0,signal
+294,J1.8,PA5,JB,7,A15,IO,0,signal
+295,J3.4,PD1,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+295,J3.5,PD2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+295,J3.6,PD3,JB,4,B16,IO,0,signal
+295,J3.7,PE1,JB,3,B15,IO,0,signal
+295,J3.8,PE2,JB,2,A16,IO,0,signal
+295,J3.9,PE3,JB,1,A14,IO,0,signal
+296,J1.4,PB1,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+296,J1.5,PE4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+296,J1.6,PE5,JB,10,C16,IO,0,signal
+296,J1.7,PB4,JB,9,C15,IO,0,signal
+296,J1.8,PA5,JB,8,A17,IO,0,signal
+296,J1.9,PA6,JB,7,A15,IO,0,signal
+297,J1.2,PB5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+297,J1.3,PB0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+297,J1.4,PB1,JC,10,R18,IO,0,signal
+297,J1.5,PE4,JC,9,P17,IO,0,signal
+297,J1.6,PE5,JC,8,M19,IO,0,signal
+297,J1.7,PB4,JC,7,L17,IO,0,signal
+298,J1.3,PB0,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+298,J1.4,PB1,JC,11,,GND,1,Tiva pin on ground: must stay an input
+298,J1.5,PE4,JC,10,R18,IO,0,signal
+298,J1.6,PE5,JC,9,P17,IO,0,signal
+298,J1.7,PB4,JC,8,M19,IO,0,signal
+298,J1.8,PA5,JC,7,L17,IO,0,signal
+299,J1.4,PB1,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+299,J1.5,PE4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+299,J1.6,PE5,JC,10,R18,IO,0,signal
+299,J1.7,PB4,JC,9,P17,IO,0,signal
+299,J1.8,PA5,JC,8,M19,IO,0,signal
+299,J1.9,PA6,JC,7,L17,IO,0,signal
+300,J1.5,PE4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+300,J1.6,PE5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+300,J1.7,PB4,JC,10,R18,IO,0,signal
+300,J1.8,PA5,JC,9,P17,IO,0,signal
+300,J1.9,PA6,JC,8,M19,IO,0,signal
+300,J1.10,PA7,JC,7,L17,IO,0,signal
+301,J1.2,PB5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+301,J1.3,PB0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+301,J1.4,PB1,JA,10,G3,IO,0,signal
+301,J1.5,PE4,JA,9,H2,IO,0,signal
+301,J1.6,PE5,JA,8,K2,IO,0,signal
+301,J1.7,PB4,JA,7,H1,IO,0,signal
+302,J1.3,PB0,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+302,J1.4,PB1,JA,11,,GND,1,Tiva pin on ground: must stay an input
+302,J1.5,PE4,JA,10,G3,IO,0,signal
+302,J1.6,PE5,JA,9,H2,IO,0,signal
+302,J1.7,PB4,JA,8,K2,IO,0,signal
+302,J1.8,PA5,JA,7,H1,IO,0,signal
+303,J1.4,PB1,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+303,J1.5,PE4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+303,J1.6,PE5,JA,10,G3,IO,0,signal
+303,J1.7,PB4,JA,9,H2,IO,0,signal
+303,J1.8,PA5,JA,8,K2,IO,0,signal
+303,J1.9,PA6,JA,7,H1,IO,0,signal
+304,J1.5,PE4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+304,J1.6,PE5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+304,J1.7,PB4,JA,10,G3,IO,0,signal
+304,J1.8,PA5,JA,9,H2,IO,0,signal
+304,J1.9,PA6,JA,8,K2,IO,0,signal
+304,J1.10,PA7,JA,7,H1,IO,0,signal
+305,J2.1,GND,JB,11,,GND,0,ground to ground
+305,J2.2,PB2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+305,J2.6,PB7,JC,7,L17,IO,0,signal
+305,J2.7,PB6,JC,8,M19,IO,0,signal
+305,J2.8,PA4,JC,9,P17,IO,0,signal
+305,J2.9,PA3,JC,10,R18,IO,0,signal
+305,J2.10,PA2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+306,J3.6,PD3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+306,J3.7,PE1,JC,5,,GND,1,Tiva pin on ground: must stay an input
+306,J3.8,PE2,JC,4,P18,IO,0,signal
+306,J3.9,PE3,JC,3,N17,IO,0,signal
+306,J3.10,PF1,JC,2,M18,IO,0,signal
+307,J1.6,PE5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+307,J1.7,PB4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+307,J1.8,PA5,JC,10,R18,IO,0,signal
+307,J1.9,PA6,JC,9,P17,IO,0,signal
+307,J1.10,PA7,JC,8,M19,IO,0,signal
+308,J3.6,PD3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+308,J3.7,PE1,JA,5,,GND,1,Tiva pin on ground: must stay an input
+308,J3.8,PE2,JA,4,G2,IO,0,signal
+308,J3.9,PE3,JA,3,J2,IO,0,signal
+308,J3.10,PF1,JA,2,L2,IO,0,signal
+309,J1.6,PE5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+309,J1.7,PB4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+309,J1.8,PA5,JA,10,G3,IO,0,signal
+309,J1.9,PA6,JA,9,H2,IO,0,signal
+309,J1.10,PA7,JA,8,K2,IO,0,signal
+310,J1.7,PB4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+310,J1.8,PA5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+310,J1.9,PA6,JC,10,R18,IO,0,signal
+310,J1.10,PA7,JC,9,P17,IO,0,signal
+311,J1.7,PB4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+311,J1.8,PA5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+311,J1.9,PA6,JA,10,G3,IO,0,signal
+311,J1.10,PA7,JA,9,H2,IO,0,signal
+312,J4.1,PF2,JC,3,N17,IO,0,signal
+312,J4.2,PF3,JC,4,P18,IO,0,signal
+312,J4.3,PB3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+312,J4.4,PC4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+313,J4.1,PF2,JA,3,J2,IO,0,signal
+313,J4.2,PF3,JA,4,G2,IO,0,signal
+313,J4.3,PB3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+313,J4.4,PC4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+314,J1.8,PA5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+314,J1.9,PA6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+314,J1.10,PA7,JC,10,R18,IO,0,signal
+315,J1.8,PA5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+315,J1.9,PA6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+315,J1.10,PA7,JA,10,G3,IO,0,signal
+316,J1.9,PA6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+316,J1.10,PA7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+317,J1.9,PA6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+317,J1.10,PA7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+318,J1.1,3V3,JC,7,L17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+318,J1.5,PE4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+318,J1.6,PE5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+318,J1.7,PB4,JB,10,C16,IO,0,signal
+318,J1.8,PA5,JB,9,C15,IO,0,signal
+318,J1.9,PA6,JB,8,A17,IO,0,signal
+318,J1.10,PA7,JB,7,A15,IO,0,signal
+319,J1.1,3V3,JC,8,M19,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+319,J1.2,PB5,JC,7,L17,IO,0,signal
+319,J1.6,PE5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+319,J1.7,PB4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+319,J1.8,PA5,JB,10,C16,IO,0,signal
+319,J1.9,PA6,JB,9,C15,IO,0,signal
+319,J1.10,PA7,JB,8,A17,IO,0,signal
+320,J1.1,3V3,JC,9,P17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+320,J1.2,PB5,JC,8,M19,IO,0,signal
+320,J1.3,PB0,JC,7,L17,IO,0,signal
+320,J1.7,PB4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+320,J1.8,PA5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+320,J1.9,PA6,JB,10,C16,IO,0,signal
+320,J1.10,PA7,JB,9,C15,IO,0,signal
+321,J1.1,3V3,JC,10,R18,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+321,J1.2,PB5,JC,9,P17,IO,0,signal
+321,J1.3,PB0,JC,8,M19,IO,0,signal
+321,J1.4,PB1,JC,7,L17,IO,0,signal
+321,J1.8,PA5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+321,J1.9,PA6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+321,J1.10,PA7,JB,10,C16,IO,0,signal
+322,J2.1,GND,JB,10,C16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+322,J2.2,PB2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+322,J2.3,PE0,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+322,J2.7,PB6,JC,7,L17,IO,0,signal
+322,J2.8,PA4,JC,8,M19,IO,0,signal
+322,J2.9,PA3,JC,9,P17,IO,0,signal
+322,J2.10,PA2,JC,10,R18,IO,0,signal
+323,J2.5,RESET,JB,7,A15,IO,1,reset line on an FPGA pin: must stay an input
+323,J2.6,PB7,JB,8,A17,IO,0,signal
+323,J2.7,PB6,JB,9,C15,IO,0,signal
+323,J2.8,PA4,JB,10,C16,IO,0,signal
+323,J2.9,PA3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+323,J2.10,PA2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+324,J2.4,PF0,JB,7,A15,IO,0,signal
+324,J2.5,RESET,JB,8,A17,IO,1,reset line on an FPGA pin: must stay an input
+324,J2.6,PB7,JB,9,C15,IO,0,signal
+324,J2.7,PB6,JB,10,C16,IO,0,signal
+324,J2.8,PA4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+324,J2.9,PA3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+325,J2.3,PE0,JB,7,A15,IO,0,signal
+325,J2.4,PF0,JB,8,A17,IO,0,signal
+325,J2.5,RESET,JB,9,C15,IO,1,reset line on an FPGA pin: must stay an input
+325,J2.6,PB7,JB,10,C16,IO,0,signal
+325,J2.7,PB6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+325,J2.8,PA4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+326,J2.2,PB2,JB,7,A15,IO,0,signal
+326,J2.3,PE0,JB,8,A17,IO,0,signal
+326,J2.4,PF0,JB,9,C15,IO,0,signal
+326,J2.5,RESET,JB,10,C16,IO,1,reset line on an FPGA pin: must stay an input
+326,J2.6,PB7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+326,J2.7,PB6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+327,J2.4,PF0,JC,7,L17,IO,0,signal
+327,J2.5,RESET,JC,8,M19,IO,1,reset line on an FPGA pin: must stay an input
+327,J2.6,PB7,JC,9,P17,IO,0,signal
+327,J2.7,PB6,JC,10,R18,IO,0,signal
+327,J2.8,PA4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+327,J2.9,PA3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+328,J2.3,PE0,JC,7,L17,IO,0,signal
+328,J2.4,PF0,JC,8,M19,IO,0,signal
+328,J2.5,RESET,JC,9,P17,IO,1,reset line on an FPGA pin: must stay an input
+328,J2.6,PB7,JC,10,R18,IO,0,signal
+328,J2.7,PB6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+328,J2.8,PA4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+329,J2.2,PB2,JC,7,L17,IO,0,signal
+329,J2.3,PE0,JC,8,M19,IO,0,signal
+329,J2.4,PF0,JC,9,P17,IO,0,signal
+329,J2.5,RESET,JC,10,R18,IO,1,reset line on an FPGA pin: must stay an input
+329,J2.6,PB7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+329,J2.7,PB6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+330,J2.4,PF0,JA,7,H1,IO,0,signal
+330,J2.5,RESET,JA,8,K2,IO,1,reset line on an FPGA pin: must stay an input
+330,J2.6,PB7,JA,9,H2,IO,0,signal
+330,J2.7,PB6,JA,10,G3,IO,0,signal
+330,J2.8,PA4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+330,J2.9,PA3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+331,J2.3,PE0,JA,7,H1,IO,0,signal
+331,J2.4,PF0,JA,8,K2,IO,0,signal
+331,J2.5,RESET,JA,9,H2,IO,1,reset line on an FPGA pin: must stay an input
+331,J2.6,PB7,JA,10,G3,IO,0,signal
+331,J2.7,PB6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+331,J2.8,PA4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+332,J2.2,PB2,JA,7,H1,IO,0,signal
+332,J2.3,PE0,JA,8,K2,IO,0,signal
+332,J2.4,PF0,JA,9,H2,IO,0,signal
+332,J2.5,RESET,JA,10,G3,IO,1,reset line on an FPGA pin: must stay an input
+332,J2.6,PB7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+332,J2.7,PB6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+333,J2.1,GND,JC,10,R18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+333,J2.2,PB2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+333,J2.3,PE0,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+334,J2.1,GND,JA,10,G3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+334,J2.2,PB2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+334,J2.3,PE0,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+335,J1.3,PB0,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+335,J1.4,PB1,JB,5,,GND,1,Tiva pin on ground: must stay an input
+335,J1.5,PE4,JB,4,B16,IO,0,signal
+335,J1.6,PE5,JB,3,B15,IO,0,signal
+335,J1.7,PB4,JB,2,A16,IO,0,signal
+335,J1.8,PA5,JB,1,A14,IO,0,signal
+335,J3.3,PD0,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+335,J3.4,PD1,JB,11,,GND,1,Tiva pin on ground: must stay an input
+335,J3.5,PD2,JB,10,C16,IO,0,signal
+335,J3.6,PD3,JB,9,C15,IO,0,signal
+335,J3.7,PE1,JB,8,A17,IO,0,signal
+335,J3.8,PE2,JB,7,A15,IO,0,signal
+336,J1.4,PB1,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+336,J1.5,PE4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+336,J1.6,PE5,JB,4,B16,IO,0,signal
+336,J1.7,PB4,JB,3,B15,IO,0,signal
+336,J1.8,PA5,JB,2,A16,IO,0,signal
+336,J1.9,PA6,JB,1,A14,IO,0,signal
+336,J3.4,PD1,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+336,J3.5,PD2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+336,J3.6,PD3,JB,10,C16,IO,0,signal
+336,J3.7,PE1,JB,9,C15,IO,0,signal
+336,J3.8,PE2,JB,8,A17,IO,0,signal
+336,J3.9,PE3,JB,7,A15,IO,0,signal
+337,J1.3,PB0,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+337,J1.4,PB1,JC,5,,GND,1,Tiva pin on ground: must stay an input
+337,J1.5,PE4,JC,4,P18,IO,0,signal
+337,J1.6,PE5,JC,3,N17,IO,0,signal
+337,J1.7,PB4,JC,2,M18,IO,0,signal
+337,J1.8,PA5,JC,1,K17,IO,0,signal
+337,J3.3,PD0,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+337,J3.4,PD1,JC,11,,GND,1,Tiva pin on ground: must stay an input
+337,J3.5,PD2,JC,10,R18,IO,0,signal
+337,J3.6,PD3,JC,9,P17,IO,0,signal
+337,J3.7,PE1,JC,8,M19,IO,0,signal
+337,J3.8,PE2,JC,7,L17,IO,0,signal
+338,J1.4,PB1,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+338,J1.5,PE4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+338,J1.6,PE5,JC,4,P18,IO,0,signal
+338,J1.7,PB4,JC,3,N17,IO,0,signal
+338,J1.8,PA5,JC,2,M18,IO,0,signal
+338,J1.9,PA6,JC,1,K17,IO,0,signal
+338,J3.4,PD1,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+338,J3.5,PD2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+338,J3.6,PD3,JC,10,R18,IO,0,signal
+338,J3.7,PE1,JC,9,P17,IO,0,signal
+338,J3.8,PE2,JC,8,M19,IO,0,signal
+338,J3.9,PE3,JC,7,L17,IO,0,signal
+339,J1.5,PE4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+339,J1.6,PE5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+339,J1.7,PB4,JC,4,P18,IO,0,signal
+339,J1.8,PA5,JC,3,N17,IO,0,signal
+339,J1.9,PA6,JC,2,M18,IO,0,signal
+339,J1.10,PA7,JC,1,K17,IO,0,signal
+339,J3.5,PD2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+339,J3.6,PD3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+339,J3.7,PE1,JC,10,R18,IO,0,signal
+339,J3.8,PE2,JC,9,P17,IO,0,signal
+339,J3.9,PE3,JC,8,M19,IO,0,signal
+339,J3.10,PF1,JC,7,L17,IO,0,signal
+340,J1.3,PB0,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+340,J1.4,PB1,JA,5,,GND,1,Tiva pin on ground: must stay an input
+340,J1.5,PE4,JA,4,G2,IO,0,signal
+340,J1.6,PE5,JA,3,J2,IO,0,signal
+340,J1.7,PB4,JA,2,L2,IO,0,signal
+340,J1.8,PA5,JA,1,J1,IO,0,signal
+340,J3.3,PD0,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+340,J3.4,PD1,JA,11,,GND,1,Tiva pin on ground: must stay an input
+340,J3.5,PD2,JA,10,G3,IO,0,signal
+340,J3.6,PD3,JA,9,H2,IO,0,signal
+340,J3.7,PE1,JA,8,K2,IO,0,signal
+340,J3.8,PE2,JA,7,H1,IO,0,signal
+341,J1.4,PB1,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+341,J1.5,PE4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+341,J1.6,PE5,JA,4,G2,IO,0,signal
+341,J1.7,PB4,JA,3,J2,IO,0,signal
+341,J1.8,PA5,JA,2,L2,IO,0,signal
+341,J1.9,PA6,JA,1,J1,IO,0,signal
+341,J3.4,PD1,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+341,J3.5,PD2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+341,J3.6,PD3,JA,10,G3,IO,0,signal
+341,J3.7,PE1,JA,9,H2,IO,0,signal
+341,J3.8,PE2,JA,8,K2,IO,0,signal
+341,J3.9,PE3,JA,7,H1,IO,0,signal
+342,J1.5,PE4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+342,J1.6,PE5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+342,J1.7,PB4,JA,4,G2,IO,0,signal
+342,J1.8,PA5,JA,3,J2,IO,0,signal
+342,J1.9,PA6,JA,2,L2,IO,0,signal
+342,J1.10,PA7,JA,1,J1,IO,0,signal
+342,J3.5,PD2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+342,J3.6,PD3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+342,J3.7,PE1,JA,10,G3,IO,0,signal
+342,J3.8,PE2,JA,9,H2,IO,0,signal
+342,J3.9,PE3,JA,8,K2,IO,0,signal
+342,J3.10,PF1,JA,7,H1,IO,0,signal
+343,J1.6,PE5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+343,J1.7,PB4,JC,5,,GND,1,Tiva pin on ground: must stay an input
+343,J1.8,PA5,JC,4,P18,IO,0,signal
+343,J1.9,PA6,JC,3,N17,IO,0,signal
+343,J1.10,PA7,JC,2,M18,IO,0,signal
+343,J3.6,PD3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+343,J3.7,PE1,JC,11,,GND,1,Tiva pin on ground: must stay an input
+343,J3.8,PE2,JC,10,R18,IO,0,signal
+343,J3.9,PE3,JC,9,P17,IO,0,signal
+343,J3.10,PF1,JC,8,M19,IO,0,signal
+344,J1.6,PE5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+344,J1.7,PB4,JA,5,,GND,1,Tiva pin on ground: must stay an input
+344,J1.8,PA5,JA,4,G2,IO,0,signal
+344,J1.9,PA6,JA,3,J2,IO,0,signal
+344,J1.10,PA7,JA,2,L2,IO,0,signal
+344,J3.6,PD3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+344,J3.7,PE1,JA,11,,GND,1,Tiva pin on ground: must stay an input
+344,J3.8,PE2,JA,10,G3,IO,0,signal
+344,J3.9,PE3,JA,9,H2,IO,0,signal
+344,J3.10,PF1,JA,8,K2,IO,0,signal
+345,J1.7,PB4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+345,J1.8,PA5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+345,J1.9,PA6,JC,4,P18,IO,0,signal
+345,J1.10,PA7,JC,3,N17,IO,0,signal
+345,J3.7,PE1,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+345,J3.8,PE2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+345,J3.9,PE3,JC,10,R18,IO,0,signal
+345,J3.10,PF1,JC,9,P17,IO,0,signal
+346,J1.7,PB4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+346,J1.8,PA5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+346,J1.9,PA6,JA,4,G2,IO,0,signal
+346,J1.10,PA7,JA,3,J2,IO,0,signal
+346,J3.7,PE1,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+346,J3.8,PE2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+346,J3.9,PE3,JA,10,G3,IO,0,signal
+346,J3.10,PF1,JA,9,H2,IO,0,signal
+347,J1.8,PA5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+347,J1.9,PA6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+347,J1.10,PA7,JC,4,P18,IO,0,signal
+347,J3.8,PE2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+347,J3.9,PE3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+347,J3.10,PF1,JC,10,R18,IO,0,signal
+348,J1.8,PA5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+348,J1.9,PA6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+348,J1.10,PA7,JA,4,G2,IO,0,signal
+348,J3.8,PE2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+348,J3.9,PE3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+348,J3.10,PF1,JA,10,G3,IO,0,signal
+349,J2.2,PB2,JB,1,A14,IO,0,signal
+349,J2.3,PE0,JB,2,A16,IO,0,signal
+349,J2.4,PF0,JB,3,B15,IO,0,signal
+349,J2.5,RESET,JB,4,B16,IO,1,reset line on an FPGA pin: must stay an input
+349,J2.6,PB7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+349,J2.7,PB6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+349,J4.2,PF3,JB,7,A15,IO,0,signal
+349,J4.3,PB3,JB,8,A17,IO,0,signal
+349,J4.4,PC4,JB,9,C15,IO,0,signal
+349,J4.5,PC5,JB,10,C16,IO,0,signal
+349,J4.6,PC6,JB,11,,GND,1,Tiva pin on ground: must stay an input
+349,J4.7,PC7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+350,J2.8,PA4,JXADC,1,J3,IO,0,signal
+350,J2.9,PA3,JXADC,2,L3,IO,0,signal
+350,J2.10,PA2,JXADC,3,M2,IO,0,signal
+350,J4.8,PD6,JXADC,7,K3,IO,0,signal
+350,J4.9,PD7,JXADC,8,M3,IO,0,signal
+350,J4.10,PF4,JXADC,9,M1,IO,0,signal
+351,J2.9,PA3,JXADC,1,J3,IO,0,signal
+351,J2.10,PA2,JXADC,2,L3,IO,0,signal
+351,J4.9,PD7,JXADC,7,K3,IO,0,signal
+351,J4.10,PF4,JXADC,8,M3,IO,0,signal
+352,J2.7,PB6,JXADC,7,K3,IO,0,signal
+352,J2.8,PA4,JXADC,8,M3,IO,0,signal
+352,J2.9,PA3,JXADC,9,M1,IO,0,signal
+352,J2.10,PA2,JXADC,10,N1,IO,0,signal
+353,J2.8,PA4,JXADC,7,K3,IO,0,signal
+353,J2.9,PA3,JXADC,8,M3,IO,0,signal
+353,J2.10,PA2,JXADC,9,M1,IO,0,signal
+354,J2.10,PA2,JXADC,1,J3,IO,0,signal
+354,J4.10,PF4,JXADC,7,K3,IO,0,signal
+355,J2.9,PA3,JXADC,7,K3,IO,0,signal
+355,J2.10,PA2,JXADC,8,M3,IO,0,signal
+356,J2.10,PA2,JXADC,7,K3,IO,0,signal
+357,J4.6,PC6,JXADC,1,J3,IO,0,signal
+357,J4.7,PC7,JXADC,2,L3,IO,0,signal
+357,J4.8,PD6,JXADC,3,M2,IO,0,signal
+357,J4.9,PD7,JXADC,4,N2,IO,0,signal
+357,J4.10,PF4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+358,J2.6,PB7,JXADC,7,K3,IO,0,signal
+358,J2.7,PB6,JXADC,8,M3,IO,0,signal
+358,J2.8,PA4,JXADC,9,M1,IO,0,signal
+358,J2.9,PA3,JXADC,10,N1,IO,0,signal
+358,J2.10,PA2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+359,J1.1,3V3,JXADC,10,N1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+359,J1.2,PB5,JXADC,9,M1,IO,0,signal
+359,J1.3,PB0,JXADC,8,M3,IO,0,signal
+359,J1.4,PB1,JXADC,7,K3,IO,0,signal
+360,J1.1,3V3,JXADC,9,M1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+360,J1.2,PB5,JXADC,8,M3,IO,0,signal
+360,J1.3,PB0,JXADC,7,K3,IO,0,signal
+361,J1.1,3V3,JXADC,8,M3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+361,J1.2,PB5,JXADC,7,K3,IO,0,signal
+362,J1.1,3V3,JXADC,7,K3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+363,J1.2,PB5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+363,J1.3,PB0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+363,J1.4,PB1,JXADC,10,N1,IO,0,signal
+363,J1.5,PE4,JXADC,9,M1,IO,0,signal
+363,J1.6,PE5,JXADC,8,M3,IO,0,signal
+363,J1.7,PB4,JXADC,7,K3,IO,0,signal
+364,J3.3,PD0,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+364,J3.4,PD1,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+364,J3.5,PD2,JXADC,4,N2,IO,0,signal
+364,J3.6,PD3,JXADC,3,M2,IO,0,signal
+364,J3.7,PE1,JXADC,2,L3,IO,0,signal
+364,J3.8,PE2,JXADC,1,J3,IO,0,signal
+365,J1.3,PB0,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+365,J1.4,PB1,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+365,J1.5,PE4,JXADC,10,N1,IO,0,signal
+365,J1.6,PE5,JXADC,9,M1,IO,0,signal
+365,J1.7,PB4,JXADC,8,M3,IO,0,signal
+365,J1.8,PA5,JXADC,7,K3,IO,0,signal
+366,J3.4,PD1,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+366,J3.5,PD2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+366,J3.6,PD3,JXADC,4,N2,IO,0,signal
+366,J3.7,PE1,JXADC,3,M2,IO,0,signal
+366,J3.8,PE2,JXADC,2,L3,IO,0,signal
+366,J3.9,PE3,JXADC,1,J3,IO,0,signal
+367,J1.4,PB1,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+367,J1.5,PE4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+367,J1.6,PE5,JXADC,10,N1,IO,0,signal
+367,J1.7,PB4,JXADC,9,M1,IO,0,signal
+367,J1.8,PA5,JXADC,8,M3,IO,0,signal
+367,J1.9,PA6,JXADC,7,K3,IO,0,signal
+368,J2.1,GND,JXADC,11,,GND,0,ground to ground
+368,J2.2,PB2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+368,J2.6,PB7,JA,7,H1,IO,0,signal
+368,J2.7,PB6,JA,8,K2,IO,0,signal
+368,J2.8,PA4,JA,9,H2,IO,0,signal
+368,J2.9,PA3,JA,10,G3,IO,0,signal
+368,J2.10,PA2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+369,J1.1,3V3,JA,7,H1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+369,J1.5,PE4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+369,J1.6,PE5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+369,J1.7,PB4,JXADC,10,N1,IO,0,signal
+369,J1.8,PA5,JXADC,9,M1,IO,0,signal
+369,J1.9,PA6,JXADC,8,M3,IO,0,signal
+369,J1.10,PA7,JXADC,7,K3,IO,0,signal
+370,J1.1,3V3,JA,8,K2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+370,J1.2,PB5,JA,7,H1,IO,0,signal
+370,J1.6,PE5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+370,J1.7,PB4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+370,J1.8,PA5,JXADC,10,N1,IO,0,signal
+370,J1.9,PA6,JXADC,9,M1,IO,0,signal
+370,J1.10,PA7,JXADC,8,M3,IO,0,signal
+371,J1.1,3V3,JA,9,H2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+371,J1.2,PB5,JA,8,K2,IO,0,signal
+371,J1.3,PB0,JA,7,H1,IO,0,signal
+371,J1.7,PB4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+371,J1.8,PA5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+371,J1.9,PA6,JXADC,10,N1,IO,0,signal
+371,J1.10,PA7,JXADC,9,M1,IO,0,signal
+372,J1.1,3V3,JA,10,G3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+372,J1.2,PB5,JA,9,H2,IO,0,signal
+372,J1.3,PB0,JA,8,K2,IO,0,signal
+372,J1.4,PB1,JA,7,H1,IO,0,signal
+372,J1.8,PA5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+372,J1.9,PA6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+372,J1.10,PA7,JXADC,10,N1,IO,0,signal
+373,J2.1,GND,JXADC,10,N1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+373,J2.2,PB2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+373,J2.3,PE0,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+373,J2.7,PB6,JA,7,H1,IO,0,signal
+373,J2.8,PA4,JA,8,K2,IO,0,signal
+373,J2.9,PA3,JA,9,H2,IO,0,signal
+373,J2.10,PA2,JA,10,G3,IO,0,signal
+374,J2.5,RESET,JXADC,7,K3,IO,1,reset line on an FPGA pin: must stay an input
+374,J2.6,PB7,JXADC,8,M3,IO,0,signal
+374,J2.7,PB6,JXADC,9,M1,IO,0,signal
+374,J2.8,PA4,JXADC,10,N1,IO,0,signal
+374,J2.9,PA3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+374,J2.10,PA2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+375,J2.4,PF0,JXADC,7,K3,IO,0,signal
+375,J2.5,RESET,JXADC,8,M3,IO,1,reset line on an FPGA pin: must stay an input
+375,J2.6,PB7,JXADC,9,M1,IO,0,signal
+375,J2.7,PB6,JXADC,10,N1,IO,0,signal
+375,J2.8,PA4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+375,J2.9,PA3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+376,J2.3,PE0,JXADC,7,K3,IO,0,signal
+376,J2.4,PF0,JXADC,8,M3,IO,0,signal
+376,J2.5,RESET,JXADC,9,M1,IO,1,reset line on an FPGA pin: must stay an input
+376,J2.6,PB7,JXADC,10,N1,IO,0,signal
+376,J2.7,PB6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+376,J2.8,PA4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+377,J2.2,PB2,JXADC,7,K3,IO,0,signal
+377,J2.3,PE0,JXADC,8,M3,IO,0,signal
+377,J2.4,PF0,JXADC,9,M1,IO,0,signal
+377,J2.5,RESET,JXADC,10,N1,IO,1,reset line on an FPGA pin: must stay an input
+377,J2.6,PB7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+377,J2.7,PB6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+378,J1.3,PB0,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+378,J1.4,PB1,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+378,J1.5,PE4,JXADC,4,N2,IO,0,signal
+378,J1.6,PE5,JXADC,3,M2,IO,0,signal
+378,J1.7,PB4,JXADC,2,L3,IO,0,signal
+378,J1.8,PA5,JXADC,1,J3,IO,0,signal
+378,J3.3,PD0,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+378,J3.4,PD1,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+378,J3.5,PD2,JXADC,10,N1,IO,0,signal
+378,J3.6,PD3,JXADC,9,M1,IO,0,signal
+378,J3.7,PE1,JXADC,8,M3,IO,0,signal
+378,J3.8,PE2,JXADC,7,K3,IO,0,signal
+379,J1.4,PB1,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+379,J1.5,PE4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+379,J1.6,PE5,JXADC,4,N2,IO,0,signal
+379,J1.7,PB4,JXADC,3,M2,IO,0,signal
+379,J1.8,PA5,JXADC,2,L3,IO,0,signal
+379,J1.9,PA6,JXADC,1,J3,IO,0,signal
+379,J3.4,PD1,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+379,J3.5,PD2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+379,J3.6,PD3,JXADC,10,N1,IO,0,signal
+379,J3.7,PE1,JXADC,9,M1,IO,0,signal
+379,J3.8,PE2,JXADC,8,M3,IO,0,signal
+379,J3.9,PE3,JXADC,7,K3,IO,0,signal
+380,J2.2,PB2,JXADC,1,J3,IO,0,signal
+380,J2.3,PE0,JXADC,2,L3,IO,0,signal
+380,J2.4,PF0,JXADC,3,M2,IO,0,signal
+380,J2.5,RESET,JXADC,4,N2,IO,1,reset line on an FPGA pin: must stay an input
+380,J2.6,PB7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+380,J2.7,PB6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+380,J4.2,PF3,JXADC,7,K3,IO,0,signal
+380,J4.3,PB3,JXADC,8,M3,IO,0,signal
+380,J4.4,PC4,JXADC,9,M1,IO,0,signal
+380,J4.5,PC5,JXADC,10,N1,IO,0,signal
+380,J4.6,PC6,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+380,J4.7,PC7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+381,J4.1,PF2,JC,4,P18,IO,0,signal
+381,J4.2,PF3,JC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+381,J4.3,PB3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+382,J4.1,PF2,JA,4,G2,IO,0,signal
+382,J4.2,PF3,JA,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+382,J4.3,PB3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+383,J1.10,PA7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+383,J3.10,PF1,JC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+384,J1.10,PA7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+384,J3.10,PF1,JA,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+385,J1.9,PA6,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+385,J1.10,PA7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+385,J3.9,PE3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+385,J3.10,PF1,JC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+386,J1.9,PA6,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+386,J1.10,PA7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+386,J3.9,PE3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+386,J3.10,PF1,JA,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+387,J2.1,GND,JC,4,P18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+387,J2.2,PB2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+387,J2.3,PE0,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+387,J4.1,PF2,JC,10,R18,IO,0,signal
+387,J4.2,PF3,JC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+387,J4.3,PB3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+388,J2.1,GND,JA,4,G2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+388,J2.2,PB2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+388,J2.3,PE0,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+388,J4.1,PF2,JA,10,G3,IO,0,signal
+388,J4.2,PF3,JA,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+388,J4.3,PB3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+389,J2.4,PF0,JB,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+389,J2.5,RESET,JB,11,,GND,2,Tiva is held in reset
+389,J2.6,PB7,JB,10,C16,IO,0,signal
+389,J2.7,PB6,JB,9,C15,IO,0,signal
+389,J2.8,PA4,JB,8,A17,IO,0,signal
+389,J2.9,PA3,JB,7,A15,IO,0,signal
+389,J4.4,PC4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+389,J4.5,PC5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+389,J4.6,PC6,JB,4,B16,IO,0,signal
+389,J4.7,PC7,JB,3,B15,IO,0,signal
+389,J4.8,PD6,JB,2,A16,IO,0,signal
+389,J4.9,PD7,JB,1,A14,IO,0,signal
+390,J2.4,PF0,JC,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+390,J2.5,RESET,JC,11,,GND,2,Tiva is held in reset
+390,J2.6,PB7,JC,10,R18,IO,0,signal
+390,J2.7,PB6,JC,9,P17,IO,0,signal
+390,J2.8,PA4,JC,8,M19,IO,0,signal
+390,J2.9,PA3,JC,7,L17,IO,0,signal
+390,J4.4,PC4,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+390,J4.5,PC5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+390,J4.6,PC6,JC,4,P18,IO,0,signal
+390,J4.7,PC7,JC,3,N17,IO,0,signal
+390,J4.8,PD6,JC,2,M18,IO,0,signal
+390,J4.9,PD7,JC,1,K17,IO,0,signal
+391,J2.4,PF0,JA,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+391,J2.5,RESET,JA,11,,GND,2,Tiva is held in reset
+391,J2.6,PB7,JA,10,G3,IO,0,signal
+391,J2.7,PB6,JA,9,H2,IO,0,signal
+391,J2.8,PA4,JA,8,K2,IO,0,signal
+391,J2.9,PA3,JA,7,H1,IO,0,signal
+391,J4.4,PC4,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+391,J4.5,PC5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+391,J4.6,PC6,JA,4,G2,IO,0,signal
+391,J4.7,PC7,JA,3,J2,IO,0,signal
+391,J4.8,PD6,JA,2,L2,IO,0,signal
+391,J4.9,PD7,JA,1,J1,IO,0,signal
+392,J2.5,RESET,JC,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+392,J2.6,PB7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+392,J2.7,PB6,JC,10,R18,IO,0,signal
+392,J2.8,PA4,JC,9,P17,IO,0,signal
+392,J2.9,PA3,JC,8,M19,IO,0,signal
+392,J2.10,PA2,JC,7,L17,IO,0,signal
+392,J4.5,PC5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+392,J4.6,PC6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+392,J4.7,PC7,JC,4,P18,IO,0,signal
+392,J4.8,PD6,JC,3,N17,IO,0,signal
+392,J4.9,PD7,JC,2,M18,IO,0,signal
+392,J4.10,PF4,JC,1,K17,IO,0,signal
+393,J2.5,RESET,JA,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+393,J2.6,PB7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+393,J2.7,PB6,JA,10,G3,IO,0,signal
+393,J2.8,PA4,JA,9,H2,IO,0,signal
+393,J2.9,PA3,JA,8,K2,IO,0,signal
+393,J2.10,PA2,JA,7,H1,IO,0,signal
+393,J4.5,PC5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+393,J4.6,PC6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+393,J4.7,PC7,JA,4,G2,IO,0,signal
+393,J4.8,PD6,JA,3,J2,IO,0,signal
+393,J4.9,PD7,JA,2,L2,IO,0,signal
+393,J4.10,PF4,JA,1,J1,IO,0,signal
+394,J2.1,GND,JC,7,L17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+394,J2.5,RESET,JB,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+394,J2.6,PB7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+394,J2.7,PB6,JB,10,C16,IO,0,signal
+394,J2.8,PA4,JB,9,C15,IO,0,signal
+394,J2.9,PA3,JB,8,A17,IO,0,signal
+394,J2.10,PA2,JB,7,A15,IO,0,signal
+394,J4.1,PF2,JC,1,K17,IO,0,signal
+394,J4.5,PC5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+394,J4.6,PC6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+394,J4.7,PC7,JB,4,B16,IO,0,signal
+394,J4.8,PD6,JB,3,B15,IO,0,signal
+394,J4.9,PD7,JB,2,A16,IO,0,signal
+394,J4.10,PF4,JB,1,A14,IO,0,signal
+395,J2.4,PF0,JXADC,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+395,J2.5,RESET,JXADC,11,,GND,2,Tiva is held in reset
+395,J2.6,PB7,JXADC,10,N1,IO,0,signal
+395,J2.7,PB6,JXADC,9,M1,IO,0,signal
+395,J2.8,PA4,JXADC,8,M3,IO,0,signal
+395,J2.9,PA3,JXADC,7,K3,IO,0,signal
+395,J4.4,PC4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+395,J4.5,PC5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+395,J4.6,PC6,JXADC,4,N2,IO,0,signal
+395,J4.7,PC7,JXADC,3,M2,IO,0,signal
+395,J4.8,PD6,JXADC,2,L3,IO,0,signal
+395,J4.9,PD7,JXADC,1,J3,IO,0,signal
+396,J2.1,GND,JA,7,H1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+396,J2.5,RESET,JXADC,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+396,J2.6,PB7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+396,J2.7,PB6,JXADC,10,N1,IO,0,signal
+396,J2.8,PA4,JXADC,9,M1,IO,0,signal
+396,J2.9,PA3,JXADC,8,M3,IO,0,signal
+396,J2.10,PA2,JXADC,7,K3,IO,0,signal
+396,J4.1,PF2,JA,1,J1,IO,0,signal
+396,J4.5,PC5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+396,J4.6,PC6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+396,J4.7,PC7,JXADC,4,N2,IO,0,signal
+396,J4.8,PD6,JXADC,3,M2,IO,0,signal
+396,J4.9,PD7,JXADC,2,L3,IO,0,signal
+396,J4.10,PF4,JXADC,1,J3,IO,0,signal
+397,J2.1,GND,JB,12,,VCC,2,3.3 V shorted to ground
+397,J2.2,PB2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+397,J2.3,PE0,JB,10,C16,IO,0,signal
+397,J2.4,PF0,JB,9,C15,IO,0,signal
+397,J2.5,RESET,JB,8,A17,IO,1,reset line on an FPGA pin: must stay an input
+397,J2.6,PB7,JB,7,A15,IO,0,signal
+397,J4.1,PF2,JB,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+397,J4.2,PF3,JB,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+397,J4.3,PB3,JB,4,B16,IO,0,signal
+397,J4.4,PC4,JB,3,B15,IO,0,signal
+397,J4.5,PC5,JB,2,A16,IO,0,signal
+397,J4.6,PC6,JB,1,A14,IO,0,signal
+398,J2.1,GND,JC,12,,VCC,2,3.3 V shorted to ground
+398,J2.2,PB2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+398,J2.3,PE0,JC,10,R18,IO,0,signal
+398,J2.4,PF0,JC,9,P17,IO,0,signal
+398,J2.5,RESET,JC,8,M19,IO,1,reset line on an FPGA pin: must stay an input
+398,J2.6,PB7,JC,7,L17,IO,0,signal
+398,J2.10,PA2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+398,J4.1,PF2,JC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+398,J4.2,PF3,JC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+398,J4.3,PB3,JC,4,P18,IO,0,signal
+398,J4.4,PC4,JC,3,N17,IO,0,signal
+398,J4.5,PC5,JC,2,M18,IO,0,signal
+398,J4.6,PC6,JC,1,K17,IO,0,signal
+398,J4.10,PF4,JB,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+399,J2.1,GND,JXADC,12,,VCC,2,3.3 V shorted to ground
+399,J2.2,PB2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+399,J2.3,PE0,JXADC,10,N1,IO,0,signal
+399,J2.4,PF0,JXADC,9,M1,IO,0,signal
+399,J2.5,RESET,JXADC,8,M3,IO,1,reset line on an FPGA pin: must stay an input
+399,J2.6,PB7,JXADC,7,K3,IO,0,signal
+399,J4.1,PF2,JXADC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+399,J4.2,PF3,JXADC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+399,J4.3,PB3,JXADC,4,N2,IO,0,signal
+399,J4.4,PC4,JXADC,3,M2,IO,0,signal
+399,J4.5,PC5,JXADC,2,L3,IO,0,signal
+399,J4.6,PC6,JXADC,1,J3,IO,0,signal
+400,J2.1,GND,JA,12,,VCC,2,3.3 V shorted to ground
+400,J2.2,PB2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+400,J2.3,PE0,JA,10,G3,IO,0,signal
+400,J2.4,PF0,JA,9,H2,IO,0,signal
+400,J2.5,RESET,JA,8,K2,IO,1,reset line on an FPGA pin: must stay an input
+400,J2.6,PB7,JA,7,H1,IO,0,signal
+400,J2.10,PA2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+400,J4.1,PF2,JA,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+400,J4.2,PF3,JA,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+400,J4.3,PB3,JA,4,G2,IO,0,signal
+400,J4.4,PC4,JA,3,J2,IO,0,signal
+400,J4.5,PC5,JA,2,L2,IO,0,signal
+400,J4.6,PC6,JA,1,J1,IO,0,signal
+400,J4.10,PF4,JXADC,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+401,J2.1,GND,JB,3,B15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+401,J2.2,PB2,JB,4,B16,IO,0,signal
+401,J2.3,PE0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+401,J2.4,PF0,JB,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+401,J2.8,PA4,JC,1,K17,IO,0,signal
+401,J2.9,PA3,JC,2,M18,IO,0,signal
+401,J2.10,PA2,JC,3,N17,IO,0,signal
+401,J4.1,PF2,JB,9,C15,IO,0,signal
+401,J4.2,PF3,JB,10,C16,IO,0,signal
+401,J4.3,PB3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+401,J4.4,PC4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+401,J4.8,PD6,JC,7,L17,IO,0,signal
+401,J4.9,PD7,JC,8,M19,IO,0,signal
+401,J4.10,PF4,JC,9,P17,IO,0,signal
+402,J2.5,RESET,JB,1,A14,IO,1,reset line on an FPGA pin: must stay an input
+402,J2.6,PB7,JB,2,A16,IO,0,signal
+402,J2.7,PB6,JB,3,B15,IO,0,signal
+402,J2.8,PA4,JB,4,B16,IO,0,signal
+402,J2.9,PA3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+402,J2.10,PA2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+402,J4.5,PC5,JB,7,A15,IO,0,signal
+402,J4.6,PC6,JB,8,A17,IO,0,signal
+402,J4.7,PC7,JB,9,C15,IO,0,signal
+402,J4.8,PD6,JB,10,C16,IO,0,signal
+402,J4.9,PD7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+402,J4.10,PF4,JB,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+403,J2.1,GND,JXADC,3,M2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+403,J2.2,PB2,JXADC,4,N2,IO,0,signal
+403,J2.3,PE0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+403,J2.4,PF0,JXADC,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+403,J2.8,PA4,JA,1,J1,IO,0,signal
+403,J2.9,PA3,JA,2,L2,IO,0,signal
+403,J2.10,PA2,JA,3,J2,IO,0,signal
+403,J4.1,PF2,JXADC,9,M1,IO,0,signal
+403,J4.2,PF3,JXADC,10,N1,IO,0,signal
+403,J4.3,PB3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+403,J4.4,PC4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+403,J4.8,PD6,JA,7,H1,IO,0,signal
+403,J4.9,PD7,JA,8,K2,IO,0,signal
+403,J4.10,PF4,JA,9,H2,IO,0,signal
+404,J2.5,RESET,JXADC,1,J3,IO,1,reset line on an FPGA pin: must stay an input
+404,J2.6,PB7,JXADC,2,L3,IO,0,signal
+404,J2.7,PB6,JXADC,3,M2,IO,0,signal
+404,J2.8,PA4,JXADC,4,N2,IO,0,signal
+404,J2.9,PA3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+404,J2.10,PA2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+404,J4.5,PC5,JXADC,7,K3,IO,0,signal
+404,J4.6,PC6,JXADC,8,M3,IO,0,signal
+404,J4.7,PC7,JXADC,9,M1,IO,0,signal
+404,J4.8,PD6,JXADC,10,N1,IO,0,signal
+404,J4.9,PD7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+404,J4.10,PF4,JXADC,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+405,J2.1,GND,JB,6,,VCC,2,3.3 V shorted to ground
+405,J2.5,RESET,JC,1,K17,IO,1,reset line on an FPGA pin: must stay an input
+405,J2.6,PB7,JC,2,M18,IO,0,signal
+405,J2.7,PB6,JC,3,N17,IO,0,signal
+405,J2.8,PA4,JC,4,P18,IO,0,signal
+405,J2.9,PA3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+405,J2.10,PA2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+405,J4.1,PF2,JB,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+405,J4.5,PC5,JC,7,L17,IO,0,signal
+405,J4.6,PC6,JC,8,M19,IO,0,signal
+405,J4.7,PC7,JC,9,P17,IO,0,signal
+405,J4.8,PD6,JC,10,R18,IO,0,signal
+405,J4.9,PD7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+405,J4.10,PF4,JC,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+406,J2.1,GND,JXADC,6,,VCC,2,3.3 V shorted to ground
+406,J2.5,RESET,JA,1,J1,IO,1,reset line on an FPGA pin: must stay an input
+406,J2.6,PB7,JA,2,L2,IO,0,signal
+406,J2.7,PB6,JA,3,J2,IO,0,signal
+406,J2.8,PA4,JA,4,G2,IO,0,signal
+406,J2.9,PA3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+406,J2.10,PA2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+406,J4.1,PF2,JXADC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+406,J4.5,PC5,JA,7,H1,IO,0,signal
+406,J4.6,PC6,JA,8,K2,IO,0,signal
+406,J4.7,PC7,JA,9,H2,IO,0,signal
+406,J4.8,PD6,JA,10,G3,IO,0,signal
+406,J4.9,PD7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+406,J4.10,PF4,JA,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+407,J2.4,PF0,JB,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+407,J2.5,RESET,JB,5,,GND,2,Tiva is held in reset
+407,J2.6,PB7,JB,4,B16,IO,0,signal
+407,J2.7,PB6,JB,3,B15,IO,0,signal
+407,J2.8,PA4,JB,2,A16,IO,0,signal
+407,J2.9,PA3,JB,1,A14,IO,0,signal
+408,J2.4,PF0,JC,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+408,J2.5,RESET,JC,5,,GND,2,Tiva is held in reset
+408,J2.6,PB7,JC,4,P18,IO,0,signal
+408,J2.7,PB6,JC,3,N17,IO,0,signal
+408,J2.8,PA4,JC,2,M18,IO,0,signal
+408,J2.9,PA3,JC,1,K17,IO,0,signal
+409,J2.4,PF0,JA,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+409,J2.5,RESET,JA,5,,GND,2,Tiva is held in reset
+409,J2.6,PB7,JA,4,G2,IO,0,signal
+409,J2.7,PB6,JA,3,J2,IO,0,signal
+409,J2.8,PA4,JA,2,L2,IO,0,signal
+409,J2.9,PA3,JA,1,J1,IO,0,signal
+410,J3.1,5V,JC,11,,GND,2,5 V shorted to ground
+410,J3.2,GND,JC,12,,VCC,2,3.3 V shorted to ground
+411,J1.1,3V3,JC,12,,VCC,2,two 3.3 V regulators connected together
+411,J3.1,5V,JC,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+412,J1.1,3V3,JC,6,,VCC,2,two 3.3 V regulators connected together
+413,J3.1,5V,JC,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+414,J3.1,5V,JA,11,,GND,2,5 V shorted to ground
+414,J3.2,GND,JA,12,,VCC,2,3.3 V shorted to ground
+415,J1.1,3V3,JA,12,,VCC,2,two 3.3 V regulators connected together
+415,J3.1,5V,JA,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+416,J1.1,3V3,JA,6,,VCC,2,two 3.3 V regulators connected together
+417,J3.1,5V,JA,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+418,J4.10,PF4,JC,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+419,J4.10,PF4,JA,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+420,J3.1,5V,JB,10,C16,IO,2,5 V on a 3.3 V FPGA pin
+420,J3.2,GND,JB,11,,GND,0,ground to ground
+420,J3.3,PD0,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+420,J3.7,PE1,JC,7,L17,IO,0,signal
+420,J3.8,PE2,JC,8,M19,IO,0,signal
+420,J3.9,PE3,JC,9,P17,IO,0,signal
+420,J3.10,PF1,JC,10,R18,IO,0,signal
+421,J2.5,RESET,JC,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+421,J2.6,PB7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+421,J2.7,PB6,JC,4,P18,IO,0,signal
+421,J2.8,PA4,JC,3,N17,IO,0,signal
+421,J2.9,PA3,JC,2,M18,IO,0,signal
+421,J2.10,PA2,JC,1,K17,IO,0,signal
+422,J2.5,RESET,JA,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+422,J2.6,PB7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+422,J2.7,PB6,JA,4,G2,IO,0,signal
+422,J2.8,PA4,JA,3,J2,IO,0,signal
+422,J2.9,PA3,JA,2,L2,IO,0,signal
+422,J2.10,PA2,JA,1,J1,IO,0,signal
+423,J3.1,5V,JC,10,R18,IO,2,5 V on a 3.3 V FPGA pin
+423,J3.2,GND,JC,11,,GND,0,ground to ground
+423,J3.3,PD0,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+424,J1.1,3V3,JC,11,,GND,2,3.3 V shorted to ground
+424,J1.2,PB5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+424,J3.1,5V,JC,5,,GND,2,5 V shorted to ground
+424,J3.2,GND,JC,6,,VCC,2,3.3 V shorted to ground
+425,J1.1,3V3,JC,5,,GND,2,3.3 V shorted to ground
+425,J1.2,PB5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+426,J3.1,5V,JA,10,G3,IO,2,5 V on a 3.3 V FPGA pin
+426,J3.2,GND,JA,11,,GND,0,ground to ground
+426,J3.3,PD0,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+427,J1.1,3V3,JA,11,,GND,2,3.3 V shorted to ground
+427,J1.2,PB5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+427,J3.1,5V,JA,5,,GND,2,5 V shorted to ground
+427,J3.2,GND,JA,6,,VCC,2,3.3 V shorted to ground
+428,J1.1,3V3,JA,5,,GND,2,3.3 V shorted to ground
+428,J1.2,PB5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+429,J2.10,PA2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+429,J4.10,PF4,JC,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+430,J2.10,PA2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+430,J4.10,PF4,JA,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+431,J1.1,3V3,JB,5,,GND,2,3.3 V shorted to ground
+431,J1.2,PB5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+431,J1.6,PE5,JC,1,K17,IO,0,signal
+431,J1.7,PB4,JC,2,M18,IO,0,signal
+431,J1.8,PA5,JC,3,N17,IO,0,signal
+431,J1.9,PA6,JC,4,P18,IO,0,signal
+431,J1.10,PA7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+432,J1.1,3V3,JB,6,,VCC,2,two 3.3 V regulators connected together
+432,J1.5,PE4,JC,1,K17,IO,0,signal
+432,J1.6,PE5,JC,2,M18,IO,0,signal
+432,J1.7,PB4,JC,3,N17,IO,0,signal
+432,J1.8,PA5,JC,4,P18,IO,0,signal
+432,J1.9,PA6,JC,5,,GND,1,Tiva pin on ground: must stay an input
+432,J1.10,PA7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+433,J2.1,GND,JC,1,K17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+433,J2.5,RESET,JB,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+433,J2.6,PB7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+433,J2.7,PB6,JB,4,B16,IO,0,signal
+433,J2.8,PA4,JB,3,B15,IO,0,signal
+433,J2.9,PA3,JB,2,A16,IO,0,signal
+433,J2.10,PA2,JB,1,A14,IO,0,signal
+434,J2.1,GND,JB,6,,VCC,2,3.3 V shorted to ground
+434,J2.2,PB2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+434,J2.3,PE0,JB,4,B16,IO,0,signal
+434,J2.4,PF0,JB,3,B15,IO,0,signal
+434,J2.5,RESET,JB,2,A16,IO,1,reset line on an FPGA pin: must stay an input
+434,J2.6,PB7,JB,1,A14,IO,0,signal
+435,J3.1,5V,JB,7,A15,IO,2,5 V on a 3.3 V FPGA pin
+435,J3.2,GND,JB,8,A17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+435,J3.3,PD0,JB,9,C15,IO,0,signal
+435,J3.4,PD1,JB,10,C16,IO,0,signal
+435,J3.5,PD2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+435,J3.6,PD3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+435,J3.10,PF1,JC,7,L17,IO,0,signal
+436,J3.1,5V,JB,8,A17,IO,2,5 V on a 3.3 V FPGA pin
+436,J3.2,GND,JB,9,C15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+436,J3.3,PD0,JB,10,C16,IO,0,signal
+436,J3.4,PD1,JB,11,,GND,1,Tiva pin on ground: must stay an input
+436,J3.5,PD2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+436,J3.9,PE3,JC,7,L17,IO,0,signal
+436,J3.10,PF1,JC,8,M19,IO,0,signal
+437,J3.1,5V,JB,9,C15,IO,2,5 V on a 3.3 V FPGA pin
+437,J3.2,GND,JB,10,C16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+437,J3.3,PD0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+437,J3.4,PD1,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+437,J3.8,PE2,JC,7,L17,IO,0,signal
+437,J3.9,PE3,JC,8,M19,IO,0,signal
+437,J3.10,PF1,JC,9,P17,IO,0,signal
+438,J2.1,GND,JC,6,,VCC,2,3.3 V shorted to ground
+438,J2.2,PB2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+438,J2.3,PE0,JC,4,P18,IO,0,signal
+438,J2.4,PF0,JC,3,N17,IO,0,signal
+438,J2.5,RESET,JC,2,M18,IO,1,reset line on an FPGA pin: must stay an input
+438,J2.6,PB7,JC,1,K17,IO,0,signal
+438,J2.10,PA2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+439,J3.1,5V,JC,7,L17,IO,2,5 V on a 3.3 V FPGA pin
+439,J3.2,GND,JC,8,M19,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+439,J3.3,PD0,JC,9,P17,IO,0,signal
+439,J3.4,PD1,JC,10,R18,IO,0,signal
+439,J3.5,PD2,JC,11,,GND,1,Tiva pin on ground: must stay an input
+439,J3.6,PD3,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+440,J3.1,5V,JA,7,H1,IO,2,5 V on a 3.3 V FPGA pin
+440,J3.2,GND,JA,8,K2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+440,J3.3,PD0,JA,9,H2,IO,0,signal
+440,J3.4,PD1,JA,10,G3,IO,0,signal
+440,J3.5,PD2,JA,11,,GND,1,Tiva pin on ground: must stay an input
+440,J3.6,PD3,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+441,J3.1,5V,JC,8,M19,IO,2,5 V on a 3.3 V FPGA pin
+441,J3.2,GND,JC,9,P17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+441,J3.3,PD0,JC,10,R18,IO,0,signal
+441,J3.4,PD1,JC,11,,GND,1,Tiva pin on ground: must stay an input
+441,J3.5,PD2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+442,J3.1,5V,JA,8,K2,IO,2,5 V on a 3.3 V FPGA pin
+442,J3.2,GND,JA,9,H2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+442,J3.3,PD0,JA,10,G3,IO,0,signal
+442,J3.4,PD1,JA,11,,GND,1,Tiva pin on ground: must stay an input
+442,J3.5,PD2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+443,J3.1,5V,JC,9,P17,IO,2,5 V on a 3.3 V FPGA pin
+443,J3.2,GND,JC,10,R18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+443,J3.3,PD0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+443,J3.4,PD1,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+444,J3.1,5V,JA,9,H2,IO,2,5 V on a 3.3 V FPGA pin
+444,J3.2,GND,JA,10,G3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+444,J3.3,PD0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+444,J3.4,PD1,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+445,J1.1,3V3,JB,10,C16,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+445,J1.2,PB5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+445,J1.3,PB0,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+445,J1.7,PB4,JC,7,L17,IO,0,signal
+445,J1.8,PA5,JC,8,M19,IO,0,signal
+445,J1.9,PA6,JC,9,P17,IO,0,signal
+445,J1.10,PA7,JC,10,R18,IO,0,signal
+445,J3.1,5V,JB,4,B16,IO,2,5 V on a 3.3 V FPGA pin
+445,J3.2,GND,JB,5,,GND,0,ground to ground
+445,J3.3,PD0,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+445,J3.7,PE1,JC,1,K17,IO,0,signal
+445,J3.8,PE2,JC,2,M18,IO,0,signal
+445,J3.9,PE3,JC,3,N17,IO,0,signal
+445,J3.10,PF1,JC,4,P18,IO,0,signal
+446,J1.1,3V3,JC,10,R18,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+446,J1.2,PB5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+446,J1.3,PB0,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+446,J3.1,5V,JC,4,P18,IO,2,5 V on a 3.3 V FPGA pin
+446,J3.2,GND,JC,5,,GND,0,ground to ground
+446,J3.3,PD0,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+447,J1.1,3V3,JA,10,G3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+447,J1.2,PB5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+447,J1.3,PB0,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+447,J3.1,5V,JA,4,G2,IO,2,5 V on a 3.3 V FPGA pin
+447,J3.2,GND,JA,5,,GND,0,ground to ground
+447,J3.3,PD0,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+448,J1.1,3V3,JB,7,A15,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+448,J1.2,PB5,JB,8,A17,IO,0,signal
+448,J1.3,PB0,JB,9,C15,IO,0,signal
+448,J1.4,PB1,JB,10,C16,IO,0,signal
+448,J1.5,PE4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+448,J1.6,PE5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+448,J1.10,PA7,JC,7,L17,IO,0,signal
+448,J3.1,5V,JB,1,A14,IO,2,5 V on a 3.3 V FPGA pin
+448,J3.2,GND,JB,2,A16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+448,J3.3,PD0,JB,3,B15,IO,0,signal
+448,J3.4,PD1,JB,4,B16,IO,0,signal
+448,J3.5,PD2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+448,J3.6,PD3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+448,J3.10,PF1,JC,1,K17,IO,0,signal
+449,J1.1,3V3,JB,8,A17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+449,J1.2,PB5,JB,9,C15,IO,0,signal
+449,J1.3,PB0,JB,10,C16,IO,0,signal
+449,J1.4,PB1,JB,11,,GND,1,Tiva pin on ground: must stay an input
+449,J1.5,PE4,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+449,J1.9,PA6,JC,7,L17,IO,0,signal
+449,J1.10,PA7,JC,8,M19,IO,0,signal
+449,J3.1,5V,JB,2,A16,IO,2,5 V on a 3.3 V FPGA pin
+449,J3.2,GND,JB,3,B15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+449,J3.3,PD0,JB,4,B16,IO,0,signal
+449,J3.4,PD1,JB,5,,GND,1,Tiva pin on ground: must stay an input
+449,J3.5,PD2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+449,J3.9,PE3,JC,1,K17,IO,0,signal
+449,J3.10,PF1,JC,2,M18,IO,0,signal
+450,J1.1,3V3,JB,9,C15,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+450,J1.2,PB5,JB,10,C16,IO,0,signal
+450,J1.3,PB0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+450,J1.4,PB1,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+450,J1.8,PA5,JC,7,L17,IO,0,signal
+450,J1.9,PA6,JC,8,M19,IO,0,signal
+450,J1.10,PA7,JC,9,P17,IO,0,signal
+450,J3.1,5V,JB,3,B15,IO,2,5 V on a 3.3 V FPGA pin
+450,J3.2,GND,JB,4,B16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+450,J3.3,PD0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+450,J3.4,PD1,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+450,J3.8,PE2,JC,1,K17,IO,0,signal
+450,J3.9,PE3,JC,2,M18,IO,0,signal
+450,J3.10,PF1,JC,3,N17,IO,0,signal
+451,J1.1,3V3,JC,7,L17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+451,J1.2,PB5,JC,8,M19,IO,0,signal
+451,J1.3,PB0,JC,9,P17,IO,0,signal
+451,J1.4,PB1,JC,10,R18,IO,0,signal
+451,J1.5,PE4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+451,J1.6,PE5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+451,J3.1,5V,JC,1,K17,IO,2,5 V on a 3.3 V FPGA pin
+451,J3.2,GND,JC,2,M18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+451,J3.3,PD0,JC,3,N17,IO,0,signal
+451,J3.4,PD1,JC,4,P18,IO,0,signal
+451,J3.5,PD2,JC,5,,GND,1,Tiva pin on ground: must stay an input
+451,J3.6,PD3,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+452,J1.1,3V3,JA,7,H1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+452,J1.2,PB5,JA,8,K2,IO,0,signal
+452,J1.3,PB0,JA,9,H2,IO,0,signal
+452,J1.4,PB1,JA,10,G3,IO,0,signal
+452,J1.5,PE4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+452,J1.6,PE5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+452,J3.1,5V,JA,1,J1,IO,2,5 V on a 3.3 V FPGA pin
+452,J3.2,GND,JA,2,L2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+452,J3.3,PD0,JA,3,J2,IO,0,signal
+452,J3.4,PD1,JA,4,G2,IO,0,signal
+452,J3.5,PD2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+452,J3.6,PD3,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+453,J1.1,3V3,JC,8,M19,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+453,J1.2,PB5,JC,9,P17,IO,0,signal
+453,J1.3,PB0,JC,10,R18,IO,0,signal
+453,J1.4,PB1,JC,11,,GND,1,Tiva pin on ground: must stay an input
+453,J1.5,PE4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+453,J3.1,5V,JC,2,M18,IO,2,5 V on a 3.3 V FPGA pin
+453,J3.2,GND,JC,3,N17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+453,J3.3,PD0,JC,4,P18,IO,0,signal
+453,J3.4,PD1,JC,5,,GND,1,Tiva pin on ground: must stay an input
+453,J3.5,PD2,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+454,J1.1,3V3,JA,8,K2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+454,J1.2,PB5,JA,9,H2,IO,0,signal
+454,J1.3,PB0,JA,10,G3,IO,0,signal
+454,J1.4,PB1,JA,11,,GND,1,Tiva pin on ground: must stay an input
+454,J1.5,PE4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+454,J3.1,5V,JA,2,L2,IO,2,5 V on a 3.3 V FPGA pin
+454,J3.2,GND,JA,3,J2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+454,J3.3,PD0,JA,4,G2,IO,0,signal
+454,J3.4,PD1,JA,5,,GND,1,Tiva pin on ground: must stay an input
+454,J3.5,PD2,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+455,J1.1,3V3,JC,9,P17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+455,J1.2,PB5,JC,10,R18,IO,0,signal
+455,J1.3,PB0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+455,J1.4,PB1,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+455,J3.1,5V,JC,3,N17,IO,2,5 V on a 3.3 V FPGA pin
+455,J3.2,GND,JC,4,P18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+455,J3.3,PD0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+455,J3.4,PD1,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+456,J1.1,3V3,JA,9,H2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+456,J1.2,PB5,JA,10,G3,IO,0,signal
+456,J1.3,PB0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+456,J1.4,PB1,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+456,J3.1,5V,JA,3,J2,IO,2,5 V on a 3.3 V FPGA pin
+456,J3.2,GND,JA,4,G2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+456,J3.3,PD0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+456,J3.4,PD1,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+457,J2.4,PF0,JXADC,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+457,J2.5,RESET,JXADC,5,,GND,2,Tiva is held in reset
+457,J2.6,PB7,JXADC,4,N2,IO,0,signal
+457,J2.7,PB6,JXADC,3,M2,IO,0,signal
+457,J2.8,PA4,JXADC,2,L3,IO,0,signal
+457,J2.9,PA3,JXADC,1,J3,IO,0,signal
+458,J3.1,5V,JXADC,10,N1,IO,2,5 V on a 3.3 V FPGA pin
+458,J3.2,GND,JXADC,11,,GND,0,ground to ground
+458,J3.3,PD0,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+458,J3.7,PE1,JA,7,H1,IO,0,signal
+458,J3.8,PE2,JA,8,K2,IO,0,signal
+458,J3.9,PE3,JA,9,H2,IO,0,signal
+458,J3.10,PF1,JA,10,G3,IO,0,signal
+459,J1.1,3V3,JXADC,5,,GND,2,3.3 V shorted to ground
+459,J1.2,PB5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+459,J1.6,PE5,JA,1,J1,IO,0,signal
+459,J1.7,PB4,JA,2,L2,IO,0,signal
+459,J1.8,PA5,JA,3,J2,IO,0,signal
+459,J1.9,PA6,JA,4,G2,IO,0,signal
+459,J1.10,PA7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+460,J1.1,3V3,JXADC,6,,VCC,2,two 3.3 V regulators connected together
+460,J1.5,PE4,JA,1,J1,IO,0,signal
+460,J1.6,PE5,JA,2,L2,IO,0,signal
+460,J1.7,PB4,JA,3,J2,IO,0,signal
+460,J1.8,PA5,JA,4,G2,IO,0,signal
+460,J1.9,PA6,JA,5,,GND,1,Tiva pin on ground: must stay an input
+460,J1.10,PA7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+461,J2.1,GND,JA,1,J1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+461,J2.5,RESET,JXADC,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+461,J2.6,PB7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+461,J2.7,PB6,JXADC,4,N2,IO,0,signal
+461,J2.8,PA4,JXADC,3,M2,IO,0,signal
+461,J2.9,PA3,JXADC,2,L3,IO,0,signal
+461,J2.10,PA2,JXADC,1,J3,IO,0,signal
+462,J2.1,GND,JXADC,6,,VCC,2,3.3 V shorted to ground
+462,J2.2,PB2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+462,J2.3,PE0,JXADC,4,N2,IO,0,signal
+462,J2.4,PF0,JXADC,3,M2,IO,0,signal
+462,J2.5,RESET,JXADC,2,L3,IO,1,reset line on an FPGA pin: must stay an input
+462,J2.6,PB7,JXADC,1,J3,IO,0,signal
+463,J3.1,5V,JXADC,7,K3,IO,2,5 V on a 3.3 V FPGA pin
+463,J3.2,GND,JXADC,8,M3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+463,J3.3,PD0,JXADC,9,M1,IO,0,signal
+463,J3.4,PD1,JXADC,10,N1,IO,0,signal
+463,J3.5,PD2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+463,J3.6,PD3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+463,J3.10,PF1,JA,7,H1,IO,0,signal
+464,J3.1,5V,JXADC,8,M3,IO,2,5 V on a 3.3 V FPGA pin
+464,J3.2,GND,JXADC,9,M1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+464,J3.3,PD0,JXADC,10,N1,IO,0,signal
+464,J3.4,PD1,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+464,J3.5,PD2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+464,J3.9,PE3,JA,7,H1,IO,0,signal
+464,J3.10,PF1,JA,8,K2,IO,0,signal
+465,J3.1,5V,JXADC,9,M1,IO,2,5 V on a 3.3 V FPGA pin
+465,J3.2,GND,JXADC,10,N1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+465,J3.3,PD0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+465,J3.4,PD1,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+465,J3.8,PE2,JA,7,H1,IO,0,signal
+465,J3.9,PE3,JA,8,K2,IO,0,signal
+465,J3.10,PF1,JA,9,H2,IO,0,signal
+466,J2.1,GND,JA,6,,VCC,2,3.3 V shorted to ground
+466,J2.2,PB2,JA,5,,GND,1,Tiva pin on ground: must stay an input
+466,J2.3,PE0,JA,4,G2,IO,0,signal
+466,J2.4,PF0,JA,3,J2,IO,0,signal
+466,J2.5,RESET,JA,2,L2,IO,1,reset line on an FPGA pin: must stay an input
+466,J2.6,PB7,JA,1,J1,IO,0,signal
+466,J2.10,PA2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+467,J1.1,3V3,JXADC,10,N1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+467,J1.2,PB5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+467,J1.3,PB0,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+467,J1.7,PB4,JA,7,H1,IO,0,signal
+467,J1.8,PA5,JA,8,K2,IO,0,signal
+467,J1.9,PA6,JA,9,H2,IO,0,signal
+467,J1.10,PA7,JA,10,G3,IO,0,signal
+467,J3.1,5V,JXADC,4,N2,IO,2,5 V on a 3.3 V FPGA pin
+467,J3.2,GND,JXADC,5,,GND,0,ground to ground
+467,J3.3,PD0,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+467,J3.7,PE1,JA,1,J1,IO,0,signal
+467,J3.8,PE2,JA,2,L2,IO,0,signal
+467,J3.9,PE3,JA,3,J2,IO,0,signal
+467,J3.10,PF1,JA,4,G2,IO,0,signal
+468,J1.1,3V3,JXADC,7,K3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+468,J1.2,PB5,JXADC,8,M3,IO,0,signal
+468,J1.3,PB0,JXADC,9,M1,IO,0,signal
+468,J1.4,PB1,JXADC,10,N1,IO,0,signal
+468,J1.5,PE4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+468,J1.6,PE5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+468,J1.10,PA7,JA,7,H1,IO,0,signal
+468,J3.1,5V,JXADC,1,J3,IO,2,5 V on a 3.3 V FPGA pin
+468,J3.2,GND,JXADC,2,L3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+468,J3.3,PD0,JXADC,3,M2,IO,0,signal
+468,J3.4,PD1,JXADC,4,N2,IO,0,signal
+468,J3.5,PD2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+468,J3.6,PD3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+468,J3.10,PF1,JA,1,J1,IO,0,signal
+469,J1.1,3V3,JXADC,8,M3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+469,J1.2,PB5,JXADC,9,M1,IO,0,signal
+469,J1.3,PB0,JXADC,10,N1,IO,0,signal
+469,J1.4,PB1,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+469,J1.5,PE4,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+469,J1.9,PA6,JA,7,H1,IO,0,signal
+469,J1.10,PA7,JA,8,K2,IO,0,signal
+469,J3.1,5V,JXADC,2,L3,IO,2,5 V on a 3.3 V FPGA pin
+469,J3.2,GND,JXADC,3,M2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+469,J3.3,PD0,JXADC,4,N2,IO,0,signal
+469,J3.4,PD1,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+469,J3.5,PD2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+469,J3.9,PE3,JA,1,J1,IO,0,signal
+469,J3.10,PF1,JA,2,L2,IO,0,signal
+470,J1.1,3V3,JXADC,9,M1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+470,J1.2,PB5,JXADC,10,N1,IO,0,signal
+470,J1.3,PB0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+470,J1.4,PB1,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+470,J1.8,PA5,JA,7,H1,IO,0,signal
+470,J1.9,PA6,JA,8,K2,IO,0,signal
+470,J1.10,PA7,JA,9,H2,IO,0,signal
+470,J3.1,5V,JXADC,3,M2,IO,2,5 V on a 3.3 V FPGA pin
+470,J3.2,GND,JXADC,4,N2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+470,J3.3,PD0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+470,J3.4,PD1,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+470,J3.8,PE2,JA,1,J1,IO,0,signal
+470,J3.9,PE3,JA,2,L2,IO,0,signal
+470,J3.10,PF1,JA,3,J2,IO,0,signal
+471,J3.1,5V,JB,11,,GND,2,5 V shorted to ground
+471,J3.2,GND,JB,12,,VCC,2,3.3 V shorted to ground
+471,J3.6,PD3,JC,7,L17,IO,0,signal
+471,J3.7,PE1,JC,8,M19,IO,0,signal
+471,J3.8,PE2,JC,9,P17,IO,0,signal
+471,J3.9,PE3,JC,10,R18,IO,0,signal
+471,J3.10,PF1,JC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+472,J3.1,5V,JB,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+472,J3.5,PD2,JC,7,L17,IO,0,signal
+472,J3.6,PD3,JC,8,M19,IO,0,signal
+472,J3.7,PE1,JC,9,P17,IO,0,signal
+472,J3.8,PE2,JC,10,R18,IO,0,signal
+472,J3.9,PE3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+472,J3.10,PF1,JC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+473,J4.1,PF2,JC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+473,J4.2,PF3,JC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+473,J4.3,PB3,JC,10,R18,IO,0,signal
+473,J4.4,PC4,JC,9,P17,IO,0,signal
+473,J4.5,PC5,JC,8,M19,IO,0,signal
+473,J4.6,PC6,JC,7,L17,IO,0,signal
+473,J4.10,PF4,JB,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+474,J1.1,3V3,JB,11,,GND,2,3.3 V shorted to ground
+474,J1.2,PB5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+474,J1.6,PE5,JC,7,L17,IO,0,signal
+474,J1.7,PB4,JC,8,M19,IO,0,signal
+474,J1.8,PA5,JC,9,P17,IO,0,signal
+474,J1.9,PA6,JC,10,R18,IO,0,signal
+474,J1.10,PA7,JC,11,,GND,1,Tiva pin on ground: must stay an input
+474,J3.1,5V,JB,5,,GND,2,5 V shorted to ground
+474,J3.2,GND,JB,6,,VCC,2,3.3 V shorted to ground
+474,J3.6,PD3,JC,1,K17,IO,0,signal
+474,J3.7,PE1,JC,2,M18,IO,0,signal
+474,J3.8,PE2,JC,3,N17,IO,0,signal
+474,J3.9,PE3,JC,4,P18,IO,0,signal
+474,J3.10,PF1,JC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+475,J1.1,3V3,JB,12,,VCC,2,two 3.3 V regulators connected together
+475,J1.5,PE4,JC,7,L17,IO,0,signal
+475,J1.6,PE5,JC,8,M19,IO,0,signal
+475,J1.7,PB4,JC,9,P17,IO,0,signal
+475,J1.8,PA5,JC,10,R18,IO,0,signal
+475,J1.9,PA6,JC,11,,GND,1,Tiva pin on ground: must stay an input
+475,J1.10,PA7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+475,J3.1,5V,JB,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+475,J3.5,PD2,JC,1,K17,IO,0,signal
+475,J3.6,PD3,JC,2,M18,IO,0,signal
+475,J3.7,PE1,JC,3,N17,IO,0,signal
+475,J3.8,PE2,JC,4,P18,IO,0,signal
+475,J3.9,PE3,JC,5,,GND,1,Tiva pin on ground: must stay an input
+475,J3.10,PF1,JC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+476,J3.1,5V,JXADC,11,,GND,2,5 V shorted to ground
+476,J3.2,GND,JXADC,12,,VCC,2,3.3 V shorted to ground
+476,J3.6,PD3,JA,7,H1,IO,0,signal
+476,J3.7,PE1,JA,8,K2,IO,0,signal
+476,J3.8,PE2,JA,9,H2,IO,0,signal
+476,J3.9,PE3,JA,10,G3,IO,0,signal
+476,J3.10,PF1,JA,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+477,J3.1,5V,JXADC,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+477,J3.5,PD2,JA,7,H1,IO,0,signal
+477,J3.6,PD3,JA,8,K2,IO,0,signal
+477,J3.7,PE1,JA,9,H2,IO,0,signal
+477,J3.8,PE2,JA,10,G3,IO,0,signal
+477,J3.9,PE3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+477,J3.10,PF1,JA,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+478,J4.1,PF2,JA,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+478,J4.2,PF3,JA,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+478,J4.3,PB3,JA,10,G3,IO,0,signal
+478,J4.4,PC4,JA,9,H2,IO,0,signal
+478,J4.5,PC5,JA,8,K2,IO,0,signal
+478,J4.6,PC6,JA,7,H1,IO,0,signal
+478,J4.10,PF4,JXADC,12,,VCC,2,pressing SW1 shorts 3.3 V to ground
+479,J1.1,3V3,JXADC,11,,GND,2,3.3 V shorted to ground
+479,J1.2,PB5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+479,J1.6,PE5,JA,7,H1,IO,0,signal
+479,J1.7,PB4,JA,8,K2,IO,0,signal
+479,J1.8,PA5,JA,9,H2,IO,0,signal
+479,J1.9,PA6,JA,10,G3,IO,0,signal
+479,J1.10,PA7,JA,11,,GND,1,Tiva pin on ground: must stay an input
+479,J3.1,5V,JXADC,5,,GND,2,5 V shorted to ground
+479,J3.2,GND,JXADC,6,,VCC,2,3.3 V shorted to ground
+479,J3.6,PD3,JA,1,J1,IO,0,signal
+479,J3.7,PE1,JA,2,L2,IO,0,signal
+479,J3.8,PE2,JA,3,J2,IO,0,signal
+479,J3.9,PE3,JA,4,G2,IO,0,signal
+479,J3.10,PF1,JA,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+480,J1.1,3V3,JXADC,12,,VCC,2,two 3.3 V regulators connected together
+480,J1.5,PE4,JA,7,H1,IO,0,signal
+480,J1.6,PE5,JA,8,K2,IO,0,signal
+480,J1.7,PB4,JA,9,H2,IO,0,signal
+480,J1.8,PA5,JA,10,G3,IO,0,signal
+480,J1.9,PA6,JA,11,,GND,1,Tiva pin on ground: must stay an input
+480,J1.10,PA7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+480,J3.1,5V,JXADC,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+480,J3.5,PD2,JA,1,J1,IO,0,signal
+480,J3.6,PD3,JA,2,L2,IO,0,signal
+480,J3.7,PE1,JA,3,J2,IO,0,signal
+480,J3.8,PE2,JA,4,G2,IO,0,signal
+480,J3.9,PE3,JA,5,,GND,1,Tiva pin on ground: must stay an input
+480,J3.10,PF1,JA,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+481,J1.1,3V3,JB,11,,GND,2,3.3 V shorted to ground
+481,J1.2,PB5,JB,10,C16,IO,0,signal
+481,J1.3,PB0,JB,9,C15,IO,0,signal
+481,J1.4,PB1,JB,8,A17,IO,0,signal
+481,J1.5,PE4,JB,7,A15,IO,0,signal
+482,J3.1,5V,JB,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+482,J3.2,GND,JB,5,,GND,0,ground to ground
+482,J3.3,PD0,JB,4,B16,IO,0,signal
+482,J3.4,PD1,JB,3,B15,IO,0,signal
+482,J3.5,PD2,JB,2,A16,IO,0,signal
+482,J3.6,PD3,JB,1,A14,IO,0,signal
+483,J3.1,5V,JB,1,A14,IO,2,5 V on a 3.3 V FPGA pin
+484,J2.1,GND,JC,12,,VCC,2,3.3 V shorted to ground
+485,J2.1,GND,JA,12,,VCC,2,3.3 V shorted to ground
+486,J1.1,3V3,JB,6,,VCC,2,two 3.3 V regulators connected together
+486,J1.2,PB5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+486,J1.3,PB0,JB,4,B16,IO,0,signal
+486,J1.4,PB1,JB,3,B15,IO,0,signal
+486,J1.5,PE4,JB,2,A16,IO,0,signal
+486,J1.6,PE5,JB,1,A14,IO,0,signal
+486,J3.1,5V,JB,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+486,J3.2,GND,JB,11,,GND,0,ground to ground
+486,J3.3,PD0,JB,10,C16,IO,0,signal
+486,J3.4,PD1,JB,9,C15,IO,0,signal
+486,J3.5,PD2,JB,8,A17,IO,0,signal
+486,J3.6,PD3,JB,7,A15,IO,0,signal
+487,J1.1,3V3,JB,5,,GND,2,3.3 V shorted to ground
+487,J1.2,PB5,JB,4,B16,IO,0,signal
+487,J1.3,PB0,JB,3,B15,IO,0,signal
+487,J1.4,PB1,JB,2,A16,IO,0,signal
+487,J1.5,PE4,JB,1,A14,IO,0,signal
+487,J3.1,5V,JB,11,,GND,2,5 V shorted to ground
+487,J3.2,GND,JB,10,C16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+487,J3.3,PD0,JB,9,C15,IO,0,signal
+487,J3.4,PD1,JB,8,A17,IO,0,signal
+487,J3.5,PD2,JB,7,A15,IO,0,signal
+488,J1.1,3V3,JB,12,,VCC,2,two 3.3 V regulators connected together
+488,J1.2,PB5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+488,J1.3,PB0,JB,10,C16,IO,0,signal
+488,J1.4,PB1,JB,9,C15,IO,0,signal
+488,J1.5,PE4,JB,8,A17,IO,0,signal
+488,J1.6,PE5,JB,7,A15,IO,0,signal
+489,J3.2,GND,JB,6,,VCC,2,3.3 V shorted to ground
+489,J3.3,PD0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+489,J3.4,PD1,JB,4,B16,IO,0,signal
+489,J3.5,PD2,JB,3,B15,IO,0,signal
+489,J3.6,PD3,JB,2,A16,IO,0,signal
+489,J3.7,PE1,JB,1,A14,IO,0,signal
+490,J3.2,GND,JC,6,,VCC,2,3.3 V shorted to ground
+490,J3.3,PD0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+490,J3.4,PD1,JC,4,P18,IO,0,signal
+490,J3.5,PD2,JC,3,N17,IO,0,signal
+490,J3.6,PD3,JC,2,M18,IO,0,signal
+490,J3.7,PE1,JC,1,K17,IO,0,signal
+491,J3.2,GND,JA,6,,VCC,2,3.3 V shorted to ground
+491,J3.3,PD0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+491,J3.4,PD1,JA,4,G2,IO,0,signal
+491,J3.5,PD2,JA,3,J2,IO,0,signal
+491,J3.6,PD3,JA,2,L2,IO,0,signal
+491,J3.7,PE1,JA,1,J1,IO,0,signal
+492,J4.5,PC5,JB,1,A14,IO,0,signal
+492,J4.6,PC6,JB,2,A16,IO,0,signal
+492,J4.7,PC7,JB,3,B15,IO,0,signal
+492,J4.8,PD6,JB,4,B16,IO,0,signal
+492,J4.9,PD7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+492,J4.10,PF4,JB,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+493,J3.1,5V,JB,5,,GND,2,5 V shorted to ground
+493,J3.2,GND,JB,4,B16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+493,J3.3,PD0,JB,3,B15,IO,0,signal
+493,J3.4,PD1,JB,2,A16,IO,0,signal
+493,J3.5,PD2,JB,1,A14,IO,0,signal
+494,J3.1,5V,JB,4,B16,IO,2,5 V on a 3.3 V FPGA pin
+494,J3.2,GND,JB,3,B15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+494,J3.3,PD0,JB,2,A16,IO,0,signal
+494,J3.4,PD1,JB,1,A14,IO,0,signal
+495,J3.1,5V,JB,3,B15,IO,2,5 V on a 3.3 V FPGA pin
+495,J3.2,GND,JB,2,A16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+495,J3.3,PD0,JB,1,A14,IO,0,signal
+496,J1.1,3V3,JB,1,A14,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+496,J3.1,5V,JB,7,A15,IO,2,5 V on a 3.3 V FPGA pin
+497,J3.1,5V,JB,2,A16,IO,2,5 V on a 3.3 V FPGA pin
+497,J3.2,GND,JB,1,A14,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+498,J1.1,3V3,JB,4,B16,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+498,J1.2,PB5,JB,3,B15,IO,0,signal
+498,J1.3,PB0,JB,2,A16,IO,0,signal
+498,J1.4,PB1,JB,1,A14,IO,0,signal
+498,J3.1,5V,JB,10,C16,IO,2,5 V on a 3.3 V FPGA pin
+498,J3.2,GND,JB,9,C15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+498,J3.3,PD0,JB,8,A17,IO,0,signal
+498,J3.4,PD1,JB,7,A15,IO,0,signal
+499,J3.1,5V,JC,1,K17,IO,2,5 V on a 3.3 V FPGA pin
+499,J3.5,PD2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+499,J3.6,PD3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+499,J3.7,PE1,JB,4,B16,IO,0,signal
+499,J3.8,PE2,JB,3,B15,IO,0,signal
+499,J3.9,PE3,JB,2,A16,IO,0,signal
+499,J3.10,PF1,JB,1,A14,IO,0,signal
+500,J1.1,3V3,JC,11,,GND,2,3.3 V shorted to ground
+500,J1.2,PB5,JC,10,R18,IO,0,signal
+500,J1.3,PB0,JC,9,P17,IO,0,signal
+500,J1.4,PB1,JC,8,M19,IO,0,signal
+500,J1.5,PE4,JC,7,L17,IO,0,signal
+500,J1.9,PA6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+500,J1.10,PA7,JB,11,,GND,1,Tiva pin on ground: must stay an input
+501,J1.1,3V3,JC,12,,VCC,2,two 3.3 V regulators connected together
+501,J1.2,PB5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+501,J1.3,PB0,JC,10,R18,IO,0,signal
+501,J1.4,PB1,JC,9,P17,IO,0,signal
+501,J1.5,PE4,JC,8,M19,IO,0,signal
+501,J1.6,PE5,JC,7,L17,IO,0,signal
+501,J1.10,PA7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+502,J2.1,GND,JB,7,A15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+502,J2.2,PB2,JB,8,A17,IO,0,signal
+502,J2.3,PE0,JB,9,C15,IO,0,signal
+502,J2.4,PF0,JB,10,C16,IO,0,signal
+502,J2.5,RESET,JB,11,,GND,2,Tiva is held in reset
+502,J2.6,PB7,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+502,J2.10,PA2,JC,7,L17,IO,0,signal
+503,J2.1,GND,JB,8,A17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+503,J2.2,PB2,JB,9,C15,IO,0,signal
+503,J2.3,PE0,JB,10,C16,IO,0,signal
+503,J2.4,PF0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+503,J2.5,RESET,JB,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+503,J2.9,PA3,JC,7,L17,IO,0,signal
+503,J2.10,PA2,JC,8,M19,IO,0,signal
+504,J2.1,GND,JB,9,C15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+504,J2.2,PB2,JB,10,C16,IO,0,signal
+504,J2.3,PE0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+504,J2.4,PF0,JB,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+504,J2.8,PA4,JC,7,L17,IO,0,signal
+504,J2.9,PA3,JC,8,M19,IO,0,signal
+504,J2.10,PA2,JC,9,P17,IO,0,signal
+505,J1.1,3V3,JB,3,B15,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+505,J1.2,PB5,JB,2,A16,IO,0,signal
+505,J1.3,PB0,JB,1,A14,IO,0,signal
+505,J3.1,5V,JB,9,C15,IO,2,5 V on a 3.3 V FPGA pin
+505,J3.2,GND,JB,8,A17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+505,J3.3,PD0,JB,7,A15,IO,0,signal
+506,J2.1,GND,JC,7,L17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+506,J2.2,PB2,JC,8,M19,IO,0,signal
+506,J2.3,PE0,JC,9,P17,IO,0,signal
+506,J2.4,PF0,JC,10,R18,IO,0,signal
+506,J2.5,RESET,JC,11,,GND,2,Tiva is held in reset
+506,J2.6,PB7,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+507,J2.1,GND,JA,7,H1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+507,J2.2,PB2,JA,8,K2,IO,0,signal
+507,J2.3,PE0,JA,9,H2,IO,0,signal
+507,J2.4,PF0,JA,10,G3,IO,0,signal
+507,J2.5,RESET,JA,11,,GND,2,Tiva is held in reset
+507,J2.6,PB7,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+508,J2.1,GND,JC,8,M19,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+508,J2.2,PB2,JC,9,P17,IO,0,signal
+508,J2.3,PE0,JC,10,R18,IO,0,signal
+508,J2.4,PF0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+508,J2.5,RESET,JC,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+509,J2.1,GND,JA,8,K2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+509,J2.2,PB2,JA,9,H2,IO,0,signal
+509,J2.3,PE0,JA,10,G3,IO,0,signal
+509,J2.4,PF0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+509,J2.5,RESET,JA,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+510,J1.1,3V3,JB,2,A16,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+510,J1.2,PB5,JB,1,A14,IO,0,signal
+510,J3.1,5V,JB,8,A17,IO,2,5 V on a 3.3 V FPGA pin
+510,J3.2,GND,JB,7,A15,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+511,J2.1,GND,JC,9,P17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+511,J2.2,PB2,JC,10,R18,IO,0,signal
+511,J2.3,PE0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+511,J2.4,PF0,JC,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+512,J2.1,GND,JA,9,H2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+512,J2.2,PB2,JA,10,G3,IO,0,signal
+512,J2.3,PE0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+512,J2.4,PF0,JA,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+513,J1.2,PB5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+513,J1.3,PB0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+513,J1.4,PB1,JB,4,B16,IO,0,signal
+513,J1.5,PE4,JB,3,B15,IO,0,signal
+513,J1.6,PE5,JB,2,A16,IO,0,signal
+513,J1.7,PB4,JB,1,A14,IO,0,signal
+513,J3.2,GND,JB,12,,VCC,2,3.3 V shorted to ground
+513,J3.3,PD0,JB,11,,GND,1,Tiva pin on ground: must stay an input
+513,J3.4,PD1,JB,10,C16,IO,0,signal
+513,J3.5,PD2,JB,9,C15,IO,0,signal
+513,J3.6,PD3,JB,8,A17,IO,0,signal
+513,J3.7,PE1,JB,7,A15,IO,0,signal
+514,J1.2,PB5,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+514,J1.3,PB0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+514,J1.4,PB1,JC,4,P18,IO,0,signal
+514,J1.5,PE4,JC,3,N17,IO,0,signal
+514,J1.6,PE5,JC,2,M18,IO,0,signal
+514,J1.7,PB4,JC,1,K17,IO,0,signal
+514,J3.2,GND,JC,12,,VCC,2,3.3 V shorted to ground
+514,J3.3,PD0,JC,11,,GND,1,Tiva pin on ground: must stay an input
+514,J3.4,PD1,JC,10,R18,IO,0,signal
+514,J3.5,PD2,JC,9,P17,IO,0,signal
+514,J3.6,PD3,JC,8,M19,IO,0,signal
+514,J3.7,PE1,JC,7,L17,IO,0,signal
+515,J1.2,PB5,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+515,J1.3,PB0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+515,J1.4,PB1,JA,4,G2,IO,0,signal
+515,J1.5,PE4,JA,3,J2,IO,0,signal
+515,J1.6,PE5,JA,2,L2,IO,0,signal
+515,J1.7,PB4,JA,1,J1,IO,0,signal
+515,J3.2,GND,JA,12,,VCC,2,3.3 V shorted to ground
+515,J3.3,PD0,JA,11,,GND,1,Tiva pin on ground: must stay an input
+515,J3.4,PD1,JA,10,G3,IO,0,signal
+515,J3.5,PD2,JA,9,H2,IO,0,signal
+515,J3.6,PD3,JA,8,K2,IO,0,signal
+515,J3.7,PE1,JA,7,H1,IO,0,signal
+516,J3.1,5V,JC,2,M18,IO,2,5 V on a 3.3 V FPGA pin
+516,J3.2,GND,JC,1,K17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+516,J3.6,PD3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+516,J3.7,PE1,JB,5,,GND,1,Tiva pin on ground: must stay an input
+516,J3.8,PE2,JB,4,B16,IO,0,signal
+516,J3.9,PE3,JB,3,B15,IO,0,signal
+516,J3.10,PF1,JB,2,A16,IO,0,signal
+517,J3.1,5V,JC,3,N17,IO,2,5 V on a 3.3 V FPGA pin
+517,J3.2,GND,JC,2,M18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+517,J3.3,PD0,JC,1,K17,IO,0,signal
+517,J3.7,PE1,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+517,J3.8,PE2,JB,5,,GND,1,Tiva pin on ground: must stay an input
+517,J3.9,PE3,JB,4,B16,IO,0,signal
+517,J3.10,PF1,JB,3,B15,IO,0,signal
+518,J3.1,5V,JC,4,P18,IO,2,5 V on a 3.3 V FPGA pin
+518,J3.2,GND,JC,3,N17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+518,J3.3,PD0,JC,2,M18,IO,0,signal
+518,J3.4,PD1,JC,1,K17,IO,0,signal
+518,J3.8,PE2,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+518,J3.9,PE3,JB,5,,GND,1,Tiva pin on ground: must stay an input
+518,J3.10,PF1,JB,4,B16,IO,0,signal
+519,J2.1,GND,JB,12,,VCC,2,3.3 V shorted to ground
+519,J2.5,RESET,JC,7,L17,IO,1,reset line on an FPGA pin: must stay an input
+519,J2.6,PB7,JC,8,M19,IO,0,signal
+519,J2.7,PB6,JC,9,P17,IO,0,signal
+519,J2.8,PA4,JC,10,R18,IO,0,signal
+519,J2.9,PA3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+519,J2.10,PA2,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+520,J2.1,GND,JB,1,A14,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+520,J2.2,PB2,JB,2,A16,IO,0,signal
+520,J2.3,PE0,JB,3,B15,IO,0,signal
+520,J2.4,PF0,JB,4,B16,IO,0,signal
+520,J2.5,RESET,JB,5,,GND,2,Tiva is held in reset
+520,J2.6,PB7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+520,J2.10,PA2,JC,1,K17,IO,0,signal
+520,J4.1,PF2,JB,7,A15,IO,0,signal
+520,J4.2,PF3,JB,8,A17,IO,0,signal
+520,J4.3,PB3,JB,9,C15,IO,0,signal
+520,J4.4,PC4,JB,10,C16,IO,0,signal
+520,J4.5,PC5,JB,11,,GND,1,Tiva pin on ground: must stay an input
+520,J4.6,PC6,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+520,J4.10,PF4,JC,7,L17,IO,0,signal
+521,J2.1,GND,JB,2,A16,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+521,J2.2,PB2,JB,3,B15,IO,0,signal
+521,J2.3,PE0,JB,4,B16,IO,0,signal
+521,J2.4,PF0,JB,5,,GND,1,Tiva pin on ground: must stay an input
+521,J2.5,RESET,JB,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+521,J2.9,PA3,JC,1,K17,IO,0,signal
+521,J2.10,PA2,JC,2,M18,IO,0,signal
+521,J4.1,PF2,JB,8,A17,IO,0,signal
+521,J4.2,PF3,JB,9,C15,IO,0,signal
+521,J4.3,PB3,JB,10,C16,IO,0,signal
+521,J4.4,PC4,JB,11,,GND,1,Tiva pin on ground: must stay an input
+521,J4.5,PC5,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+521,J4.9,PD7,JC,7,L17,IO,0,signal
+521,J4.10,PF4,JC,8,M19,IO,0,signal
+522,J2.1,GND,JC,1,K17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+522,J2.2,PB2,JC,2,M18,IO,0,signal
+522,J2.3,PE0,JC,3,N17,IO,0,signal
+522,J2.4,PF0,JC,4,P18,IO,0,signal
+522,J2.5,RESET,JC,5,,GND,2,Tiva is held in reset
+522,J2.6,PB7,JC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+522,J4.1,PF2,JC,7,L17,IO,0,signal
+522,J4.2,PF3,JC,8,M19,IO,0,signal
+522,J4.3,PB3,JC,9,P17,IO,0,signal
+522,J4.4,PC4,JC,10,R18,IO,0,signal
+522,J4.5,PC5,JC,11,,GND,1,Tiva pin on ground: must stay an input
+522,J4.6,PC6,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+523,J2.1,GND,JA,1,J1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+523,J2.2,PB2,JA,2,L2,IO,0,signal
+523,J2.3,PE0,JA,3,J2,IO,0,signal
+523,J2.4,PF0,JA,4,G2,IO,0,signal
+523,J2.5,RESET,JA,5,,GND,2,Tiva is held in reset
+523,J2.6,PB7,JA,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+523,J4.1,PF2,JA,7,H1,IO,0,signal
+523,J4.2,PF3,JA,8,K2,IO,0,signal
+523,J4.3,PB3,JA,9,H2,IO,0,signal
+523,J4.4,PC4,JA,10,G3,IO,0,signal
+523,J4.5,PC5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+523,J4.6,PC6,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+524,J2.1,GND,JC,2,M18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+524,J2.2,PB2,JC,3,N17,IO,0,signal
+524,J2.3,PE0,JC,4,P18,IO,0,signal
+524,J2.4,PF0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+524,J2.5,RESET,JC,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+524,J4.1,PF2,JC,8,M19,IO,0,signal
+524,J4.2,PF3,JC,9,P17,IO,0,signal
+524,J4.3,PB3,JC,10,R18,IO,0,signal
+524,J4.4,PC4,JC,11,,GND,1,Tiva pin on ground: must stay an input
+524,J4.5,PC5,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+525,J2.1,GND,JA,2,L2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+525,J2.2,PB2,JA,3,J2,IO,0,signal
+525,J2.3,PE0,JA,4,G2,IO,0,signal
+525,J2.4,PF0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+525,J2.5,RESET,JA,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+525,J4.1,PF2,JA,8,K2,IO,0,signal
+525,J4.2,PF3,JA,9,H2,IO,0,signal
+525,J4.3,PB3,JA,10,G3,IO,0,signal
+525,J4.4,PC4,JA,11,,GND,1,Tiva pin on ground: must stay an input
+525,J4.5,PC5,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+526,J2.1,GND,JC,3,N17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+526,J2.2,PB2,JC,4,P18,IO,0,signal
+526,J2.3,PE0,JC,5,,GND,1,Tiva pin on ground: must stay an input
+526,J2.4,PF0,JC,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+526,J4.1,PF2,JC,9,P17,IO,0,signal
+526,J4.2,PF3,JC,10,R18,IO,0,signal
+526,J4.3,PB3,JC,11,,GND,1,Tiva pin on ground: must stay an input
+526,J4.4,PC4,JC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+527,J2.1,GND,JA,3,J2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+527,J2.2,PB2,JA,4,G2,IO,0,signal
+527,J2.3,PE0,JA,5,,GND,1,Tiva pin on ground: must stay an input
+527,J2.4,PF0,JA,6,,VCC,2,pressing SW2 shorts 3.3 V to ground
+527,J4.1,PF2,JA,9,H2,IO,0,signal
+527,J4.2,PF3,JA,10,G3,IO,0,signal
+527,J4.3,PB3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+527,J4.4,PC4,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+528,J1.1,3V3,JC,1,K17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+528,J1.5,PE4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+528,J1.6,PE5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+528,J1.7,PB4,JB,4,B16,IO,0,signal
+528,J1.8,PA5,JB,3,B15,IO,0,signal
+528,J1.9,PA6,JB,2,A16,IO,0,signal
+528,J1.10,PA7,JB,1,A14,IO,0,signal
+528,J3.1,5V,JC,7,L17,IO,2,5 V on a 3.3 V FPGA pin
+528,J3.5,PD2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+528,J3.6,PD3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+528,J3.7,PE1,JB,10,C16,IO,0,signal
+528,J3.8,PE2,JB,9,C15,IO,0,signal
+528,J3.9,PE3,JB,8,A17,IO,0,signal
+528,J3.10,PF1,JB,7,A15,IO,0,signal
+529,J1.1,3V3,JC,2,M18,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+529,J1.2,PB5,JC,1,K17,IO,0,signal
+529,J1.6,PE5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+529,J1.7,PB4,JB,5,,GND,1,Tiva pin on ground: must stay an input
+529,J1.8,PA5,JB,4,B16,IO,0,signal
+529,J1.9,PA6,JB,3,B15,IO,0,signal
+529,J1.10,PA7,JB,2,A16,IO,0,signal
+529,J3.1,5V,JC,8,M19,IO,2,5 V on a 3.3 V FPGA pin
+529,J3.2,GND,JC,7,L17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+529,J3.6,PD3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+529,J3.7,PE1,JB,11,,GND,1,Tiva pin on ground: must stay an input
+529,J3.8,PE2,JB,10,C16,IO,0,signal
+529,J3.9,PE3,JB,9,C15,IO,0,signal
+529,J3.10,PF1,JB,8,A17,IO,0,signal
+530,J1.1,3V3,JC,3,N17,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+530,J1.2,PB5,JC,2,M18,IO,0,signal
+530,J1.3,PB0,JC,1,K17,IO,0,signal
+530,J1.7,PB4,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+530,J1.8,PA5,JB,5,,GND,1,Tiva pin on ground: must stay an input
+530,J1.9,PA6,JB,4,B16,IO,0,signal
+530,J1.10,PA7,JB,3,B15,IO,0,signal
+530,J3.1,5V,JC,9,P17,IO,2,5 V on a 3.3 V FPGA pin
+530,J3.2,GND,JC,8,M19,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+530,J3.3,PD0,JC,7,L17,IO,0,signal
+530,J3.7,PE1,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+530,J3.8,PE2,JB,11,,GND,1,Tiva pin on ground: must stay an input
+530,J3.9,PE3,JB,10,C16,IO,0,signal
+530,J3.10,PF1,JB,9,C15,IO,0,signal
+531,J1.1,3V3,JC,4,P18,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+531,J1.2,PB5,JC,3,N17,IO,0,signal
+531,J1.3,PB0,JC,2,M18,IO,0,signal
+531,J1.4,PB1,JC,1,K17,IO,0,signal
+531,J1.8,PA5,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+531,J1.9,PA6,JB,5,,GND,1,Tiva pin on ground: must stay an input
+531,J1.10,PA7,JB,4,B16,IO,0,signal
+531,J3.1,5V,JC,10,R18,IO,2,5 V on a 3.3 V FPGA pin
+531,J3.2,GND,JC,9,P17,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+531,J3.3,PD0,JC,8,M19,IO,0,signal
+531,J3.4,PD1,JC,7,L17,IO,0,signal
+531,J3.8,PE2,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+531,J3.9,PE3,JB,11,,GND,1,Tiva pin on ground: must stay an input
+531,J3.10,PF1,JB,10,C16,IO,0,signal
+532,J1.1,3V3,JXADC,11,,GND,2,3.3 V shorted to ground
+532,J1.2,PB5,JXADC,10,N1,IO,0,signal
+532,J1.3,PB0,JXADC,9,M1,IO,0,signal
+532,J1.4,PB1,JXADC,8,M3,IO,0,signal
+532,J1.5,PE4,JXADC,7,K3,IO,0,signal
+533,J3.1,5V,JXADC,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+533,J3.2,GND,JXADC,5,,GND,0,ground to ground
+533,J3.3,PD0,JXADC,4,N2,IO,0,signal
+533,J3.4,PD1,JXADC,3,M2,IO,0,signal
+533,J3.5,PD2,JXADC,2,L3,IO,0,signal
+533,J3.6,PD3,JXADC,1,J3,IO,0,signal
+534,J3.1,5V,JXADC,1,J3,IO,2,5 V on a 3.3 V FPGA pin
+535,J1.1,3V3,JXADC,6,,VCC,2,two 3.3 V regulators connected together
+535,J1.2,PB5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+535,J1.3,PB0,JXADC,4,N2,IO,0,signal
+535,J1.4,PB1,JXADC,3,M2,IO,0,signal
+535,J1.5,PE4,JXADC,2,L3,IO,0,signal
+535,J1.6,PE5,JXADC,1,J3,IO,0,signal
+535,J3.1,5V,JXADC,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+535,J3.2,GND,JXADC,11,,GND,0,ground to ground
+535,J3.3,PD0,JXADC,10,N1,IO,0,signal
+535,J3.4,PD1,JXADC,9,M1,IO,0,signal
+535,J3.5,PD2,JXADC,8,M3,IO,0,signal
+535,J3.6,PD3,JXADC,7,K3,IO,0,signal
+536,J1.1,3V3,JXADC,5,,GND,2,3.3 V shorted to ground
+536,J1.2,PB5,JXADC,4,N2,IO,0,signal
+536,J1.3,PB0,JXADC,3,M2,IO,0,signal
+536,J1.4,PB1,JXADC,2,L3,IO,0,signal
+536,J1.5,PE4,JXADC,1,J3,IO,0,signal
+536,J3.1,5V,JXADC,11,,GND,2,5 V shorted to ground
+536,J3.2,GND,JXADC,10,N1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+536,J3.3,PD0,JXADC,9,M1,IO,0,signal
+536,J3.4,PD1,JXADC,8,M3,IO,0,signal
+536,J3.5,PD2,JXADC,7,K3,IO,0,signal
+537,J1.1,3V3,JXADC,12,,VCC,2,two 3.3 V regulators connected together
+537,J1.2,PB5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+537,J1.3,PB0,JXADC,10,N1,IO,0,signal
+537,J1.4,PB1,JXADC,9,M1,IO,0,signal
+537,J1.5,PE4,JXADC,8,M3,IO,0,signal
+537,J1.6,PE5,JXADC,7,K3,IO,0,signal
+538,J3.2,GND,JXADC,6,,VCC,2,3.3 V shorted to ground
+538,J3.3,PD0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+538,J3.4,PD1,JXADC,4,N2,IO,0,signal
+538,J3.5,PD2,JXADC,3,M2,IO,0,signal
+538,J3.6,PD3,JXADC,2,L3,IO,0,signal
+538,J3.7,PE1,JXADC,1,J3,IO,0,signal
+539,J4.5,PC5,JXADC,1,J3,IO,0,signal
+539,J4.6,PC6,JXADC,2,L3,IO,0,signal
+539,J4.7,PC7,JXADC,3,M2,IO,0,signal
+539,J4.8,PD6,JXADC,4,N2,IO,0,signal
+539,J4.9,PD7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+539,J4.10,PF4,JXADC,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+540,J3.1,5V,JXADC,5,,GND,2,5 V shorted to ground
+540,J3.2,GND,JXADC,4,N2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+540,J3.3,PD0,JXADC,3,M2,IO,0,signal
+540,J3.4,PD1,JXADC,2,L3,IO,0,signal
+540,J3.5,PD2,JXADC,1,J3,IO,0,signal
+541,J3.1,5V,JXADC,4,N2,IO,2,5 V on a 3.3 V FPGA pin
+541,J3.2,GND,JXADC,3,M2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+541,J3.3,PD0,JXADC,2,L3,IO,0,signal
+541,J3.4,PD1,JXADC,1,J3,IO,0,signal
+542,J3.1,5V,JXADC,3,M2,IO,2,5 V on a 3.3 V FPGA pin
+542,J3.2,GND,JXADC,2,L3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+542,J3.3,PD0,JXADC,1,J3,IO,0,signal
+543,J1.1,3V3,JXADC,1,J3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+543,J3.1,5V,JXADC,7,K3,IO,2,5 V on a 3.3 V FPGA pin
+544,J3.1,5V,JXADC,2,L3,IO,2,5 V on a 3.3 V FPGA pin
+544,J3.2,GND,JXADC,1,J3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+545,J1.1,3V3,JXADC,4,N2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+545,J1.2,PB5,JXADC,3,M2,IO,0,signal
+545,J1.3,PB0,JXADC,2,L3,IO,0,signal
+545,J1.4,PB1,JXADC,1,J3,IO,0,signal
+545,J3.1,5V,JXADC,10,N1,IO,2,5 V on a 3.3 V FPGA pin
+545,J3.2,GND,JXADC,9,M1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+545,J3.3,PD0,JXADC,8,M3,IO,0,signal
+545,J3.4,PD1,JXADC,7,K3,IO,0,signal
+546,J3.1,5V,JA,1,J1,IO,2,5 V on a 3.3 V FPGA pin
+546,J3.5,PD2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+546,J3.6,PD3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+546,J3.7,PE1,JXADC,4,N2,IO,0,signal
+546,J3.8,PE2,JXADC,3,M2,IO,0,signal
+546,J3.9,PE3,JXADC,2,L3,IO,0,signal
+546,J3.10,PF1,JXADC,1,J3,IO,0,signal
+547,J1.1,3V3,JA,11,,GND,2,3.3 V shorted to ground
+547,J1.2,PB5,JA,10,G3,IO,0,signal
+547,J1.3,PB0,JA,9,H2,IO,0,signal
+547,J1.4,PB1,JA,8,K2,IO,0,signal
+547,J1.5,PE4,JA,7,H1,IO,0,signal
+547,J1.9,PA6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+547,J1.10,PA7,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+548,J1.1,3V3,JA,12,,VCC,2,two 3.3 V regulators connected together
+548,J1.2,PB5,JA,11,,GND,1,Tiva pin on ground: must stay an input
+548,J1.3,PB0,JA,10,G3,IO,0,signal
+548,J1.4,PB1,JA,9,H2,IO,0,signal
+548,J1.5,PE4,JA,8,K2,IO,0,signal
+548,J1.6,PE5,JA,7,H1,IO,0,signal
+548,J1.10,PA7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+549,J2.1,GND,JXADC,7,K3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+549,J2.2,PB2,JXADC,8,M3,IO,0,signal
+549,J2.3,PE0,JXADC,9,M1,IO,0,signal
+549,J2.4,PF0,JXADC,10,N1,IO,0,signal
+549,J2.5,RESET,JXADC,11,,GND,2,Tiva is held in reset
+549,J2.6,PB7,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+549,J2.10,PA2,JA,7,H1,IO,0,signal
+550,J2.1,GND,JXADC,8,M3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+550,J2.2,PB2,JXADC,9,M1,IO,0,signal
+550,J2.3,PE0,JXADC,10,N1,IO,0,signal
+550,J2.4,PF0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+550,J2.5,RESET,JXADC,12,,VCC,2,RESET button and debugger short 3.3 V to ground
+550,J2.9,PA3,JA,7,H1,IO,0,signal
+550,J2.10,PA2,JA,8,K2,IO,0,signal
+551,J2.1,GND,JXADC,9,M1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+551,J2.2,PB2,JXADC,10,N1,IO,0,signal
+551,J2.3,PE0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+551,J2.4,PF0,JXADC,12,,VCC,2,pressing SW2 shorts 3.3 V to ground
+551,J2.8,PA4,JA,7,H1,IO,0,signal
+551,J2.9,PA3,JA,8,K2,IO,0,signal
+551,J2.10,PA2,JA,9,H2,IO,0,signal
+552,J1.1,3V3,JXADC,3,M2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+552,J1.2,PB5,JXADC,2,L3,IO,0,signal
+552,J1.3,PB0,JXADC,1,J3,IO,0,signal
+552,J3.1,5V,JXADC,9,M1,IO,2,5 V on a 3.3 V FPGA pin
+552,J3.2,GND,JXADC,8,M3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+552,J3.3,PD0,JXADC,7,K3,IO,0,signal
+553,J1.1,3V3,JXADC,2,L3,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+553,J1.2,PB5,JXADC,1,J3,IO,0,signal
+553,J3.1,5V,JXADC,8,M3,IO,2,5 V on a 3.3 V FPGA pin
+553,J3.2,GND,JXADC,7,K3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+554,J1.2,PB5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+554,J1.3,PB0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+554,J1.4,PB1,JXADC,4,N2,IO,0,signal
+554,J1.5,PE4,JXADC,3,M2,IO,0,signal
+554,J1.6,PE5,JXADC,2,L3,IO,0,signal
+554,J1.7,PB4,JXADC,1,J3,IO,0,signal
+554,J3.2,GND,JXADC,12,,VCC,2,3.3 V shorted to ground
+554,J3.3,PD0,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+554,J3.4,PD1,JXADC,10,N1,IO,0,signal
+554,J3.5,PD2,JXADC,9,M1,IO,0,signal
+554,J3.6,PD3,JXADC,8,M3,IO,0,signal
+554,J3.7,PE1,JXADC,7,K3,IO,0,signal
+555,J3.1,5V,JA,2,L2,IO,2,5 V on a 3.3 V FPGA pin
+555,J3.2,GND,JA,1,J1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+555,J3.6,PD3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+555,J3.7,PE1,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+555,J3.8,PE2,JXADC,4,N2,IO,0,signal
+555,J3.9,PE3,JXADC,3,M2,IO,0,signal
+555,J3.10,PF1,JXADC,2,L3,IO,0,signal
+556,J3.1,5V,JA,3,J2,IO,2,5 V on a 3.3 V FPGA pin
+556,J3.2,GND,JA,2,L2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+556,J3.3,PD0,JA,1,J1,IO,0,signal
+556,J3.7,PE1,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+556,J3.8,PE2,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+556,J3.9,PE3,JXADC,4,N2,IO,0,signal
+556,J3.10,PF1,JXADC,3,M2,IO,0,signal
+557,J3.1,5V,JA,4,G2,IO,2,5 V on a 3.3 V FPGA pin
+557,J3.2,GND,JA,3,J2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+557,J3.3,PD0,JA,2,L2,IO,0,signal
+557,J3.4,PD1,JA,1,J1,IO,0,signal
+557,J3.8,PE2,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+557,J3.9,PE3,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+557,J3.10,PF1,JXADC,4,N2,IO,0,signal
+558,J2.1,GND,JXADC,12,,VCC,2,3.3 V shorted to ground
+558,J2.5,RESET,JA,7,H1,IO,1,reset line on an FPGA pin: must stay an input
+558,J2.6,PB7,JA,8,K2,IO,0,signal
+558,J2.7,PB6,JA,9,H2,IO,0,signal
+558,J2.8,PA4,JA,10,G3,IO,0,signal
+558,J2.9,PA3,JA,11,,GND,1,Tiva pin on ground: must stay an input
+558,J2.10,PA2,JA,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+559,J2.1,GND,JXADC,1,J3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+559,J2.2,PB2,JXADC,2,L3,IO,0,signal
+559,J2.3,PE0,JXADC,3,M2,IO,0,signal
+559,J2.4,PF0,JXADC,4,N2,IO,0,signal
+559,J2.5,RESET,JXADC,5,,GND,2,Tiva is held in reset
+559,J2.6,PB7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+559,J2.10,PA2,JA,1,J1,IO,0,signal
+559,J4.1,PF2,JXADC,7,K3,IO,0,signal
+559,J4.2,PF3,JXADC,8,M3,IO,0,signal
+559,J4.3,PB3,JXADC,9,M1,IO,0,signal
+559,J4.4,PC4,JXADC,10,N1,IO,0,signal
+559,J4.5,PC5,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+559,J4.6,PC6,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+559,J4.10,PF4,JA,7,H1,IO,0,signal
+560,J2.1,GND,JXADC,2,L3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+560,J2.2,PB2,JXADC,3,M2,IO,0,signal
+560,J2.3,PE0,JXADC,4,N2,IO,0,signal
+560,J2.4,PF0,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+560,J2.5,RESET,JXADC,6,,VCC,2,RESET button and debugger short 3.3 V to ground
+560,J2.9,PA3,JA,1,J1,IO,0,signal
+560,J2.10,PA2,JA,2,L2,IO,0,signal
+560,J4.1,PF2,JXADC,8,M3,IO,0,signal
+560,J4.2,PF3,JXADC,9,M1,IO,0,signal
+560,J4.3,PB3,JXADC,10,N1,IO,0,signal
+560,J4.4,PC4,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+560,J4.5,PC5,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+560,J4.9,PD7,JA,7,H1,IO,0,signal
+560,J4.10,PF4,JA,8,K2,IO,0,signal
+561,J1.1,3V3,JA,1,J1,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+561,J1.5,PE4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+561,J1.6,PE5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+561,J1.7,PB4,JXADC,4,N2,IO,0,signal
+561,J1.8,PA5,JXADC,3,M2,IO,0,signal
+561,J1.9,PA6,JXADC,2,L3,IO,0,signal
+561,J1.10,PA7,JXADC,1,J3,IO,0,signal
+561,J3.1,5V,JA,7,H1,IO,2,5 V on a 3.3 V FPGA pin
+561,J3.5,PD2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+561,J3.6,PD3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+561,J3.7,PE1,JXADC,10,N1,IO,0,signal
+561,J3.8,PE2,JXADC,9,M1,IO,0,signal
+561,J3.9,PE3,JXADC,8,M3,IO,0,signal
+561,J3.10,PF1,JXADC,7,K3,IO,0,signal
+562,J1.1,3V3,JA,2,L2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+562,J1.2,PB5,JA,1,J1,IO,0,signal
+562,J1.6,PE5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+562,J1.7,PB4,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+562,J1.8,PA5,JXADC,4,N2,IO,0,signal
+562,J1.9,PA6,JXADC,3,M2,IO,0,signal
+562,J1.10,PA7,JXADC,2,L3,IO,0,signal
+562,J3.1,5V,JA,8,K2,IO,2,5 V on a 3.3 V FPGA pin
+562,J3.2,GND,JA,7,H1,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+562,J3.6,PD3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+562,J3.7,PE1,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+562,J3.8,PE2,JXADC,10,N1,IO,0,signal
+562,J3.9,PE3,JXADC,9,M1,IO,0,signal
+562,J3.10,PF1,JXADC,8,M3,IO,0,signal
+563,J1.1,3V3,JA,3,J2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+563,J1.2,PB5,JA,2,L2,IO,0,signal
+563,J1.3,PB0,JA,1,J1,IO,0,signal
+563,J1.7,PB4,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+563,J1.8,PA5,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+563,J1.9,PA6,JXADC,4,N2,IO,0,signal
+563,J1.10,PA7,JXADC,3,M2,IO,0,signal
+563,J3.1,5V,JA,9,H2,IO,2,5 V on a 3.3 V FPGA pin
+563,J3.2,GND,JA,8,K2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+563,J3.3,PD0,JA,7,H1,IO,0,signal
+563,J3.7,PE1,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+563,J3.8,PE2,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+563,J3.9,PE3,JXADC,10,N1,IO,0,signal
+563,J3.10,PF1,JXADC,9,M1,IO,0,signal
+564,J1.1,3V3,JA,4,G2,IO,1,"3.3 V supply on an FPGA pin: pin is lost, must stay an input"
+564,J1.2,PB5,JA,3,J2,IO,0,signal
+564,J1.3,PB0,JA,2,L2,IO,0,signal
+564,J1.4,PB1,JA,1,J1,IO,0,signal
+564,J1.8,PA5,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+564,J1.9,PA6,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+564,J1.10,PA7,JXADC,4,N2,IO,0,signal
+564,J3.1,5V,JA,10,G3,IO,2,5 V on a 3.3 V FPGA pin
+564,J3.2,GND,JA,9,H2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+564,J3.3,PD0,JA,8,K2,IO,0,signal
+564,J3.4,PD1,JA,7,H1,IO,0,signal
+564,J3.8,PE2,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+564,J3.9,PE3,JXADC,11,,GND,1,Tiva pin on ground: must stay an input
+564,J3.10,PF1,JXADC,10,N1,IO,0,signal
+565,J3.1,5V,JC,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+565,J3.2,GND,JC,5,,GND,0,ground to ground
+565,J3.3,PD0,JC,4,P18,IO,0,signal
+565,J3.4,PD1,JC,3,N17,IO,0,signal
+565,J3.5,PD2,JC,2,M18,IO,0,signal
+565,J3.6,PD3,JC,1,K17,IO,0,signal
+565,J3.10,PF1,JB,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+566,J2.1,GND,JC,6,,VCC,2,3.3 V shorted to ground
+566,J4.1,PF2,JC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+567,J2.1,GND,JA,6,,VCC,2,3.3 V shorted to ground
+567,J4.1,PF2,JA,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+568,J4.1,PF2,JB,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+568,J4.5,PC5,JC,1,K17,IO,0,signal
+568,J4.6,PC6,JC,2,M18,IO,0,signal
+568,J4.7,PC7,JC,3,N17,IO,0,signal
+568,J4.8,PD6,JC,4,P18,IO,0,signal
+568,J4.9,PD7,JC,5,,GND,1,Tiva pin on ground: must stay an input
+568,J4.10,PF4,JC,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+569,J1.1,3V3,JC,6,,VCC,2,two 3.3 V regulators connected together
+569,J1.2,PB5,JC,5,,GND,1,Tiva pin on ground: must stay an input
+569,J1.3,PB0,JC,4,P18,IO,0,signal
+569,J1.4,PB1,JC,3,N17,IO,0,signal
+569,J1.5,PE4,JC,2,M18,IO,0,signal
+569,J1.6,PE5,JC,1,K17,IO,0,signal
+569,J1.10,PA7,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+569,J3.1,5V,JC,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+569,J3.2,GND,JC,11,,GND,0,ground to ground
+569,J3.3,PD0,JC,10,R18,IO,0,signal
+569,J3.4,PD1,JC,9,P17,IO,0,signal
+569,J3.5,PD2,JC,8,M19,IO,0,signal
+569,J3.6,PD3,JC,7,L17,IO,0,signal
+569,J3.10,PF1,JB,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+570,J3.1,5V,JC,5,,GND,2,5 V shorted to ground
+570,J3.2,GND,JC,4,P18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+570,J3.3,PD0,JC,3,N17,IO,0,signal
+570,J3.4,PD1,JC,2,M18,IO,0,signal
+570,J3.5,PD2,JC,1,K17,IO,0,signal
+570,J3.9,PE3,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+570,J3.10,PF1,JB,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+571,J1.1,3V3,JC,5,,GND,2,3.3 V shorted to ground
+571,J1.2,PB5,JC,4,P18,IO,0,signal
+571,J1.3,PB0,JC,3,N17,IO,0,signal
+571,J1.4,PB1,JC,2,M18,IO,0,signal
+571,J1.5,PE4,JC,1,K17,IO,0,signal
+571,J1.9,PA6,JB,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+571,J1.10,PA7,JB,5,,GND,1,Tiva pin on ground: must stay an input
+571,J3.1,5V,JC,11,,GND,2,5 V shorted to ground
+571,J3.2,GND,JC,10,R18,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+571,J3.3,PD0,JC,9,P17,IO,0,signal
+571,J3.4,PD1,JC,8,M19,IO,0,signal
+571,J3.5,PD2,JC,7,L17,IO,0,signal
+571,J3.9,PE3,JB,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+571,J3.10,PF1,JB,11,,GND,1,LED pin on ground: a blinky program would drive against the supply
+572,J3.1,5V,JA,6,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+572,J3.2,GND,JA,5,,GND,0,ground to ground
+572,J3.3,PD0,JA,4,G2,IO,0,signal
+572,J3.4,PD1,JA,3,J2,IO,0,signal
+572,J3.5,PD2,JA,2,L2,IO,0,signal
+572,J3.6,PD3,JA,1,J1,IO,0,signal
+572,J3.10,PF1,JXADC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+573,J4.1,PF2,JXADC,6,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+573,J4.5,PC5,JA,1,J1,IO,0,signal
+573,J4.6,PC6,JA,2,L2,IO,0,signal
+573,J4.7,PC7,JA,3,J2,IO,0,signal
+573,J4.8,PD6,JA,4,G2,IO,0,signal
+573,J4.9,PD7,JA,5,,GND,1,Tiva pin on ground: must stay an input
+573,J4.10,PF4,JA,6,,VCC,2,pressing SW1 shorts 3.3 V to ground
+574,J1.1,3V3,JA,6,,VCC,2,two 3.3 V regulators connected together
+574,J1.2,PB5,JA,5,,GND,1,Tiva pin on ground: must stay an input
+574,J1.3,PB0,JA,4,G2,IO,0,signal
+574,J1.4,PB1,JA,3,J2,IO,0,signal
+574,J1.5,PE4,JA,2,L2,IO,0,signal
+574,J1.6,PE5,JA,1,J1,IO,0,signal
+574,J1.10,PA7,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+574,J3.1,5V,JA,12,,VCC,2,5 V into the 3.3 V supply of the FPGA board
+574,J3.2,GND,JA,11,,GND,0,ground to ground
+574,J3.3,PD0,JA,10,G3,IO,0,signal
+574,J3.4,PD1,JA,9,H2,IO,0,signal
+574,J3.5,PD2,JA,8,K2,IO,0,signal
+574,J3.6,PD3,JA,7,H1,IO,0,signal
+574,J3.10,PF1,JXADC,12,,VCC,1,LED pin on 3.3 V: a blinky program would drive against the supply
+575,J3.1,5V,JA,5,,GND,2,5 V shorted to ground
+575,J3.2,GND,JA,4,G2,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+575,J3.3,PD0,JA,3,J2,IO,0,signal
+575,J3.4,PD1,JA,2,L2,IO,0,signal
+575,J3.5,PD2,JA,1,J1,IO,0,signal
+575,J3.9,PE3,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+575,J3.10,PF1,JXADC,5,,GND,1,LED pin on ground: a blinky program would drive against the supply
+576,J1.1,3V3,JA,5,,GND,2,3.3 V shorted to ground
+576,J1.2,PB5,JA,4,G2,IO,0,signal
+576,J1.3,PB0,JA,3,J2,IO,0,signal
+576,J1.4,PB1,JA,2,L2,IO,0,signal
+576,J1.5,PE4,JA,1,J1,IO,0,signal
+576,J1.9,PA6,JXADC,6,,VCC,1,Tiva pin on 3.3 V: must stay an input
+576,J1.10,PA7,JXADC,5,,GND,1,Tiva pin on ground: must stay an input
+576,J3.1,5V,JA,11,,GND,2,5 V shorted to ground
+576,J3.2,GND,JA,10,G3,IO,1,"ground on an FPGA pin: pin is lost, must stay an input"
+576,J3.3,PD0,JA,9,H2,IO,0,signal
+576,J3.4,PD1,JA,8,K2,IO,0,signal
+576,J3.5,PD2,JA,7,H1,IO,0,signal
+576,J3.9,PE3,JXADC,12,,VCC,1,Tiva pin on 3.3 V: must stay an input
+576,J3.10,PF1,JXADC,11,,GND,1,LED pin on ground: a blinky program would drive against the supply

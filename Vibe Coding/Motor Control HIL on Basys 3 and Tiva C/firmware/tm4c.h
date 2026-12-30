@@ -11,12 +11,10 @@
 #define SYSCTL_RCGCWD   REG(0x400FE600u)
 #define SYSCTL_RCGCGPIO REG(0x400FE608u)
 #define SYSCTL_RCGCUART REG(0x400FE618u)
-#define SYSCTL_RCGCSSI  REG(0x400FE61Cu)
 #define SYSCTL_RCGCPWM  REG(0x400FE640u)
 #define SYSCTL_RCGCQEI  REG(0x400FE644u)
 #define SYSCTL_PRGPIO   REG(0x400FEA08u)
 #define SYSCTL_PRUART   REG(0x400FEA18u)
-#define SYSCTL_PRSSI    REG(0x400FEA1Cu)
 #define SYSCTL_PRPWM    REG(0x400FEA40u)
 #define SYSCTL_PRQEI    REG(0x400FEA44u)
 
@@ -24,11 +22,13 @@
 #define GPIOA 0x40004000u
 #define GPIOB 0x40005000u
 #define GPIOC 0x40006000u
+#define GPIOD 0x40007000u
 #define GPIOE 0x40024000u
 #define GPIOF 0x40025000u
 #define GPIO_BITS(p, m) REG((p) + ((uint32_t)(m) << 2))   /* atomic access to the masked pins */
 #define GPIO_DIR(p)     REG((p) + 0x400u)
 #define GPIO_AFSEL(p)   REG((p) + 0x420u)
+#define GPIO_PUR(p)     REG((p) + 0x510u)
 #define GPIO_PDR(p)     REG((p) + 0x514u)
 #define GPIO_DEN(p)     REG((p) + 0x51Cu)
 #define GPIO_PCTL(p)    REG((p) + 0x52Cu)
@@ -44,12 +44,13 @@
 #define UART0_IM   REG(0x4000C038u)
 #define UART0_ICR  REG(0x4000C044u)
 
-/* SSI0 */
-#define SSI0_CR0  REG(0x40008000u)
-#define SSI0_CR1  REG(0x40008004u)
-#define SSI0_DR   REG(0x40008008u)
-#define SSI0_SR   REG(0x4000800Cu)
-#define SSI0_CPSR REG(0x40008010u)
+/* UART2 */
+#define UART2_DR   REG(0x4000E000u)
+#define UART2_FR   REG(0x4000E018u)
+#define UART2_IBRD REG(0x4000E024u)
+#define UART2_FBRD REG(0x4000E028u)
+#define UART2_LCRH REG(0x4000E02Cu)
+#define UART2_CTL  REG(0x4000E030u)
 
 /* PWM0, generator 0 */
 #define PWM0_ENABLE REG(0x40028008u)

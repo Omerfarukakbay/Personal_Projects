@@ -9,7 +9,7 @@ n = int(sys.argv[1]) if len(sys.argv) > 1 else 5000
 rnd = random.Random(int(sys.argv[2]) if len(sys.argv) > 2 else 7)
 f, p = Fpga(), Plant()
 assert f.write("ID", 0) == ID_VALUE, "unexpected FPGA design"
-f.write("CTRL", 1); f.set_motor(Motor())
+f.write("USB_MODE", 1); f.write("CTRL", 1); f.set_motor(Motor())
 for r in ("ILOAD", "FAULT", "NOISE"): f.write(r, 0)
 def w(k, v): f.write(k, v); p.write(k, v)
 bad = 0; t0 = time.time(); duty = 0

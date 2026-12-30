@@ -1,0 +1,577 @@
+id,place,edge,first_column,height_shift,ports,verdict,signals,gpio_contacts,encoder,current_link,direct_ground,plugs_in_with_tolerances,insertion_mm,gap_mm,stopped_by,needs_table_edge,assignment,dangers
+1,J2/J4 up,right,7,0,JC,works,6,7,QEI1,UART2,False,1.0,6.35,2.08,pins fully in,False,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,
+2,J2/J4 up,left,7,0,JA,works,6,7,QEI1,UART2,False,1.0,6.35,2.08,pins fully in,False,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,
+3,J2/J4 up,right,6,0,JC,works,6,7,QEI1,UART1,False,1.0,6.35,2.08,pins fully in,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+4,J2/J4 up,left,6,0,JA,works,6,7,QEI1,UART1,False,1.0,6.35,2.08,pins fully in,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+5,J2/J4 down,right,-6,0,JB,works,8,8,QEI0,SPI SSI0,False,1.0,6.35,2.08,pins fully in,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PC7; EN=PF4,
+6,J2/J4 down,right,-5,0,JB,works,6,8,QEI0,UART3,False,1.0,6.35,2.08,pins fully in,True,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,
+7,J2/J4 down,right,-3,0,JB,works,6,7,QEI1,UART1,False,1.0,6.35,2.08,pins fully in,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+8,J2/J4 down,right,-2,0,JB,works,6,7,QEI1,UART1,False,1.0,6.35,2.08,pins fully in,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,
+9,J2/J4 down,left,-6,0,JXADC,works,8,8,QEI0,SPI SSI0,False,1.0,6.35,2.08,pins fully in,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PC7; EN=PF4,
+10,J2/J4 down,left,-5,0,JXADC,works,6,8,QEI0,UART3,False,1.0,6.35,2.08,pins fully in,True,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,
+11,J2/J4 down,left,-3,0,JXADC,works,6,7,QEI1,UART1,False,1.0,6.35,2.08,pins fully in,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+12,J2/J4 down,left,-2,0,JXADC,works,6,7,QEI1,UART1,False,1.0,6.35,2.08,pins fully in,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,
+13,J2/J4 down,right,3,0,JB+JC,works,8,9,QEI0,SPI SSI0,False,1.0,5.03,3.4,RESET body touches port JB,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PF2; EN=PC7,
+14,J2/J4 down,left,3,0,JXADC+JA,works,8,9,QEI0,SPI SSI0,False,1.0,5.03,3.4,RESET body touches port JXADC,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PF2; EN=PC7,
+15,J2/J4 up,right,1,0,JB+JC,tight,8,9,QEI0,SPI SSI0,False,0.0,4.13,4.3,RESET button touches port JC,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PB2; EN=PF3,
+16,J2/J4 up,right,-2,0,JB,tight,6,7,QEI1,UART2,False,0.0,4.13,4.3,RESET button touches port JC,False,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,
+17,J2/J4 up,left,1,0,JXADC+JA,tight,8,9,QEI0,SPI SSI0,False,0.0,4.13,4.3,RESET button touches port JA,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PB2; EN=PF3,
+18,J2/J4 up,left,-2,0,JXADC,tight,6,7,QEI1,UART2,False,0.0,4.13,4.3,RESET button touches port JA,False,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,
+19,J2/J4 up,right,-3,0,JB,tight,6,7,QEI1,UART1,False,0.0,4.13,4.3,RESET button touches port JC,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+20,J2/J4 up,left,-3,0,JXADC,tight,6,7,QEI1,UART1,False,0.0,4.13,4.3,RESET button touches port JA,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+21,J2/J4 down,right,6,0,JC,tight,6,7,QEI1,UART1,False,0.0,4.13,4.3,RESET button touches port JB,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+22,J2/J4 down,right,7,0,JC,tight,6,7,QEI1,UART1,False,0.0,4.13,4.3,RESET button touches port JB,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,
+23,J2/J4 down,left,6,0,JA,tight,6,7,QEI1,UART1,False,0.0,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PC7,
+24,J2/J4 down,left,7,0,JA,tight,6,7,QEI1,UART1,False,0.0,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,
+25,J2/J4 down,right,4,0,JB+JC,tight,6,8,QEI0,UART3,True,0.0,4.13,4.3,RESET button touches port JB,True,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,
+26,J2/J4 down,left,4,0,JXADC+JA,tight,6,8,QEI0,UART3,True,0.0,4.13,4.3,RESET button touches port JXADC,True,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,
+27,J2/J4 up,right,-8,0,JB,tight,3,3,,,False,,4.13,4.3,RESET button touches port JB,False,PWM=PF2; DIR=PB2; EN=PF3,
+28,J2/J4 up,right,-9,0,JB,tight,1,1,,,False,,4.13,4.3,RESET button touches port JB,False,PWM=PF2,
+29,J2/J4 up,left,-8,0,JXADC,tight,3,3,,,False,,4.13,4.3,RESET button touches port JXADC,False,PWM=PF2; DIR=PB2; EN=PF3,
+30,J2/J4 up,left,-9,0,JXADC,tight,1,1,,,False,,4.13,4.3,RESET button touches port JXADC,False,PWM=PF2,
+31,J2/J4 up,right,-5,0,JB,tight,4,7,,UART1,True,,4.13,4.3,RESET button touches port JC,False,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+32,J2/J4 up,left,-5,0,JXADC,tight,4,7,,UART1,True,,4.13,4.3,RESET button touches port JA,False,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+33,J2/J4 down,right,-6,1,JB,tight,4,4,QEI0,,False,,4.13,4.3,SW2 button touches port JB,True,ENC A=PD6; ENC B=PD7; DIR=PC7; EN=PF4,
+34,J2/J4 down,right,-7,1,JB,tight,3,3,QEI0,,False,,4.13,4.3,SW2 button touches port JB,True,ENC A=PD6; ENC B=PD7; DIR=PF4,
+35,J2/J4 down,right,-8,1,JB,tight,2,2,,,False,,4.13,4.3,SW2 button touches port JB,True,DIR=PD7; EN=PF4,
+36,J2/J4 down,right,-9,1,JB,tight,1,1,,,False,,4.13,4.3,SW2 button touches port JB,True,DIR=PF4,
+37,J2/J4 down,right,0,1,JB+JC,tight,4,5,,UART1,False,,4.13,4.3,SW2 button touches port JC,True,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+38,J2/J4 down,right,1,1,JB+JC,tight,3,5,,,False,,4.13,4.3,SW2 button touches port JC,True,PWM=PF2; DIR=PF3; EN=PB3,
+39,J2/J4 down,right,2,1,JB+JC,tight,5,5,QEI0,,False,,4.13,4.3,SW2 button touches port JC,True,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PF3; EN=PF4,
+40,J1/J3 down,right,7,1,JC,tight,2,4,,,False,,4.13,4.3,SW1 button touches port JB,True,DIR=PD2; EN=PD3,
+41,J1/J3 down,right,8,1,JC,tight,2,4,,,False,,4.13,4.3,SW1 button touches port JB,True,DIR=PD3; EN=PE1,
+42,J1/J3 down,right,9,1,JC,tight,3,4,,,False,,4.13,4.3,SW1 button touches port JB,True,PWM=PF1; DIR=PE1; EN=PE2,
+43,J1/J3 down,left,7,1,JA,tight,2,4,,,False,,4.13,4.3,SW1 button touches port JXADC,True,DIR=PD2; EN=PD3,
+44,J1/J3 down,left,8,1,JA,tight,2,4,,,False,,4.13,4.3,SW1 button touches port JXADC,True,DIR=PD3; EN=PE1,
+45,J1/J3 down,left,9,1,JA,tight,3,4,,,False,,4.13,4.3,SW1 button touches port JXADC,True,PWM=PF1; DIR=PE1; EN=PE2,
+46,J2/J4 down,right,-3,1,JB,tight,4,4,QEI1,UART1,False,,4.13,4.3,SW2 button touches port JC,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+47,J2/J4 down,right,-2,1,JB,tight,4,4,QEI1,UART1,False,,4.13,4.3,SW2 button touches port JC,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,
+48,J2/J4 down,right,-1,1,JB,tight,4,4,,UART1,False,,4.13,4.3,SW2 button touches port JC,True,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+49,J2/J4 down,right,6,1,JC,tight,4,4,QEI1,UART1,False,,4.13,4.3,RESET button touches port JB,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+50,J2/J4 down,right,7,1,JC,tight,4,4,QEI1,UART1,False,,4.13,4.3,RESET button touches port JB,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,
+51,J2/J4 down,right,8,1,JC,tight,4,4,,UART1,False,,4.13,4.3,RESET button touches port JB,True,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+52,J2/J4 down,right,9,1,JC,tight,4,4,,UART1,False,,4.13,4.3,RESET button touches port JB,True,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+53,J2/J4 down,left,6,1,JA,tight,4,4,QEI1,UART1,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+54,J2/J4 down,left,7,1,JA,tight,4,4,QEI1,UART1,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,
+55,J2/J4 down,left,8,1,JA,tight,4,4,,UART1,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+56,J2/J4 down,left,9,1,JA,tight,4,4,,UART1,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+57,J2/J4 down,right,10,1,JC,tight,3,3,,,False,,4.13,4.3,RESET button touches port JB,True,PWM=PF2; DIR=PF3; EN=PB3,
+58,J2/J4 down,left,10,1,JA,tight,3,3,,,False,,4.13,4.3,RESET button touches port JXADC,True,PWM=PF2; DIR=PF3; EN=PB3,
+59,J1/J3 down,right,11,1,JC,tight,2,2,,,False,,4.13,4.3,SW1 button touches port JC,True,PWM=PF1; DIR=PE3,
+60,J1/J3 down,left,11,1,JA,tight,2,2,,,False,,4.13,4.3,SW1 button touches port JA,True,PWM=PF1; DIR=PE3,
+61,J1/J3 down,right,12,1,JC,tight,1,1,,,False,,4.13,4.3,SW1 button touches port JC,True,PWM=PF1,
+62,J1/J3 down,left,12,1,JA,tight,1,1,,,False,,4.13,4.3,SW1 button touches port JA,True,PWM=PF1,
+63,J2/J4 down,right,8,0,JC,tight,4,7,,UART1,False,,4.13,4.3,RESET button touches port JB,True,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+64,J2/J4 down,left,8,0,JA,tight,4,7,,UART1,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+65,J2/J4 down,left,-6,1,JXADC,tight,4,4,QEI0,,False,,4.13,4.3,SW2 button touches port JXADC,True,ENC A=PD6; ENC B=PD7; DIR=PC7; EN=PF4,
+66,J2/J4 down,left,-7,1,JXADC,tight,3,3,QEI0,,False,,4.13,4.3,SW2 button touches port JXADC,True,ENC A=PD6; ENC B=PD7; DIR=PF4,
+67,J2/J4 down,left,-8,1,JXADC,tight,2,2,,,False,,4.13,4.3,SW2 button touches port JXADC,True,DIR=PD7; EN=PF4,
+68,J2/J4 down,left,-9,1,JXADC,tight,1,1,,,False,,4.13,4.3,SW2 button touches port JXADC,True,DIR=PF4,
+69,J2/J4 down,left,0,1,JXADC+JA,tight,4,5,,UART1,False,,4.13,4.3,SW2 button touches port JA,True,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+70,J2/J4 down,left,1,1,JXADC+JA,tight,3,5,,,False,,4.13,4.3,SW2 button touches port JA,True,PWM=PF2; DIR=PF3; EN=PB3,
+71,J2/J4 down,left,2,1,JXADC+JA,tight,5,5,QEI0,,False,,4.13,4.3,SW2 button touches port JA,True,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PF3; EN=PF4,
+72,J2/J4 down,left,-3,1,JXADC,tight,4,4,QEI1,UART1,False,,4.13,4.3,SW2 button touches port JA,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+73,J2/J4 down,left,-2,1,JXADC,tight,4,4,QEI1,UART1,False,,4.13,4.3,SW2 button touches port JA,True,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,
+74,J2/J4 down,left,-1,1,JXADC,tight,4,4,,UART1,False,,4.13,4.3,SW2 button touches port JA,True,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+75,J1/J3 down,right,14,1,JC,tight,0,0,,,False,,4.13,4.3,SW1 button touches port JC,True,,
+76,J1/J3 down,left,14,1,JA,tight,0,0,,,False,,4.13,4.3,SW1 button touches port JA,True,,
+77,J2/J4 down,right,14,1,JC,tight,0,0,,,False,,4.13,4.3,RESET button touches port JC,True,,
+78,J2/J4 down,left,14,1,JA,tight,0,0,,,False,,4.13,4.3,RESET button touches port JA,True,,
+79,J2/J4 down,right,3,1,JB+JC,tight,5,5,QEI0,,False,,4.13,4.3,SW2 button touches port JC,True,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PC7; EN=PF4,
+80,J1/J3 down,right,13,1,JC,tight,0,0,,,False,,4.13,4.3,SW1 button touches port JC,True,,
+81,J1/J3 down,left,13,1,JA,tight,0,0,,,False,,4.13,4.3,SW1 button touches port JA,True,,
+82,J2/J4 down,right,13,1,JC,tight,0,0,,,False,,4.13,4.3,RESET button touches port JC,True,,
+83,J2/J4 down,left,13,1,JA,tight,0,0,,,False,,4.13,4.3,RESET button touches port JA,True,,
+84,J2/J4 down,right,4,1,JB+JC,tight,4,4,QEI0,UART3,False,,4.13,4.3,RESET button touches port JB,True,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+85,J2/J4 down,right,13,0,JC,tight,0,0,,,True,,4.13,4.3,RESET button touches port JC,True,,
+86,J2/J4 down,left,13,0,JA,tight,0,0,,,True,,4.13,4.3,RESET button touches port JA,True,,
+87,J2/J4 down,left,3,1,JXADC+JA,tight,5,5,QEI0,,False,,4.13,4.3,SW2 button touches port JA,True,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PC7; EN=PF4,
+88,J2/J4 down,left,4,1,JXADC+JA,tight,4,4,QEI0,UART3,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+89,J1/J3 up,right,-6,0,JB,too few signals,3,8,,,False,,6.35,2.08,pins fully in,False,PWM=PB4; DIR=PA5; EN=PA6,
+90,J1/J3 up,right,-7,0,JB,too few signals,3,6,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA5; EN=PA7,
+91,J1/J3 up,right,-8,0,JB,too few signals,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA7; EN=PE3,
+92,J1/J3 up,right,-6,1,JB,too few signals,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PB4; DIR=PA5; EN=PA6,
+93,J1/J3 up,right,-6,-1,JB,too few signals,3,4,,,False,,3.9,4.53,pin J1.2 touches Basys 3 board,False,PWM=PF1; DIR=PE1; EN=PE2,
+94,J2/J4 up,right,-6,-1,JB,too few signals,4,4,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+95,J1/J3 up,right,-7,1,JB,too few signals,3,3,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA5; EN=PA7,
+96,J1/J3 up,right,-7,-1,JB,too few signals,3,3,,,False,,3.9,4.53,pin J1.3 touches Basys 3 board,False,PWM=PF1; DIR=PE2; EN=PE3,
+97,J2/J4 up,right,-7,-1,JB,too few signals,3,3,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2; DIR=PF3; EN=PB3,
+98,J1/J3 up,right,-9,0,JB,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,PWM=PA7; DIR=PF1,
+99,J1/J3 up,right,-8,1,JB,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA7,
+100,J1/J3 up,right,-8,-1,JB,too few signals,2,2,,,False,,3.9,4.53,pin J1.4 touches Basys 3 board,False,PWM=PF1; DIR=PE3,
+101,J2/J4 up,right,-8,-1,JB,too few signals,2,2,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2; DIR=PF3,
+102,J1/J3 up,right,-9,1,JB,too few signals,1,1,,,False,,6.35,2.08,pins fully in,False,PWM=PA7,
+103,J1/J3 up,right,-9,-1,JB,too few signals,1,1,,,False,,3.9,4.53,pin J1.5 touches Basys 3 board,False,PWM=PF1,
+104,J2/J4 up,right,-9,-1,JB,too few signals,1,1,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2,
+105,J2/J4 up,right,-6,0,JB,too few signals,6,7,,SPI SSI1,False,,5.03,3.4,RESET body touches port JC,False,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,
+106,J2/J4 up,right,-7,0,JB,too few signals,4,5,,UART7,False,,5.03,3.4,RESET body touches port JB,False,serial data=PE0; PWM=PF2; DIR=PB2; EN=PF3,
+107,J1/J3 up,right,-5,1,JB,too few signals,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PE5; DIR=PB4; EN=PA5,
+108,J2/J4 up,right,-6,1,JB,too few signals,3,3,,UART7,False,,5.03,3.4,RESET body touches port JC,False,serial data=PE0; PWM=PF0; DIR=PB2,
+109,J2/J4 up,right,-5,1,JB,too few signals,3,3,,UART7,True,,5.03,3.4,RESET body touches port JC,False,serial data=PE0; PWM=PF0; DIR=PB2,
+110,J2/J4 up,right,-7,1,JB,too few signals,2,2,,UART7,False,,5.03,3.4,RESET body touches port JB,False,serial data=PE0; DIR=PB2,
+111,J2/J4 up,right,-8,1,JB,too few signals,1,1,,,False,,5.03,3.4,RESET body touches port JB,False,DIR=PB2,
+112,J2/J4 up,right,-9,1,JB,too few signals,0,0,,,False,,5.03,3.4,RESET body touches port JB,False,,
+113,J2/J4 up,right,14,1,JC,too few signals,0,0,,,False,,6.35,2.08,pins fully in,False,,
+114,J2/J4 up,left,14,1,JA,too few signals,0,0,,,False,,6.35,2.08,pins fully in,False,,
+115,J2/J4 up,right,0,-1,JB+JC,too few signals,5,5,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PC7; EN=PF4,
+116,J2/J4 up,right,1,-1,JB+JC,too few signals,5,5,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PF3; EN=PF4,
+117,J2/J4 up,right,2,-1,JB+JC,too few signals,3,5,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2; DIR=PF3; EN=PB3,
+118,J2/J4 up,right,3,-1,JB+JC,too few signals,4,5,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+119,J1/J3 up,right,-4,1,JB,too few signals,4,4,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+120,J1/J3 up,right,-3,1,JB,too few signals,4,4,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+121,J1/J3 up,right,-3,-1,JB,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD1; DIR=PD2; EN=PD3,
+122,J1/J3 up,right,-2,1,JB,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,
+123,J1/J3 up,right,-2,-1,JB,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+124,J1/J3 up,right,-1,1,JB,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,
+125,J1/J3 up,right,6,1,JC,too few signals,4,4,,UART5,False,,5.53,2.9,USB device J9 touches port JB,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+126,J1/J3 up,right,6,-1,JC,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD1; DIR=PD2; EN=PD3,
+127,J1/J3 up,right,7,1,JC,too few signals,4,4,,UART1,False,,5.53,2.9,USB device J9 touches port JB,False,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,
+128,J1/J3 up,right,7,-1,JC,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+129,J1/J3 up,right,8,1,JC,too few signals,4,4,,UART1,False,,5.53,2.9,USB device J9 touches port JB,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,
+130,J1/J3 up,left,6,1,JA,too few signals,4,4,,UART5,False,,5.53,2.9,USB device J9 touches port JXADC,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+131,J1/J3 up,left,6,-1,JA,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD1; DIR=PD2; EN=PD3,
+132,J1/J3 up,left,7,1,JA,too few signals,4,4,,UART1,False,,5.53,2.9,USB device J9 touches port JXADC,False,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,
+133,J1/J3 up,left,7,-1,JA,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+134,J1/J3 up,left,8,1,JA,too few signals,4,4,,UART1,False,,5.53,2.9,USB device J9 touches port JXADC,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,
+135,J2/J4 up,right,-2,-1,JB,too few signals,4,4,QEI1,UART2,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,
+136,J2/J4 up,right,-1,-1,JB,too few signals,4,4,QEI0,UART3,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+137,J2/J4 up,right,7,-1,JC,too few signals,4,4,QEI1,UART2,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,
+138,J2/J4 up,right,8,-1,JC,too few signals,4,4,QEI0,UART3,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+139,J2/J4 up,right,9,-1,JC,too few signals,4,4,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; DIR=PC7; EN=PF4,
+140,J2/J4 up,left,7,-1,JA,too few signals,4,4,QEI1,UART2,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,
+141,J2/J4 up,left,8,-1,JA,too few signals,4,4,QEI0,UART3,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+142,J2/J4 up,left,9,-1,JA,too few signals,4,4,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; DIR=PC7; EN=PF4,
+143,J2/J4 up,right,10,1,JC,too few signals,2,3,,,False,,6.35,2.08,pins fully in,False,DIR=PA4; EN=PA3,
+144,J2/J4 up,right,10,-1,JC,too few signals,3,3,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; DIR=PF4,
+145,J2/J4 up,left,10,1,JA,too few signals,2,3,,,False,,6.35,2.08,pins fully in,False,DIR=PA4; EN=PA3,
+146,J2/J4 up,left,10,-1,JA,too few signals,3,3,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; DIR=PF4,
+147,J2/J4 up,right,11,1,JC,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,DIR=PA3; EN=PA2,
+148,J2/J4 up,right,11,-1,JC,too few signals,2,2,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,DIR=PD7; EN=PF4,
+149,J2/J4 up,left,11,1,JA,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,DIR=PA3; EN=PA2,
+150,J2/J4 up,left,11,-1,JA,too few signals,2,2,,,False,,3.9,4.53,pin J2.2 touches Basys 3 board,False,DIR=PD7; EN=PF4,
+151,J2/J4 up,right,12,1,JC,too few signals,1,1,,,False,,6.35,2.08,pins fully in,False,DIR=PA2,
+152,J2/J4 up,right,12,-1,JC,too few signals,1,1,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,DIR=PF4,
+153,J2/J4 up,left,12,1,JA,too few signals,1,1,,,False,,6.35,2.08,pins fully in,False,DIR=PA2,
+154,J2/J4 up,left,12,-1,JA,too few signals,1,1,,,False,,3.9,4.53,pin J2.3 touches Basys 3 board,False,DIR=PF4,
+155,J2/J4 up,right,13,1,JC,too few signals,0,0,,,False,,6.35,2.08,pins fully in,False,,
+156,J2/J4 up,right,13,-1,JC,too few signals,0,0,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,,
+157,J2/J4 up,left,13,1,JA,too few signals,0,0,,,False,,6.35,2.08,pins fully in,False,,
+158,J2/J4 up,left,13,-1,JA,too few signals,0,0,,,False,,3.9,4.53,pin J2.4 touches Basys 3 board,False,,
+159,J1/J3 up,right,0,1,JB+JC,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,
+160,J1/J3 up,right,1,1,JB+JC,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,
+161,J1/J3 up,right,2,1,JB+JC,too few signals,3,4,,,False,,5.53,2.9,USB device J9 touches port JB,False,PWM=PB5; DIR=PA5; EN=PA6,
+162,J1/J3 up,right,3,1,JB+JC,too few signals,3,4,,,False,,5.53,2.9,USB device J9 touches port JB,False,PWM=PB4; DIR=PA5; EN=PA6,
+163,J2/J4 up,right,1,1,JB+JC,too few signals,4,4,,SPI SSI0,False,,5.03,3.4,RESET body touches port JC,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; DIR=PB2,
+164,J2/J4 up,right,2,1,JB+JC,too few signals,3,4,,UART7,False,,5.03,3.4,RESET body touches port JC,False,serial data=PE0; DIR=PB2; EN=PA3,
+165,J2/J4 up,right,3,1,JB+JC,too few signals,4,4,,UART7,False,,6.35,2.08,pins fully in,False,serial data=PE0; PWM=PF0; DIR=PB2; EN=PA2,
+166,J1/J3 up,right,-1,-1,JB,too few signals,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+167,J1/J3 up,right,8,-1,JC,too few signals,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+168,J1/J3 up,right,9,1,JC,too few signals,3,3,,UART1,False,,3.93,4.5,power switch SW3 touches port JB,False,serial data=PB0; PWM=PB5; DIR=PB1,
+169,J1/J3 up,left,8,-1,JA,too few signals,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+170,J1/J3 up,left,9,1,JA,too few signals,3,3,,UART1,False,,3.93,4.5,power switch SW3 touches port JXADC,False,serial data=PB0; PWM=PB5; DIR=PB1,
+171,J2/J4 up,right,-3,1,JB,too few signals,3,3,,,False,,5.03,3.4,RESET body touches port JC,False,PWM=PB7; DIR=PB6; EN=PF0,
+172,J2/J4 up,right,-2,1,JB,too few signals,3,3,,,False,,5.03,3.4,RESET body touches port JC,False,PWM=PB7; DIR=PB6; EN=PA4,
+173,J2/J4 up,right,4,1,JB+JC,too few signals,3,3,,UART7,True,,6.35,2.08,pins fully in,False,serial data=PE0; PWM=PF0; DIR=PB2,
+174,J2/J4 up,right,6,1,JC,too few signals,3,3,,,False,,6.35,2.08,pins fully in,False,PWM=PB7; DIR=PB6; EN=PF0,
+175,J2/J4 up,right,7,1,JC,too few signals,3,3,,,False,,6.35,2.08,pins fully in,False,PWM=PB7; DIR=PB6; EN=PA4,
+176,J2/J4 up,left,6,1,JA,too few signals,3,3,,,False,,6.35,2.08,pins fully in,False,PWM=PB7; DIR=PB6; EN=PF0,
+177,J2/J4 up,left,7,1,JA,too few signals,3,3,,,False,,6.35,2.08,pins fully in,False,PWM=PB7; DIR=PB6; EN=PA4,
+178,J1/J3 up,right,10,1,JC,too few signals,2,2,,UART1,False,,3.93,4.5,power switch SW3 touches port JB,False,serial data=PB0; PWM=PB5,
+179,J1/J3 up,left,10,1,JA,too few signals,2,2,,UART1,False,,3.93,4.5,power switch SW3 touches port JXADC,False,serial data=PB0; PWM=PB5,
+180,J1/J3 up,right,11,1,JC,too few signals,1,1,,,False,,3.93,4.5,power switch SW3 touches port JB,False,PWM=PB5,
+181,J1/J3 up,left,11,1,JA,too few signals,1,1,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,PWM=PB5,
+182,J1/J3 up,right,12,1,JC,too few signals,0,0,,,False,,3.93,4.5,power switch SW3 touches port JB,False,,
+183,J1/J3 up,left,12,1,JA,too few signals,0,0,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,,
+184,J1/J3 up,right,-3,0,JB,too few signals,4,8,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+185,J1/J3 up,right,-2,0,JB,too few signals,6,8,,SPI SSI1/3,False,,6.35,2.08,pins fully in,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,
+186,J1/J3 up,right,6,0,JC,too few signals,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JB,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+187,J1/J3 up,right,7,0,JC,too few signals,6,8,,SPI SSI1/3,False,,5.53,2.9,USB device J9 touches port JB,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,
+188,J1/J3 up,left,6,0,JA,too few signals,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JXADC,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+189,J1/J3 up,left,7,0,JA,too few signals,6,8,,SPI SSI1/3,False,,5.53,2.9,USB device J9 touches port JXADC,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,
+190,J2/J4 up,right,10,0,JC,too few signals,6,6,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; DIR=PF4,
+191,J2/J4 up,left,10,0,JA,too few signals,6,6,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; DIR=PF4,
+192,J2/J4 up,right,11,0,JC,too few signals,2,4,,,False,,6.35,2.08,pins fully in,False,DIR=PA3; EN=PA2,
+193,J2/J4 up,left,11,0,JA,too few signals,2,4,,,False,,6.35,2.08,pins fully in,False,DIR=PA3; EN=PA2,
+194,J2/J4 up,right,12,0,JC,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,DIR=PA2; EN=PF4,
+195,J2/J4 up,left,12,0,JA,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,DIR=PA2; EN=PF4,
+196,J2/J4 up,right,13,0,JC,too few signals,0,0,,,False,,6.35,2.08,pins fully in,False,,
+197,J2/J4 up,left,13,0,JA,too few signals,0,0,,,False,,6.35,2.08,pins fully in,False,,
+198,J2/J4 up,right,2,0,JB+JC,too few signals,4,9,,UART7,False,,5.03,3.4,RESET body touches port JC,False,serial data=PE0; PWM=PF2; DIR=PB2; EN=PA3,
+199,J2/J4 up,right,3,0,JB+JC,too few signals,6,9,,SPI SSI1,False,,6.35,2.08,pins fully in,False,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,
+200,J1/J3 up,right,-1,0,JB,too few signals,6,7,,SPI SSI1/3,False,,6.35,2.08,pins fully in,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,
+201,J1/J3 up,right,8,0,JC,too few signals,6,7,,SPI SSI1/3,False,,5.53,2.9,USB device J9 touches port JB,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,
+202,J1/J3 up,left,8,0,JA,too few signals,6,7,,SPI SSI1/3,False,,5.53,2.9,USB device J9 touches port JXADC,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,
+203,J1/J3 up,left,-6,0,JXADC,too few signals,3,8,,,False,,6.35,2.08,pins fully in,False,PWM=PB4; DIR=PA5; EN=PA6,
+204,J1/J3 up,left,-7,0,JXADC,too few signals,3,6,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA5; EN=PA7,
+205,J1/J3 up,left,-8,0,JXADC,too few signals,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA7; EN=PE3,
+206,J1/J3 up,left,-6,1,JXADC,too few signals,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PB4; DIR=PA5; EN=PA6,
+207,J1/J3 up,left,-6,-1,JXADC,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE1; EN=PE2,
+208,J2/J4 up,left,-6,-1,JXADC,too few signals,4,4,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+209,J1/J3 up,left,-7,1,JXADC,too few signals,3,3,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA5; EN=PA7,
+210,J1/J3 up,left,-7,-1,JXADC,too few signals,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE2; EN=PE3,
+211,J2/J4 up,left,-7,-1,JXADC,too few signals,3,3,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2; DIR=PF3; EN=PB3,
+212,J1/J3 up,left,-9,0,JXADC,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,PWM=PA7; DIR=PF1,
+213,J1/J3 up,left,-8,1,JXADC,too few signals,2,2,,,False,,6.35,2.08,pins fully in,False,PWM=PA6; DIR=PA7,
+214,J1/J3 up,left,-8,-1,JXADC,too few signals,2,2,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE3,
+215,J2/J4 up,left,-8,-1,JXADC,too few signals,2,2,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2; DIR=PF3,
+216,J1/J3 up,left,-9,1,JXADC,too few signals,1,1,,,False,,6.35,2.08,pins fully in,False,PWM=PA7,
+217,J1/J3 up,left,-9,-1,JXADC,too few signals,1,1,,,False,,3.9,4.53,pin J1.2 touches Basys 3 board,False,PWM=PF1,
+218,J2/J4 up,left,-9,-1,JXADC,too few signals,1,1,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2,
+219,J2/J4 up,left,-6,0,JXADC,too few signals,6,7,,SPI SSI1,False,,5.03,3.4,RESET body touches port JA,False,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,
+220,J2/J4 up,left,-7,0,JXADC,too few signals,4,5,,UART7,False,,5.03,3.4,RESET body touches port JXADC,False,serial data=PE0; PWM=PF2; DIR=PB2; EN=PF3,
+221,J1/J3 up,left,-5,1,JXADC,too few signals,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PE5; DIR=PB4; EN=PA5,
+222,J2/J4 up,left,-6,1,JXADC,too few signals,3,3,,UART7,False,,5.03,3.4,RESET body touches port JA,False,serial data=PE0; PWM=PF0; DIR=PB2,
+223,J2/J4 up,left,-5,1,JXADC,too few signals,3,3,,UART7,True,,5.03,3.4,RESET body touches port JA,False,serial data=PE0; PWM=PF0; DIR=PB2,
+224,J2/J4 up,left,-7,1,JXADC,too few signals,2,2,,UART7,False,,5.03,3.4,RESET body touches port JXADC,False,serial data=PE0; DIR=PB2,
+225,J2/J4 up,left,-8,1,JXADC,too few signals,1,1,,,False,,5.03,3.4,RESET body touches port JXADC,False,DIR=PB2,
+226,J2/J4 up,left,-9,1,JXADC,too few signals,0,0,,,False,,5.03,3.4,RESET body touches port JXADC,False,,
+227,J2/J4 up,left,0,-1,JXADC+JA,too few signals,5,5,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PC7; EN=PF4,
+228,J2/J4 up,left,1,-1,JXADC+JA,too few signals,5,5,QEI0,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PF3; EN=PF4,
+229,J2/J4 up,left,2,-1,JXADC+JA,too few signals,3,5,,,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,PWM=PF2; DIR=PF3; EN=PB3,
+230,J2/J4 up,left,3,-1,JXADC+JA,too few signals,4,5,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF2; DIR=PF3; EN=PB3,
+231,J1/J3 up,left,-4,1,JXADC,too few signals,4,4,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+232,J1/J3 up,left,-3,1,JXADC,too few signals,4,4,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+233,J1/J3 up,left,-3,-1,JXADC,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD1; DIR=PD2; EN=PD3,
+234,J1/J3 up,left,-2,1,JXADC,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,
+235,J1/J3 up,left,-2,-1,JXADC,too few signals,3,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+236,J1/J3 up,left,-1,1,JXADC,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,
+237,J2/J4 up,left,-2,-1,JXADC,too few signals,4,4,QEI1,UART2,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,
+238,J2/J4 up,left,-1,-1,JXADC,too few signals,4,4,QEI0,UART3,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+239,J1/J3 up,left,0,1,JXADC+JA,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,
+240,J1/J3 up,left,1,1,JXADC+JA,too few signals,4,4,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,
+241,J1/J3 up,left,2,1,JXADC+JA,too few signals,3,4,,,False,,5.53,2.9,USB device J9 touches port JXADC,False,PWM=PB5; DIR=PA5; EN=PA6,
+242,J1/J3 up,left,3,1,JXADC+JA,too few signals,3,4,,,False,,5.53,2.9,USB device J9 touches port JXADC,False,PWM=PB4; DIR=PA5; EN=PA6,
+243,J2/J4 up,left,1,1,JXADC+JA,too few signals,4,4,,SPI SSI0,False,,5.03,3.4,RESET body touches port JA,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; DIR=PB2,
+244,J2/J4 up,left,2,1,JXADC+JA,too few signals,3,4,,UART7,False,,5.03,3.4,RESET body touches port JA,False,serial data=PE0; DIR=PB2; EN=PA3,
+245,J2/J4 up,left,3,1,JXADC+JA,too few signals,4,4,,UART7,False,,6.35,2.08,pins fully in,False,serial data=PE0; PWM=PF0; DIR=PB2; EN=PA2,
+246,J1/J3 up,left,-1,-1,JXADC,too few signals,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PD2,
+247,J2/J4 up,left,-3,1,JXADC,too few signals,3,3,,,False,,5.03,3.4,RESET body touches port JA,False,PWM=PB7; DIR=PB6; EN=PF0,
+248,J2/J4 up,left,-2,1,JXADC,too few signals,3,3,,,False,,5.03,3.4,RESET body touches port JA,False,PWM=PB7; DIR=PB6; EN=PA4,
+249,J2/J4 up,left,4,1,JXADC+JA,too few signals,3,3,,UART7,True,,6.35,2.08,pins fully in,False,serial data=PE0; PWM=PF0; DIR=PB2,
+250,J1/J3 up,left,-3,0,JXADC,too few signals,4,8,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+251,J1/J3 up,left,-2,0,JXADC,too few signals,6,8,,SPI SSI1/3,False,,6.35,2.08,pins fully in,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,
+252,J2/J4 up,left,2,0,JXADC+JA,too few signals,4,9,,UART7,False,,5.03,3.4,RESET body touches port JA,False,serial data=PE0; PWM=PF2; DIR=PB2; EN=PA3,
+253,J2/J4 up,left,3,0,JXADC+JA,too few signals,6,9,,SPI SSI1,False,,6.35,2.08,pins fully in,False,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,
+254,J1/J3 up,left,-1,0,JXADC,too few signals,6,7,,SPI SSI1/3,False,,6.35,2.08,pins fully in,False,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,
+255,J1/J3 up,right,-5,-1,JB,too few signals,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD3; EN=PE1,
+256,J2/J4 up,right,-5,-1,JB,too few signals,4,4,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+257,J1/J3 up,right,-5,0,JB,too few signals,3,8,,,False,,6.35,2.08,pins fully in,False,PWM=PE5; DIR=PB4; EN=PA5,
+258,J1/J3 up,right,-4,-1,JB,too few signals,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD2; EN=PD3,
+259,J2/J4 up,right,-4,-1,JB,too few signals,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,
+260,J2/J4 up,right,-3,-1,JB,too few signals,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+261,J2/J4 up,right,6,-1,JC,too few signals,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+262,J2/J4 up,left,6,-1,JA,too few signals,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+263,J2/J4 up,right,4,-1,JB+JC,too few signals,4,4,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+264,J1/J3 up,right,-4,0,JB,too few signals,4,8,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+265,J2/J4 up,right,4,0,JB+JC,too few signals,4,7,,UART1,True,,6.35,2.08,pins fully in,False,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+266,J1/J3 up,left,-5,-1,JXADC,too few signals,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD3; EN=PE1,
+267,J2/J4 up,left,-5,-1,JXADC,too few signals,4,4,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+268,J1/J3 up,left,-5,0,JXADC,too few signals,3,8,,,False,,6.35,2.08,pins fully in,False,PWM=PE5; DIR=PB4; EN=PA5,
+269,J1/J3 up,left,-4,-1,JXADC,too few signals,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD2; EN=PD3,
+270,J2/J4 up,left,-4,-1,JXADC,too few signals,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,
+271,J2/J4 up,left,-3,-1,JXADC,too few signals,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PC7,
+272,J2/J4 up,left,4,-1,JXADC+JA,too few signals,4,4,,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; PWM=PF3; DIR=PB3; EN=PC5,
+273,J1/J3 up,left,-4,0,JXADC,too few signals,4,8,,UART5,False,,6.35,2.08,pins fully in,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+274,J2/J4 up,left,4,0,JXADC+JA,too few signals,4,7,,UART1,True,,6.35,2.08,pins fully in,False,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+275,J2/J4 down,right,-7,0,JB,too few signals,6,6,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; DIR=PF4,
+276,J2/J4 down,right,-8,0,JB,too few signals,2,4,,,False,,6.35,2.08,pins fully in,True,DIR=PA3; EN=PA2,
+277,J2/J4 down,right,-6,-1,JB,too few signals,3,4,,,False,,3.9,4.53,pin J4.2 touches Basys 3 board,True,PWM=PB6; DIR=PA4; EN=PA3,
+278,J2/J4 down,right,-7,-1,JB,too few signals,2,3,,,False,,3.9,4.53,pin J4.3 touches Basys 3 board,True,DIR=PA4; EN=PA3,
+279,J2/J4 down,right,-9,0,JB,too few signals,2,2,,,False,,6.35,2.08,pins fully in,True,DIR=PA2; EN=PF4,
+280,J2/J4 down,right,-8,-1,JB,too few signals,2,2,,,False,,3.9,4.53,pin J4.4 touches Basys 3 board,True,DIR=PA3; EN=PA2,
+281,J2/J4 down,right,-9,-1,JB,too few signals,1,1,,,False,,3.9,4.53,pin J4.5 touches Basys 3 board,True,DIR=PA2,
+282,J2/J4 down,right,-5,1,JB,too few signals,4,4,QEI0,UART3,False,,6.35,2.08,pins fully in,True,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+283,J2/J4 down,right,-5,-1,JB,too few signals,3,4,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,
+284,J1/J3 down,right,-6,-1,JB,too few signals,3,3,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1,
+285,J1/J3 down,right,-7,-1,JB,too few signals,2,2,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5,
+286,J1/J3 down,right,-8,-1,JB,too few signals,1,1,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB5,
+287,J1/J3 down,right,-9,-1,JB,too few signals,0,0,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,,
+288,J1/J3 down,right,14,-1,JC,too few signals,0,0,,,False,,3.9,4.53,pin J3.2 touches Basys 3 board,True,,
+289,J1/J3 down,left,14,-1,JA,too few signals,0,0,,,False,,3.9,4.53,pin J3.5 touches Basys 3 board,True,,
+290,J2/J4 down,right,13,-1,JC,too few signals,0,0,,,True,,3.9,4.53,pin J4.1 touches Basys 3 board,True,,
+291,J2/J4 down,left,13,-1,JA,too few signals,0,0,,,True,,3.9,4.53,pin J4.1 touches Basys 3 board,True,,
+292,J1/J3 down,right,-3,-1,JB,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+293,J1/J3 down,right,-2,1,JB,too few signals,2,4,,,False,,5.53,2.9,USB device J9 touches port JC,True,DIR=PD2; EN=PD3,
+294,J1/J3 down,right,-2,-1,JB,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+295,J1/J3 down,right,-1,1,JB,too few signals,2,4,,,False,,5.53,2.9,USB device J9 touches port JC,True,DIR=PD3; EN=PE1,
+296,J1/J3 down,right,-1,-1,JB,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PE5; DIR=PB4; EN=PA5,
+297,J1/J3 down,right,6,-1,JC,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+298,J1/J3 down,right,7,-1,JC,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+299,J1/J3 down,right,8,-1,JC,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PE5; DIR=PB4; EN=PA5,
+300,J1/J3 down,right,9,-1,JC,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB4; DIR=PA5; EN=PA6,
+301,J1/J3 down,left,6,-1,JA,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+302,J1/J3 down,left,7,-1,JA,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+303,J1/J3 down,left,8,-1,JA,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PE5; DIR=PB4; EN=PA5,
+304,J1/J3 down,left,9,-1,JA,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB4; DIR=PA5; EN=PA6,
+305,J2/J4 down,right,4,-1,JB+JC,too few signals,3,4,,,True,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,
+306,J1/J3 down,right,10,1,JC,too few signals,3,3,,,False,,6.35,2.08,pins fully in,True,PWM=PF1; DIR=PE2; EN=PE3,
+307,J1/J3 down,right,10,-1,JC,too few signals,3,3,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PA6; DIR=PA5; EN=PA7,
+308,J1/J3 down,left,10,1,JA,too few signals,3,3,,,False,,6.35,2.08,pins fully in,True,PWM=PF1; DIR=PE2; EN=PE3,
+309,J1/J3 down,left,10,-1,JA,too few signals,3,3,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PA6; DIR=PA5; EN=PA7,
+310,J1/J3 down,right,11,-1,JC,too few signals,2,2,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PA6; DIR=PA7,
+311,J1/J3 down,left,11,-1,JA,too few signals,2,2,,,False,,3.9,4.53,pin J3.2 touches Basys 3 board,True,PWM=PA6; DIR=PA7,
+312,J2/J4 down,right,11,1,JC,too few signals,2,2,,,False,,5.03,3.4,RESET body touches port JB,True,PWM=PF2; DIR=PF3,
+313,J2/J4 down,left,11,1,JA,too few signals,2,2,,,False,,5.03,3.4,RESET body touches port JXADC,True,PWM=PF2; DIR=PF3,
+314,J1/J3 down,right,12,-1,JC,too few signals,1,1,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PA7,
+315,J1/J3 down,left,12,-1,JA,too few signals,1,1,,,False,,3.9,4.53,pin J3.3 touches Basys 3 board,True,PWM=PA7,
+316,J1/J3 down,right,13,-1,JC,too few signals,0,0,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,,
+317,J1/J3 down,left,13,-1,JA,too few signals,0,0,,,False,,3.9,4.53,pin J3.4 touches Basys 3 board,True,,
+318,J1/J3 down,right,0,-1,JB+JC,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB4; DIR=PA5; EN=PA6,
+319,J1/J3 down,right,1,-1,JB+JC,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB5; DIR=PA5; EN=PA6,
+320,J1/J3 down,right,2,-1,JB+JC,too few signals,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,
+321,J1/J3 down,right,3,-1,JB+JC,too few signals,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,
+322,J2/J4 down,right,3,-1,JB+JC,too few signals,3,4,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB6; DIR=PA4; EN=PA3,
+323,J2/J4 down,right,-4,-1,JB,too few signals,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,
+324,J2/J4 down,right,-3,-1,JB,too few signals,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PF0,
+325,J2/J4 down,right,-2,-1,JB,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PB7; DIR=PF0,
+326,J2/J4 down,right,-1,-1,JB,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2,
+327,J2/J4 down,right,6,-1,JC,too few signals,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PF0,
+328,J2/J4 down,right,7,-1,JC,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PB7; DIR=PF0,
+329,J2/J4 down,right,8,-1,JC,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2,
+330,J2/J4 down,left,6,-1,JA,too few signals,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PF0,
+331,J2/J4 down,left,7,-1,JA,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PB7; DIR=PF0,
+332,J2/J4 down,left,8,-1,JA,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2,
+333,J2/J4 down,right,12,-1,JC,too few signals,0,0,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,,
+334,J2/J4 down,left,12,-1,JA,too few signals,0,0,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,,
+335,J1/J3 down,right,-2,0,JB,too few signals,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JC,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+336,J1/J3 down,right,-1,0,JB,too few signals,3,8,,,False,,5.53,2.9,USB device J9 touches port JC,True,PWM=PE5; DIR=PB4; EN=PA5,
+337,J1/J3 down,right,7,0,JC,too few signals,4,8,,UART5,False,,6.35,2.08,pins fully in,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+338,J1/J3 down,right,8,0,JC,too few signals,3,8,,,False,,6.35,2.08,pins fully in,True,PWM=PE5; DIR=PB4; EN=PA5,
+339,J1/J3 down,right,9,0,JC,too few signals,3,8,,,False,,6.35,2.08,pins fully in,True,PWM=PB4; DIR=PA5; EN=PA6,
+340,J1/J3 down,left,7,0,JA,too few signals,4,8,,UART5,False,,6.35,2.08,pins fully in,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+341,J1/J3 down,left,8,0,JA,too few signals,3,8,,,False,,6.35,2.08,pins fully in,True,PWM=PE5; DIR=PB4; EN=PA5,
+342,J1/J3 down,left,9,0,JA,too few signals,3,8,,,False,,6.35,2.08,pins fully in,True,PWM=PB4; DIR=PA5; EN=PA6,
+343,J1/J3 down,right,10,0,JC,too few signals,3,6,,,False,,6.35,2.08,pins fully in,True,PWM=PA6; DIR=PA5; EN=PA7,
+344,J1/J3 down,left,10,0,JA,too few signals,3,6,,,False,,6.35,2.08,pins fully in,True,PWM=PA6; DIR=PA5; EN=PA7,
+345,J1/J3 down,right,11,0,JC,too few signals,3,4,,,False,,6.35,2.08,pins fully in,True,PWM=PA6; DIR=PA7; EN=PE3,
+346,J1/J3 down,left,11,0,JA,too few signals,3,4,,,False,,6.35,2.08,pins fully in,True,PWM=PA6; DIR=PA7; EN=PE3,
+347,J1/J3 down,right,12,0,JC,too few signals,2,2,,,False,,6.35,2.08,pins fully in,True,PWM=PA7; DIR=PF1,
+348,J1/J3 down,left,12,0,JA,too few signals,2,2,,,False,,6.35,2.08,pins fully in,True,PWM=PA7; DIR=PF1,
+349,J2/J4 down,right,-1,0,JB,too few signals,4,7,,UART1,False,,6.35,2.08,pins fully in,True,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+350,J2/J4 down,left,-7,0,JXADC,too few signals,6,6,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; DIR=PF4,
+351,J2/J4 down,left,-8,0,JXADC,too few signals,2,4,,,False,,6.35,2.08,pins fully in,True,DIR=PA3; EN=PA2,
+352,J2/J4 down,left,-6,-1,JXADC,too few signals,3,4,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB6; DIR=PA4; EN=PA3,
+353,J2/J4 down,left,-7,-1,JXADC,too few signals,2,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,DIR=PA4; EN=PA3,
+354,J2/J4 down,left,-9,0,JXADC,too few signals,2,2,,,False,,6.35,2.08,pins fully in,True,DIR=PA2; EN=PF4,
+355,J2/J4 down,left,-8,-1,JXADC,too few signals,2,2,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,DIR=PA3; EN=PA2,
+356,J2/J4 down,left,-9,-1,JXADC,too few signals,1,1,,,False,,3.9,4.53,pin J4.2 touches Basys 3 board,True,DIR=PA2,
+357,J2/J4 down,left,-5,1,JXADC,too few signals,4,4,QEI0,UART3,False,,6.35,2.08,pins fully in,True,serial data=PC6; ENC A=PD6; ENC B=PD7; DIR=PC7,
+358,J2/J4 down,left,-5,-1,JXADC,too few signals,3,4,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,
+359,J1/J3 down,left,-6,-1,JXADC,too few signals,3,3,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1,
+360,J1/J3 down,left,-7,-1,JXADC,too few signals,2,2,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5,
+361,J1/J3 down,left,-8,-1,JXADC,too few signals,1,1,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB5,
+362,J1/J3 down,left,-9,-1,JXADC,too few signals,0,0,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,,
+363,J1/J3 down,left,-3,-1,JXADC,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,
+364,J1/J3 down,left,-2,1,JXADC,too few signals,2,4,,,False,,5.53,2.9,USB device J9 touches port JA,True,DIR=PD2; EN=PD3,
+365,J1/J3 down,left,-2,-1,JXADC,too few signals,4,4,,UART5,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+366,J1/J3 down,left,-1,1,JXADC,too few signals,2,4,,,False,,5.53,2.9,USB device J9 touches port JA,True,DIR=PD3; EN=PE1,
+367,J1/J3 down,left,-1,-1,JXADC,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PE5; DIR=PB4; EN=PA5,
+368,J2/J4 down,left,4,-1,JXADC+JA,too few signals,3,4,,,True,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,
+369,J1/J3 down,left,0,-1,JXADC+JA,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB4; DIR=PA5; EN=PA6,
+370,J1/J3 down,left,1,-1,JXADC+JA,too few signals,3,4,,,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,PWM=PB5; DIR=PA5; EN=PA6,
+371,J1/J3 down,left,2,-1,JXADC+JA,too few signals,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,
+372,J1/J3 down,left,3,-1,JXADC+JA,too few signals,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,
+373,J2/J4 down,left,3,-1,JXADC+JA,too few signals,3,4,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB6; DIR=PA4; EN=PA3,
+374,J2/J4 down,left,-4,-1,JXADC,too few signals,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,
+375,J2/J4 down,left,-3,-1,JXADC,too few signals,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PF0,
+376,J2/J4 down,left,-2,-1,JXADC,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PB7; DIR=PF0,
+377,J2/J4 down,left,-1,-1,JXADC,too few signals,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2,
+378,J1/J3 down,left,-2,0,JXADC,too few signals,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JA,True,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,
+379,J1/J3 down,left,-1,0,JXADC,too few signals,3,8,,,False,,5.53,2.9,USB device J9 touches port JA,True,PWM=PE5; DIR=PB4; EN=PA5,
+380,J2/J4 down,left,-1,0,JXADC,too few signals,4,7,,UART1,False,,6.35,2.08,pins fully in,True,serial data=PC4; PWM=PF3; DIR=PB2; EN=PE0,
+381,J2/J4 down,right,12,1,JC,too few signals,1,1,,,False,,5.03,3.4,RESET body touches port JC,True,PWM=PF2,
+382,J2/J4 down,left,12,1,JA,too few signals,1,1,,,False,,5.03,3.4,RESET body touches port JA,True,PWM=PF2,
+383,J1/J3 down,right,14,0,JC,too few signals,0,0,,,False,,6.35,2.08,pins fully in,True,,
+384,J1/J3 down,left,14,0,JA,too few signals,0,0,,,False,,6.35,2.08,pins fully in,True,,
+385,J1/J3 down,right,13,0,JC,too few signals,0,0,,,False,,6.35,2.08,pins fully in,True,,
+386,J1/J3 down,left,13,0,JA,too few signals,0,0,,,False,,6.35,2.08,pins fully in,True,,
+387,J2/J4 down,right,12,0,JC,too few signals,1,1,,,False,,5.03,3.4,RESET body touches port JC,True,PWM=PF2,
+388,J2/J4 down,left,12,0,JA,too few signals,1,1,,,False,,5.03,3.4,RESET body touches port JA,True,PWM=PF2,
+389,J2/J4 up,right,-1,0,JB,dangerous,6,8,QEI0,UART3,False,,4.13,4.3,RESET button touches port JC,False,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JB12: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JB11: Tiva is held in reset
+390,J2/J4 up,right,8,0,JC,dangerous,6,8,QEI0,UART3,False,,6.35,2.08,pins fully in,False,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JC12: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JC11: Tiva is held in reset
+391,J2/J4 up,left,8,0,JA,dangerous,6,8,QEI0,UART3,False,,6.35,2.08,pins fully in,False,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JA12: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JA11: Tiva is held in reset
+392,J2/J4 up,right,9,0,JC,dangerous,8,8,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PC7; EN=PF4,J2.5 RESET on JC12: RESET button and debugger short 3.3 V to ground
+393,J2/J4 up,left,9,0,JA,dangerous,8,8,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PC7; EN=PF4,J2.5 RESET on JA12: RESET button and debugger short 3.3 V to ground
+394,J2/J4 up,right,0,0,JB+JC,dangerous,8,9,QEI0,SPI SSI0,False,,4.13,4.3,RESET button touches port JC,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PF2; EN=PC7,J2.5 RESET on JB12: RESET button and debugger short 3.3 V to ground
+395,J2/J4 up,left,-1,0,JXADC,dangerous,6,8,QEI0,UART3,False,,4.13,4.3,RESET button touches port JA,False,serial data=PC6; ENC A=PD6; ENC B=PD7; PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JXADC12: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JXADC11: Tiva is held in reset
+396,J2/J4 up,left,0,0,JXADC+JA,dangerous,8,9,QEI0,SPI SSI0,False,,4.13,4.3,RESET button touches port JA,False,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PB6; DIR=PF2; EN=PC7,J2.5 RESET on JXADC12: RESET button and debugger short 3.3 V to ground
+397,J2/J4 up,right,-4,0,JB,dangerous,6,7,QEI1,UART1,False,,4.13,4.3,RESET button touches port JC,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,J2.1 GND on JB12: 3.3 V shorted to ground
+398,J2/J4 up,right,5,0,JB+JC,dangerous,6,7,QEI1,UART1,False,,6.35,2.08,pins fully in,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,J2.1 GND on JC12: 3.3 V shorted to ground; J4.10 PF4 on JB6: pressing SW1 shorts 3.3 V to ground
+399,J2/J4 up,left,-4,0,JXADC,dangerous,6,7,QEI1,UART1,False,,4.13,4.3,RESET button touches port JA,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,J2.1 GND on JXADC12: 3.3 V shorted to ground
+400,J2/J4 up,left,5,0,JXADC+JA,dangerous,6,7,QEI1,UART1,False,,6.35,2.08,pins fully in,False,serial data=PC4; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PE0; EN=PB3,J2.1 GND on JA12: 3.3 V shorted to ground; J4.10 PF4 on JXADC6: pressing SW1 shorts 3.3 V to ground
+401,J2/J4 down,right,2,0,JB+JC,dangerous,8,9,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PB2; EN=PF3,J2.4 PF0 on JB6: pressing SW2 shorts 3.3 V to ground
+402,J2/J4 down,right,-4,0,JB,dangerous,6,7,QEI1,UART2,False,,6.35,2.08,pins fully in,True,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,J4.10 PF4 on JB12: pressing SW1 shorts 3.3 V to ground
+403,J2/J4 down,left,2,0,JXADC+JA,dangerous,8,9,QEI0,SPI SSI0,False,,6.35,2.08,pins fully in,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; ENC A=PD6; ENC B=PD7; PWM=PF2; DIR=PB2; EN=PF3,J2.4 PF0 on JXADC6: pressing SW2 shorts 3.3 V to ground
+404,J2/J4 down,left,-4,0,JXADC,dangerous,6,7,QEI1,UART2,False,,6.35,2.08,pins fully in,True,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,J4.10 PF4 on JXADC12: pressing SW1 shorts 3.3 V to ground
+405,J2/J4 down,right,5,0,JB+JC,dangerous,6,7,QEI1,UART2,False,,4.13,4.3,RESET button touches port JB,True,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,J2.1 GND on JB6: 3.3 V shorted to ground; J4.10 PF4 on JC12: pressing SW1 shorts 3.3 V to ground
+406,J2/J4 down,left,5,0,JXADC+JA,dangerous,6,7,QEI1,UART2,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PD6; ENC A=PC5; ENC B=PC6; PWM=PB7; DIR=PB6; EN=PA4,J2.1 GND on JXADC6: 3.3 V shorted to ground; J4.10 PF4 on JA12: pressing SW1 shorts 3.3 V to ground
+407,J2/J4 up,right,-1,1,JB,dangerous,3,4,,,False,,5.03,3.4,RESET body touches port JC,False,PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JB6: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JB5: Tiva is held in reset
+408,J2/J4 up,right,8,1,JC,dangerous,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JC6: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JC5: Tiva is held in reset
+409,J2/J4 up,left,8,1,JA,dangerous,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JA6: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JA5: Tiva is held in reset
+410,J1/J3 up,right,13,-1,JC,dangerous,0,0,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JC11: 5 V shorted to ground; J3.2 GND on JC12: 3.3 V shorted to ground
+411,J1/J3 up,right,14,0,JC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JB,False,,J1.1 3V3 on JC12: two 3.3 V regulators connected together; J3.1 5V on JC6: 5 V into the 3.3 V supply of the FPGA board
+412,J1/J3 up,right,14,1,JC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JB,False,,J1.1 3V3 on JC6: two 3.3 V regulators connected together
+413,J1/J3 up,right,14,-1,JC,dangerous,0,0,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JC12: 5 V into the 3.3 V supply of the FPGA board
+414,J1/J3 up,left,13,-1,JA,dangerous,0,0,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JA11: 5 V shorted to ground; J3.2 GND on JA12: 3.3 V shorted to ground
+415,J1/J3 up,left,14,0,JA,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,,J1.1 3V3 on JA12: two 3.3 V regulators connected together; J3.1 5V on JA6: 5 V into the 3.3 V supply of the FPGA board
+416,J1/J3 up,left,14,1,JA,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,,J1.1 3V3 on JA6: two 3.3 V regulators connected together
+417,J1/J3 up,left,14,-1,JA,dangerous,0,0,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JA12: 5 V into the 3.3 V supply of the FPGA board
+418,J2/J4 up,right,14,-1,JC,dangerous,0,0,,,False,,3.9,4.53,pin J2.2 touches Basys 3 board,False,,J4.10 PF4 on JC12: pressing SW1 shorts 3.3 V to ground
+419,J2/J4 up,left,14,-1,JA,dangerous,0,0,,,False,,3.9,4.53,pin J2.5 touches Basys 3 board,False,,J4.10 PF4 on JA12: pressing SW1 shorts 3.3 V to ground
+420,J1/J3 up,right,3,-1,JB+JC,dangerous,3,4,,,True,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE1; EN=PE2,J3.1 5V on JB10: 5 V on a 3.3 V FPGA pin
+421,J2/J4 up,right,9,1,JC,dangerous,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PB6; DIR=PA4; EN=PA3,J2.5 RESET on JC6: RESET button and debugger short 3.3 V to ground
+422,J2/J4 up,left,9,1,JA,dangerous,3,4,,,False,,6.35,2.08,pins fully in,False,PWM=PB6; DIR=PA4; EN=PA3,J2.5 RESET on JA6: RESET button and debugger short 3.3 V to ground
+423,J1/J3 up,right,12,-1,JC,dangerous,0,0,,,True,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JC10: 5 V on a 3.3 V FPGA pin
+424,J1/J3 up,right,13,0,JC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JB,False,,J1.1 3V3 on JC11: 3.3 V shorted to ground; J3.1 5V on JC5: 5 V shorted to ground; J3.2 GND on JC6: 3.3 V shorted to ground
+425,J1/J3 up,right,13,1,JC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JB,False,,J1.1 3V3 on JC5: 3.3 V shorted to ground
+426,J1/J3 up,left,12,-1,JA,dangerous,0,0,,,True,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JA10: 5 V on a 3.3 V FPGA pin
+427,J1/J3 up,left,13,0,JA,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,,J1.1 3V3 on JA11: 3.3 V shorted to ground; J3.1 5V on JA5: 5 V shorted to ground; J3.2 GND on JA6: 3.3 V shorted to ground
+428,J1/J3 up,left,13,1,JA,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,,J1.1 3V3 on JA5: 3.3 V shorted to ground
+429,J2/J4 up,right,14,0,JC,dangerous,0,0,,,False,,6.35,2.08,pins fully in,False,,J4.10 PF4 on JC6: pressing SW1 shorts 3.3 V to ground
+430,J2/J4 up,left,14,0,JA,dangerous,0,0,,,False,,6.35,2.08,pins fully in,False,,J4.10 PF4 on JA6: pressing SW1 shorts 3.3 V to ground
+431,J1/J3 up,right,4,1,JB+JC,dangerous,3,4,,,False,,5.53,2.9,USB device J9 touches port JB,False,PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JB5: 3.3 V shorted to ground
+432,J1/J3 up,right,5,1,JB+JC,dangerous,4,4,,UART5,False,,5.53,2.9,USB device J9 touches port JB,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JB6: two 3.3 V regulators connected together
+433,J2/J4 up,right,0,1,JB+JC,dangerous,3,4,,,False,,5.03,3.4,RESET body touches port JC,False,PWM=PB6; DIR=PA4; EN=PA3,J2.5 RESET on JB6: RESET button and debugger short 3.3 V to ground
+434,J2/J4 up,right,-4,1,JB,dangerous,3,3,,UART7,False,,5.03,3.4,RESET body touches port JC,False,serial data=PE0; PWM=PB7; DIR=PF0,J2.1 GND on JB6: 3.3 V shorted to ground
+435,J1/J3 up,right,0,-1,JB+JC,dangerous,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PF1,J3.1 5V on JB7: 5 V on a 3.3 V FPGA pin
+436,J1/J3 up,right,1,-1,JB+JC,dangerous,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PE3; EN=PF1,J3.1 5V on JB8: 5 V on a 3.3 V FPGA pin
+437,J1/J3 up,right,2,-1,JB+JC,dangerous,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE2; EN=PE3,J3.1 5V on JB9: 5 V on a 3.3 V FPGA pin
+438,J2/J4 up,right,5,1,JB+JC,dangerous,3,3,,UART7,False,,6.35,2.08,pins fully in,False,serial data=PE0; PWM=PB7; DIR=PF0,J2.1 GND on JC6: 3.3 V shorted to ground
+439,J1/J3 up,right,9,-1,JC,dangerous,2,2,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1,J3.1 5V on JC7: 5 V on a 3.3 V FPGA pin
+440,J1/J3 up,left,9,-1,JA,dangerous,2,2,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1,J3.1 5V on JA7: 5 V on a 3.3 V FPGA pin
+441,J1/J3 up,right,10,-1,JC,dangerous,1,1,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0,J3.1 5V on JC8: 5 V on a 3.3 V FPGA pin
+442,J1/J3 up,left,10,-1,JA,dangerous,1,1,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0,J3.1 5V on JA8: 5 V on a 3.3 V FPGA pin
+443,J1/J3 up,right,11,-1,JC,dangerous,0,0,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JC9: 5 V on a 3.3 V FPGA pin
+444,J1/J3 up,left,11,-1,JA,dangerous,0,0,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,,J3.1 5V on JA9: 5 V on a 3.3 V FPGA pin
+445,J1/J3 up,right,3,0,JB+JC,dangerous,3,8,,,True,,5.53,2.9,USB device J9 touches port JB,False,PWM=PB4; DIR=PA5; EN=PA6,J3.1 5V on JB4: 5 V on a 3.3 V FPGA pin
+446,J1/J3 up,right,12,0,JC,dangerous,0,0,,,True,,3.93,4.5,power switch SW3 touches port JB,False,,J3.1 5V on JC4: 5 V on a 3.3 V FPGA pin
+447,J1/J3 up,left,12,0,JA,dangerous,0,0,,,True,,3.93,4.5,power switch SW3 touches port JXADC,False,,J3.1 5V on JA4: 5 V on a 3.3 V FPGA pin
+448,J1/J3 up,right,0,0,JB+JC,dangerous,4,7,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,J3.1 5V on JB1: 5 V on a 3.3 V FPGA pin
+449,J1/J3 up,right,1,0,JB+JC,dangerous,4,7,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,J3.1 5V on JB2: 5 V on a 3.3 V FPGA pin
+450,J1/J3 up,right,2,0,JB+JC,dangerous,3,7,,,False,,5.53,2.9,USB device J9 touches port JB,False,PWM=PB5; DIR=PA5; EN=PA6,J3.1 5V on JB3: 5 V on a 3.3 V FPGA pin
+451,J1/J3 up,right,9,0,JC,dangerous,4,5,,UART1,False,,3.93,4.5,power switch SW3 touches port JB,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PD0,J3.1 5V on JC1: 5 V on a 3.3 V FPGA pin
+452,J1/J3 up,left,9,0,JA,dangerous,4,5,,UART1,False,,3.93,4.5,power switch SW3 touches port JXADC,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PD0,J3.1 5V on JA1: 5 V on a 3.3 V FPGA pin
+453,J1/J3 up,right,10,0,JC,dangerous,3,3,,UART1,False,,3.93,4.5,power switch SW3 touches port JB,False,serial data=PB0; PWM=PB5; DIR=PD0,J3.1 5V on JC2: 5 V on a 3.3 V FPGA pin
+454,J1/J3 up,left,10,0,JA,dangerous,3,3,,UART1,False,,3.93,4.5,power switch SW3 touches port JXADC,False,serial data=PB0; PWM=PB5; DIR=PD0,J3.1 5V on JA2: 5 V on a 3.3 V FPGA pin
+455,J1/J3 up,right,11,0,JC,dangerous,1,1,,,False,,3.93,4.5,power switch SW3 touches port JB,False,PWM=PB5,J3.1 5V on JC3: 5 V on a 3.3 V FPGA pin
+456,J1/J3 up,left,11,0,JA,dangerous,1,1,,,False,,3.93,4.5,power switch SW3 touches port JXADC,False,PWM=PB5,J3.1 5V on JA3: 5 V on a 3.3 V FPGA pin
+457,J2/J4 up,left,-1,1,JXADC,dangerous,3,4,,,False,,5.03,3.4,RESET body touches port JA,False,PWM=PB7; DIR=PB6; EN=PA4,J2.4 PF0 on JXADC6: pressing SW2 shorts 3.3 V to ground; J2.5 RESET on JXADC5: Tiva is held in reset
+458,J1/J3 up,left,3,-1,JXADC+JA,dangerous,3,4,,,True,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE1; EN=PE2,J3.1 5V on JXADC10: 5 V on a 3.3 V FPGA pin
+459,J1/J3 up,left,4,1,JXADC+JA,dangerous,3,4,,,False,,5.53,2.9,USB device J9 touches port JXADC,False,PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JXADC5: 3.3 V shorted to ground
+460,J1/J3 up,left,5,1,JXADC+JA,dangerous,4,4,,UART5,False,,5.53,2.9,USB device J9 touches port JXADC,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JXADC6: two 3.3 V regulators connected together
+461,J2/J4 up,left,0,1,JXADC+JA,dangerous,3,4,,,False,,5.03,3.4,RESET body touches port JA,False,PWM=PB6; DIR=PA4; EN=PA3,J2.5 RESET on JXADC6: RESET button and debugger short 3.3 V to ground
+462,J2/J4 up,left,-4,1,JXADC,dangerous,3,3,,UART7,False,,5.03,3.4,RESET body touches port JA,False,serial data=PE0; PWM=PB7; DIR=PF0,J2.1 GND on JXADC6: 3.3 V shorted to ground
+463,J1/J3 up,left,0,-1,JXADC+JA,dangerous,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PD1; EN=PF1,J3.1 5V on JXADC7: 5 V on a 3.3 V FPGA pin
+464,J1/J3 up,left,1,-1,JXADC+JA,dangerous,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PD0; DIR=PE3; EN=PF1,J3.1 5V on JXADC8: 5 V on a 3.3 V FPGA pin
+465,J1/J3 up,left,2,-1,JXADC+JA,dangerous,3,3,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,PWM=PF1; DIR=PE2; EN=PE3,J3.1 5V on JXADC9: 5 V on a 3.3 V FPGA pin
+466,J2/J4 up,left,5,1,JXADC+JA,dangerous,3,3,,UART7,False,,6.35,2.08,pins fully in,False,serial data=PE0; PWM=PB7; DIR=PF0,J2.1 GND on JA6: 3.3 V shorted to ground
+467,J1/J3 up,left,3,0,JXADC+JA,dangerous,3,8,,,True,,5.53,2.9,USB device J9 touches port JXADC,False,PWM=PB4; DIR=PA5; EN=PA6,J3.1 5V on JXADC4: 5 V on a 3.3 V FPGA pin
+468,J1/J3 up,left,0,0,JXADC+JA,dangerous,4,7,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,J3.1 5V on JXADC1: 5 V on a 3.3 V FPGA pin
+469,J1/J3 up,left,1,0,JXADC+JA,dangerous,4,7,,UART1,False,,6.35,2.08,pins fully in,False,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,J3.1 5V on JXADC2: 5 V on a 3.3 V FPGA pin
+470,J1/J3 up,left,2,0,JXADC+JA,dangerous,3,7,,,False,,5.53,2.9,USB device J9 touches port JXADC,False,PWM=PB5; DIR=PA5; EN=PA6,J3.1 5V on JXADC3: 5 V on a 3.3 V FPGA pin
+471,J1/J3 up,right,4,-1,JB+JC,dangerous,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD3; EN=PE1,J3.1 5V on JB11: 5 V shorted to ground; J3.2 GND on JB12: 3.3 V shorted to ground
+472,J1/J3 up,right,5,-1,JB+JC,dangerous,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD2; EN=PD3,J3.1 5V on JB12: 5 V into the 3.3 V supply of the FPGA board
+473,J2/J4 up,right,5,-1,JB+JC,dangerous,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,J4.10 PF4 on JB12: pressing SW1 shorts 3.3 V to ground
+474,J1/J3 up,right,4,0,JB+JC,dangerous,3,8,,,False,,5.53,2.9,USB device J9 touches port JB,False,PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JB11: 3.3 V shorted to ground; J3.1 5V on JB5: 5 V shorted to ground; J3.2 GND on JB6: 3.3 V shorted to ground
+475,J1/J3 up,right,5,0,JB+JC,dangerous,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JB,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JB12: two 3.3 V regulators connected together; J3.1 5V on JB6: 5 V into the 3.3 V supply of the FPGA board
+476,J1/J3 up,left,4,-1,JXADC+JA,dangerous,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD3; EN=PE1,J3.1 5V on JXADC11: 5 V shorted to ground; J3.2 GND on JXADC12: 3.3 V shorted to ground
+477,J1/J3 up,left,5,-1,JXADC+JA,dangerous,2,4,,,False,,3.9,4.53,pin J1.1 touches Basys 3 board,False,DIR=PD2; EN=PD3,J3.1 5V on JXADC12: 5 V into the 3.3 V supply of the FPGA board
+478,J2/J4 up,left,5,-1,JXADC+JA,dangerous,4,4,QEI1,UART1,False,,3.9,4.53,pin J2.1 touches Basys 3 board,False,serial data=PC4; ENC A=PC5; ENC B=PC6; DIR=PB3,J4.10 PF4 on JXADC12: pressing SW1 shorts 3.3 V to ground
+479,J1/J3 up,left,4,0,JXADC+JA,dangerous,3,8,,,False,,5.53,2.9,USB device J9 touches port JXADC,False,PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JXADC11: 3.3 V shorted to ground; J3.1 5V on JXADC5: 5 V shorted to ground; J3.2 GND on JXADC6: 3.3 V shorted to ground
+480,J1/J3 up,left,5,0,JXADC+JA,dangerous,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JXADC,False,serial data=PE4; PWM=PE5; DIR=PB4; EN=PA5,J1.1 3V3 on JXADC12: two 3.3 V regulators connected together; J3.1 5V on JXADC6: 5 V into the 3.3 V supply of the FPGA board
+481,J1/J3 down,right,-5,-1,JB,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,J1.1 3V3 on JB11: 3.3 V shorted to ground
+482,J1/J3 down,right,-4,1,JB,dangerous,3,4,,,True,,3.93,4.5,power switch SW3 touches port JC,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JB6: 5 V into the 3.3 V supply of the FPGA board
+483,J1/J3 down,right,-9,1,JB,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JC,True,,J3.1 5V on JB1: 5 V on a 3.3 V FPGA pin
+484,J2/J4 down,right,14,-1,JC,dangerous,0,0,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,,J2.1 GND on JC12: 3.3 V shorted to ground
+485,J2/J4 down,left,14,-1,JA,dangerous,0,0,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,,J2.1 GND on JA12: 3.3 V shorted to ground
+486,J1/J3 down,right,-4,0,JB,dangerous,6,8,,SPI SSI1/3,True,,3.93,4.5,power switch SW3 touches port JC,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,J1.1 3V3 on JB6: two 3.3 V regulators connected together; J3.1 5V on JB12: 5 V into the 3.3 V supply of the FPGA board
+487,J1/J3 down,right,-5,0,JB,dangerous,6,7,,SPI SSI1/3,False,,3.93,4.5,power switch SW3 touches port JC,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,J1.1 3V3 on JB5: 3.3 V shorted to ground; J3.1 5V on JB11: 5 V shorted to ground
+488,J1/J3 down,right,-4,-1,JB,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,J1.1 3V3 on JB12: two 3.3 V regulators connected together
+489,J1/J3 down,right,-3,1,JB,dangerous,3,4,,,False,,5.53,2.9,USB device J9 touches port JC,True,PWM=PD1; DIR=PD2; EN=PD3,J3.2 GND on JB6: 3.3 V shorted to ground
+490,J1/J3 down,right,6,1,JC,dangerous,3,4,,,False,,4.13,4.3,SW1 button touches port JB,True,PWM=PD1; DIR=PD2; EN=PD3,J3.2 GND on JC6: 3.3 V shorted to ground
+491,J1/J3 down,left,6,1,JA,dangerous,3,4,,,False,,4.13,4.3,SW1 button touches port JXADC,True,PWM=PD1; DIR=PD2; EN=PD3,J3.2 GND on JA6: 3.3 V shorted to ground
+492,J2/J4 down,right,-4,1,JB,dangerous,4,4,QEI1,UART2,False,,4.13,4.3,SW2 button touches port JC,True,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,J4.10 PF4 on JB6: pressing SW1 shorts 3.3 V to ground
+493,J1/J3 down,right,-5,1,JB,dangerous,3,3,,,False,,3.93,4.5,power switch SW3 touches port JC,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JB5: 5 V shorted to ground
+494,J1/J3 down,right,-6,1,JB,dangerous,2,2,,,False,,3.93,4.5,power switch SW3 touches port JC,True,PWM=PD0; DIR=PD1,J3.1 5V on JB4: 5 V on a 3.3 V FPGA pin
+495,J1/J3 down,right,-7,1,JB,dangerous,1,1,,,False,,3.93,4.5,power switch SW3 touches port JC,True,PWM=PD0,J3.1 5V on JB3: 5 V on a 3.3 V FPGA pin
+496,J1/J3 down,right,-9,0,JB,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JC,True,,J3.1 5V on JB7: 5 V on a 3.3 V FPGA pin
+497,J1/J3 down,right,-8,1,JB,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JC,True,,J3.1 5V on JB2: 5 V on a 3.3 V FPGA pin
+498,J1/J3 down,right,-6,0,JB,dangerous,4,5,,UART1,False,,3.93,4.5,power switch SW3 touches port JC,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PD0,J3.1 5V on JB10: 5 V on a 3.3 V FPGA pin
+499,J1/J3 down,right,0,1,JB+JC,dangerous,3,4,,,False,,5.53,2.9,USB device J9 touches port JC,True,PWM=PF1; DIR=PE1; EN=PE2,J3.1 5V on JC1: 5 V on a 3.3 V FPGA pin
+500,J1/J3 down,right,4,-1,JB+JC,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,J1.1 3V3 on JC11: 3.3 V shorted to ground
+501,J1/J3 down,right,5,-1,JB+JC,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,J1.1 3V3 on JC12: two 3.3 V regulators connected together
+502,J2/J4 down,right,0,-1,JB+JC,dangerous,4,4,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2; EN=PA2,J2.5 RESET on JB11: Tiva is held in reset
+503,J2/J4 down,right,1,-1,JB+JC,dangerous,3,4,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; DIR=PB2; EN=PA3,J2.5 RESET on JB12: RESET button and debugger short 3.3 V to ground
+504,J2/J4 down,right,2,-1,JB+JC,dangerous,4,4,,SPI SSI0,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; DIR=PB2,J2.4 PF0 on JB12: pressing SW2 shorts 3.3 V to ground
+505,J1/J3 down,right,-7,0,JB,dangerous,3,3,,UART1,False,,3.93,4.5,power switch SW3 touches port JC,True,serial data=PB0; PWM=PB5; DIR=PD0,J3.1 5V on JB9: 5 V on a 3.3 V FPGA pin
+506,J2/J4 down,right,9,-1,JC,dangerous,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2,J2.5 RESET on JC11: Tiva is held in reset
+507,J2/J4 down,left,9,-1,JA,dangerous,3,3,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2,J2.5 RESET on JA11: Tiva is held in reset
+508,J2/J4 down,right,10,-1,JC,dangerous,2,2,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; DIR=PB2,J2.5 RESET on JC12: RESET button and debugger short 3.3 V to ground
+509,J2/J4 down,left,10,-1,JA,dangerous,2,2,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; DIR=PB2,J2.5 RESET on JA12: RESET button and debugger short 3.3 V to ground
+510,J1/J3 down,right,-8,0,JB,dangerous,1,1,,,False,,3.93,4.5,power switch SW3 touches port JC,True,PWM=PB5,J3.1 5V on JB8: 5 V on a 3.3 V FPGA pin
+511,J2/J4 down,right,11,-1,JC,dangerous,1,1,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,DIR=PB2,J2.4 PF0 on JC12: pressing SW2 shorts 3.3 V to ground
+512,J2/J4 down,left,11,-1,JA,dangerous,1,1,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,DIR=PB2,J2.4 PF0 on JA12: pressing SW2 shorts 3.3 V to ground
+513,J1/J3 down,right,-3,0,JB,dangerous,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JC,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,J3.2 GND on JB12: 3.3 V shorted to ground
+514,J1/J3 down,right,6,0,JC,dangerous,4,8,,UART5,False,,6.35,2.08,pins fully in,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,J3.2 GND on JC12: 3.3 V shorted to ground
+515,J1/J3 down,left,6,0,JA,dangerous,4,8,,UART5,False,,6.35,2.08,pins fully in,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,J3.2 GND on JA12: 3.3 V shorted to ground
+516,J1/J3 down,right,1,1,JB+JC,dangerous,3,3,,,False,,5.53,2.9,USB device J9 touches port JC,True,PWM=PF1; DIR=PE2; EN=PE3,J3.1 5V on JC2: 5 V on a 3.3 V FPGA pin
+517,J1/J3 down,right,2,1,JB+JC,dangerous,3,3,,,False,,4.13,4.3,SW1 button touches port JB,True,PWM=PD0; DIR=PE3; EN=PF1,J3.1 5V on JC3: 5 V on a 3.3 V FPGA pin
+518,J1/J3 down,right,3,1,JB+JC,dangerous,3,3,,,False,,4.13,4.3,SW1 button touches port JB,True,PWM=PD0; DIR=PD1; EN=PF1,J3.1 5V on JC4: 5 V on a 3.3 V FPGA pin
+519,J2/J4 down,right,5,-1,JB+JC,dangerous,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,J2.1 GND on JB12: 3.3 V shorted to ground
+520,J2/J4 down,right,0,0,JB+JC,dangerous,6,9,,SPI SSI1,False,,6.35,2.08,pins fully in,True,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,J2.5 RESET on JB5: Tiva is held in reset
+521,J2/J4 down,right,1,0,JB+JC,dangerous,4,9,,UART7,False,,6.35,2.08,pins fully in,True,serial data=PE0; PWM=PF2; DIR=PB2; EN=PA3,J2.5 RESET on JB6: RESET button and debugger short 3.3 V to ground
+522,J2/J4 down,right,9,0,JC,dangerous,6,7,,SPI SSI1,False,,4.13,4.3,RESET button touches port JB,True,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,J2.5 RESET on JC5: Tiva is held in reset
+523,J2/J4 down,left,9,0,JA,dangerous,6,7,,SPI SSI1,False,,4.13,4.3,RESET button touches port JXADC,True,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,J2.5 RESET on JA5: Tiva is held in reset
+524,J2/J4 down,right,10,0,JC,dangerous,4,5,,UART7,False,,4.13,4.3,RESET button touches port JB,True,serial data=PE0; PWM=PF2; DIR=PB2; EN=PF3,J2.5 RESET on JC6: RESET button and debugger short 3.3 V to ground
+525,J2/J4 down,left,10,0,JA,dangerous,4,5,,UART7,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PE0; PWM=PF2; DIR=PB2; EN=PF3,J2.5 RESET on JA6: RESET button and debugger short 3.3 V to ground
+526,J2/J4 down,right,11,0,JC,dangerous,3,3,,,False,,5.03,3.4,RESET body touches port JB,True,PWM=PF2; DIR=PB2; EN=PF3,J2.4 PF0 on JC6: pressing SW2 shorts 3.3 V to ground
+527,J2/J4 down,left,11,0,JA,dangerous,3,3,,,False,,5.03,3.4,RESET body touches port JXADC,True,PWM=PF2; DIR=PB2; EN=PF3,J2.4 PF0 on JA6: pressing SW2 shorts 3.3 V to ground
+528,J1/J3 down,right,0,0,JB+JC,dangerous,3,8,,,False,,5.53,2.9,USB device J9 touches port JC,True,PWM=PB4; DIR=PA5; EN=PA6,J3.1 5V on JC7: 5 V on a 3.3 V FPGA pin
+529,J1/J3 down,right,1,0,JB+JC,dangerous,3,7,,,False,,5.53,2.9,USB device J9 touches port JC,True,PWM=PB5; DIR=PA5; EN=PA6,J3.1 5V on JC8: 5 V on a 3.3 V FPGA pin
+530,J1/J3 down,right,2,0,JB+JC,dangerous,4,7,,UART1,False,,5.53,2.9,USB device J9 touches port JC,True,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,J3.1 5V on JC9: 5 V on a 3.3 V FPGA pin
+531,J1/J3 down,right,3,0,JB+JC,dangerous,4,7,,UART1,False,,5.53,2.9,USB device J9 touches port JC,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,J3.1 5V on JC10: 5 V on a 3.3 V FPGA pin
+532,J1/J3 down,left,-5,-1,JXADC,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,J1.1 3V3 on JXADC11: 3.3 V shorted to ground
+533,J1/J3 down,left,-4,1,JXADC,dangerous,3,4,,,True,,3.93,4.5,power switch SW3 touches port JA,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JXADC6: 5 V into the 3.3 V supply of the FPGA board
+534,J1/J3 down,left,-9,1,JXADC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JA,True,,J3.1 5V on JXADC1: 5 V on a 3.3 V FPGA pin
+535,J1/J3 down,left,-4,0,JXADC,dangerous,6,8,,SPI SSI1/3,True,,3.93,4.5,power switch SW3 touches port JA,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,J1.1 3V3 on JXADC6: two 3.3 V regulators connected together; J3.1 5V on JXADC12: 5 V into the 3.3 V supply of the FPGA board
+536,J1/J3 down,left,-5,0,JXADC,dangerous,6,7,,SPI SSI1/3,False,,3.93,4.5,power switch SW3 touches port JA,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,J1.1 3V3 on JXADC5: 3.3 V shorted to ground; J3.1 5V on JXADC11: 5 V shorted to ground
+537,J1/J3 down,left,-4,-1,JXADC,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,J1.1 3V3 on JXADC12: two 3.3 V regulators connected together
+538,J1/J3 down,left,-3,1,JXADC,dangerous,3,4,,,False,,5.53,2.9,USB device J9 touches port JA,True,PWM=PD1; DIR=PD2; EN=PD3,J3.2 GND on JXADC6: 3.3 V shorted to ground
+539,J2/J4 down,left,-4,1,JXADC,dangerous,4,4,QEI1,UART2,False,,4.13,4.3,SW2 button touches port JA,True,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,J4.10 PF4 on JXADC6: pressing SW1 shorts 3.3 V to ground
+540,J1/J3 down,left,-5,1,JXADC,dangerous,3,3,,,False,,3.93,4.5,power switch SW3 touches port JA,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JXADC5: 5 V shorted to ground
+541,J1/J3 down,left,-6,1,JXADC,dangerous,2,2,,,False,,3.93,4.5,power switch SW3 touches port JA,True,PWM=PD0; DIR=PD1,J3.1 5V on JXADC4: 5 V on a 3.3 V FPGA pin
+542,J1/J3 down,left,-7,1,JXADC,dangerous,1,1,,,False,,3.93,4.5,power switch SW3 touches port JA,True,PWM=PD0,J3.1 5V on JXADC3: 5 V on a 3.3 V FPGA pin
+543,J1/J3 down,left,-9,0,JXADC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JA,True,,J3.1 5V on JXADC7: 5 V on a 3.3 V FPGA pin
+544,J1/J3 down,left,-8,1,JXADC,dangerous,0,0,,,False,,3.93,4.5,power switch SW3 touches port JA,True,,J3.1 5V on JXADC2: 5 V on a 3.3 V FPGA pin
+545,J1/J3 down,left,-6,0,JXADC,dangerous,4,5,,UART1,False,,3.93,4.5,power switch SW3 touches port JA,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PD0,J3.1 5V on JXADC10: 5 V on a 3.3 V FPGA pin
+546,J1/J3 down,left,0,1,JXADC+JA,dangerous,3,4,,,False,,5.53,2.9,USB device J9 touches port JA,True,PWM=PF1; DIR=PE1; EN=PE2,J3.1 5V on JA1: 5 V on a 3.3 V FPGA pin
+547,J1/J3 down,left,4,-1,JXADC+JA,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PE4,J1.1 3V3 on JA11: 3.3 V shorted to ground
+548,J1/J3 down,left,5,-1,JXADC+JA,dangerous,4,4,,UART1,False,,3.9,4.53,pin J3.1 touches Basys 3 board,True,serial data=PB0; PWM=PE4; DIR=PB1; EN=PE5,J1.1 3V3 on JA12: two 3.3 V regulators connected together
+549,J2/J4 down,left,0,-1,JXADC+JA,dangerous,4,4,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; PWM=PF0; DIR=PB2; EN=PA2,J2.5 RESET on JXADC11: Tiva is held in reset
+550,J2/J4 down,left,1,-1,JXADC+JA,dangerous,3,4,,UART7,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,serial data=PE0; DIR=PB2; EN=PA3,J2.5 RESET on JXADC12: RESET button and debugger short 3.3 V to ground
+551,J2/J4 down,left,2,-1,JXADC+JA,dangerous,4,4,,SPI SSI0,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,SPI clock=PA2; SPI select=PA3; SPI data=PA4; DIR=PB2,J2.4 PF0 on JXADC12: pressing SW2 shorts 3.3 V to ground
+552,J1/J3 down,left,-7,0,JXADC,dangerous,3,3,,UART1,False,,3.93,4.5,power switch SW3 touches port JA,True,serial data=PB0; PWM=PB5; DIR=PD0,J3.1 5V on JXADC9: 5 V on a 3.3 V FPGA pin
+553,J1/J3 down,left,-8,0,JXADC,dangerous,1,1,,,False,,3.93,4.5,power switch SW3 touches port JA,True,PWM=PB5,J3.1 5V on JXADC8: 5 V on a 3.3 V FPGA pin
+554,J1/J3 down,left,-3,0,JXADC,dangerous,4,8,,UART5,False,,5.53,2.9,USB device J9 touches port JA,True,serial data=PE4; PWM=PE5; DIR=PB1; EN=PB4,J3.2 GND on JXADC12: 3.3 V shorted to ground
+555,J1/J3 down,left,1,1,JXADC+JA,dangerous,3,3,,,False,,5.53,2.9,USB device J9 touches port JA,True,PWM=PF1; DIR=PE2; EN=PE3,J3.1 5V on JA2: 5 V on a 3.3 V FPGA pin
+556,J1/J3 down,left,2,1,JXADC+JA,dangerous,3,3,,,False,,4.13,4.3,SW1 button touches port JXADC,True,PWM=PD0; DIR=PE3; EN=PF1,J3.1 5V on JA3: 5 V on a 3.3 V FPGA pin
+557,J1/J3 down,left,3,1,JXADC+JA,dangerous,3,3,,,False,,4.13,4.3,SW1 button touches port JXADC,True,PWM=PD0; DIR=PD1; EN=PF1,J3.1 5V on JA4: 5 V on a 3.3 V FPGA pin
+558,J2/J4 down,left,5,-1,JXADC+JA,dangerous,3,3,,,False,,3.9,4.53,pin J4.1 touches Basys 3 board,True,PWM=PB7; DIR=PB6; EN=PA4,J2.1 GND on JXADC12: 3.3 V shorted to ground
+559,J2/J4 down,left,0,0,JXADC+JA,dangerous,6,9,,SPI SSI1,False,,6.35,2.08,pins fully in,True,SPI clock=PF2; SPI select=PF3; SPI data=PF0; PWM=PC4; DIR=PB2; EN=PE0,J2.5 RESET on JXADC5: Tiva is held in reset
+560,J2/J4 down,left,1,0,JXADC+JA,dangerous,4,9,,UART7,False,,6.35,2.08,pins fully in,True,serial data=PE0; PWM=PF2; DIR=PB2; EN=PA3,J2.5 RESET on JXADC6: RESET button and debugger short 3.3 V to ground
+561,J1/J3 down,left,0,0,JXADC+JA,dangerous,3,8,,,False,,5.53,2.9,USB device J9 touches port JA,True,PWM=PB4; DIR=PA5; EN=PA6,J3.1 5V on JA7: 5 V on a 3.3 V FPGA pin
+562,J1/J3 down,left,1,0,JXADC+JA,dangerous,3,7,,,False,,5.53,2.9,USB device J9 touches port JA,True,PWM=PB5; DIR=PA5; EN=PA6,J3.1 5V on JA8: 5 V on a 3.3 V FPGA pin
+563,J1/J3 down,left,2,0,JXADC+JA,dangerous,4,7,,UART1,False,,5.53,2.9,USB device J9 touches port JA,True,serial data=PB0; PWM=PB5; DIR=PA6; EN=PA7,J3.1 5V on JA9: 5 V on a 3.3 V FPGA pin
+564,J1/J3 down,left,3,0,JXADC+JA,dangerous,4,7,,UART1,False,,5.53,2.9,USB device J9 touches port JA,True,serial data=PB0; PWM=PB5; DIR=PB1; EN=PA7,J3.1 5V on JA10: 5 V on a 3.3 V FPGA pin
+565,J1/J3 down,right,5,1,JB+JC,dangerous,3,4,,,True,,4.13,4.3,SW1 button touches port JB,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JC6: 5 V into the 3.3 V supply of the FPGA board
+566,J2/J4 down,right,14,0,JC,dangerous,0,0,,,False,,4.13,4.3,RESET button touches port JC,True,,J2.1 GND on JC6: 3.3 V shorted to ground
+567,J2/J4 down,left,14,0,JA,dangerous,0,0,,,False,,4.13,4.3,RESET button touches port JA,True,,J2.1 GND on JA6: 3.3 V shorted to ground
+568,J2/J4 down,right,5,1,JB+JC,dangerous,4,4,QEI1,UART2,False,,4.13,4.3,RESET button touches port JB,True,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,J4.10 PF4 on JC6: pressing SW1 shorts 3.3 V to ground
+569,J1/J3 down,right,5,0,JB+JC,dangerous,6,8,,SPI SSI1/3,True,,6.35,2.08,pins fully in,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,J1.1 3V3 on JC6: two 3.3 V regulators connected together; J3.1 5V on JC12: 5 V into the 3.3 V supply of the FPGA board
+570,J1/J3 down,right,4,1,JB+JC,dangerous,3,3,,,False,,4.13,4.3,SW1 button touches port JB,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JC5: 5 V shorted to ground
+571,J1/J3 down,right,4,0,JB+JC,dangerous,6,7,,SPI SSI1/3,False,,6.35,2.08,pins fully in,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,J1.1 3V3 on JC5: 3.3 V shorted to ground; J3.1 5V on JC11: 5 V shorted to ground
+572,J1/J3 down,left,5,1,JXADC+JA,dangerous,3,4,,,True,,4.13,4.3,SW1 button touches port JXADC,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JA6: 5 V into the 3.3 V supply of the FPGA board
+573,J2/J4 down,left,5,1,JXADC+JA,dangerous,4,4,QEI1,UART2,False,,4.13,4.3,RESET button touches port JXADC,True,serial data=PD6; ENC A=PC5; ENC B=PC6; DIR=PC7,J4.10 PF4 on JA6: pressing SW1 shorts 3.3 V to ground
+574,J1/J3 down,left,5,0,JXADC+JA,dangerous,6,8,,SPI SSI1/3,True,,6.35,2.08,pins fully in,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PE4; DIR=PB0; EN=PB1,J1.1 3V3 on JA6: two 3.3 V regulators connected together; J3.1 5V on JA12: 5 V into the 3.3 V supply of the FPGA board
+575,J1/J3 down,left,4,1,JXADC+JA,dangerous,3,3,,,False,,4.13,4.3,SW1 button touches port JXADC,True,PWM=PD0; DIR=PD1; EN=PD2,J3.1 5V on JA5: 5 V shorted to ground
+576,J1/J3 down,left,4,0,JXADC+JA,dangerous,6,7,,SPI SSI1/3,False,,6.35,2.08,pins fully in,True,SPI clock=PD0; SPI select=PD1; SPI data=PD2; PWM=PB5; DIR=PB0; EN=PB1,J1.1 3V3 on JA5: 3.3 V shorted to ground; J3.1 5V on JA11: 5 V shorted to ground

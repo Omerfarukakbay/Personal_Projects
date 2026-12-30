@@ -12,7 +12,7 @@ mkdir -p build
 yosys -q -l build/yosys.log -p "read_verilog -Irtl $(echo rtl/*.v); \
    synth_xilinx -flatten -abc9 -arch xc7 -top hil_top; stat -tech xilinx; write_json build/hil.json"
 "$XC/bin/nextpnr-xilinx" --device $PART --chipdb "$CHIP" -o xdc=constraints/basys3.xdc -o fasm=build/hil.fasm \
-   --json build/hil.json --freq 100 --seed "${SEED:-1}" --report build/timing.json ${NPNR_ARGS:-} \
+   --json build/hil.json --freq 100 --seed "${SEED:-3}" --report build/timing.json ${NPNR_ARGS:-} \
    -l build/nextpnr.log -q
 "$XC/bin/fasm2frames" --part $PART --db-root "$DB" build/hil.fasm > build/hil.frames
 "$XC/bin/xc7frames2bit" --part_file "$DB/$PART/part.yaml" --part_name $PART \

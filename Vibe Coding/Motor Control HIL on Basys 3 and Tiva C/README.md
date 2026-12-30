@@ -2,12 +2,14 @@
 
 **The FPGA is the motor, the microcontroller is the controller. Two boards, one closed loop, checked bit for bit against simulation.**
 
-[▶ Watch the 3-minute video](video/motor_hil.mp4) (narrated; open the link, then *View raw* or download)
+![Monitor picture drawn by the FPGA](docs/images/monitor.png)
 
-![Live dashboard on the real boards](docs/images/dashboard.png)
+*The FPGA draws this picture itself on a VGA monitor. A jammed rotor was recognised and switched off after 258 ms (picture computed from the Verilog with recorded hardware data).*
+
+[▶ Video of the first version](video/motor_hil.mp4) (3 minutes; it shows the USB mode, before the boards were plugged together. A longer one is planned.)
 
 > **This is a vibe-coding project.** The code, tests, documentation and video were written by an AI (Claude Opus 5.6 in Claude Code),
-> working on its own on the connected boards after one short briefing by Ömer Faruk Akbay. It extends the hand-written FPGA projects
+> working on its own on the connected boards after short briefings by Ömer Faruk Akbay, who also had the idea of plugging the boards together directly. It extends the hand-written FPGA projects
 > in this repository ([UART](../../Embedded%20Systems/UART%20Echo%20on%20Basys%203%20FPGA), [MAC and dot16](../../Embedded%20Systems/MAC%20and%20Dot16%20on%20Basys%203%20FPGA)).
 > All hardware numbers below were measured on the two real boards; what was only simulated is marked as such.
 
@@ -21,7 +23,15 @@ real-time simulator: *hardware-in-the-loop* (HIL) testing. This project builds a
 - **Basys 3 (Artix-7, Verilog):** solves the equations of a 24 V DC motor in 1 µs steps, including PWM ripple, friction, load, a
   4096-count encoder, a 12-bit current sensor with noise, and faults that can be switched on.
 - **Tiva C LaunchPad (Cortex-M4F, bare-metal C):** controls position, speed and current at 10 kHz and must recognise every fault.
-- **PC (Python):** passes the messages between the boards, runs the test campaign and shows a live dashboard.
+- **PC (Python):** runs the test campaign and shows a live dashboard. In real-time operation it is not needed.
+
+There are two ways to run it:
+
+| | Direct link (real time) | USB lockstep (exact) |
+|---|---|---|
+| Connection | Tiva C plugged straight into Pmod JC, no wires | both boards on USB, the PC forwards the messages |
+| Speed | real time, 10,000 control periods per second | 20 to 40 times slower |
+| Good for | real signals, timing, long runs | comparing every single bit with the simulation |
 
 ```mermaid
 flowchart LR
@@ -38,7 +48,30 @@ flowchart LR
   CUR -->|"STEP frame: duty"| PC --> PWM
 ```
 
-## Results
+## Results over the direct link (real time)
+
+**9 of 9 scenarios pass. In a 2-minute endurance run with changing speed and load, 1,206,138 control periods ran without one damaged message or lost encoder count.**
+
+| Scenario | Measured | Limit | Largest speed difference to the simulation |
+|---|---|---|---|
+| Speed step to 200 rad/s, then 4 A load | 0.86 % overshoot, settled in 31.6 ms, load recovered in 8.9 ms | 5 %, 60 ms, 20 ms | 1.2 rad/s |
+| Hot winding (resistance +40 %) | 0.89 % overshoot, settled in 31.9 ms | 5 %, 60 ms | 1.1 rad/s |
+| Current step to 5 A, rotor held | 90 % after 0.4 ms, 2.1 % overshoot | 1 ms, 10 % | |
+| Position, two turns | settled in 108.5 ms, no overshoot | 130 ms, 4 counts | 1.7 rad/s |
+| Fault: encoder cable cut | ENCODER, bridge off after 9.3 ms | 30 ms | 1.3 rad/s |
+| Fault: encoder line A stuck | ENCODER, 9.3 ms | 30 ms | 1.4 rad/s |
+| Fault: current sensor dead | SENSOR, 11.1 ms | 50 ms | 9.0 rad/s (without current feedback the loop oscillates, small timing differences grow) |
+| Fault: rotor jammed | STALL, 257.7 ms | 300 ms | 1.4 rad/s |
+| Fault: supply drops to 14 V | UNDERVOLT, within one period | 1 ms | 1.7 rad/s |
+
+![Measured in real time and simulated](docs/images/direct_speed.png)
+
+**Checked from outside with a logic analyzer** (24 MHz, 5,000 control periods): control period 100.01 µs (99.75 to 100.25), PWM 20.00 kHz, sampling 1.0 µs after the centre of the PWM pulse and constant to 0.3 µs,
+interrupt 19 to 21 µs of the 100 µs available. After the decisive sample the bridge is off in 18 µs, and no further PWM pulse follows:
+
+![Logic analyzer recording of a shutdown](docs/images/logic_fault.png)
+
+## Results over USB (bit-exact)
 
 **13 of 13 scenarios pass on the hardware. 22,600 control periods (2.26 million motor steps), 0 differences between the boards and the simulation.**
 
@@ -56,7 +89,7 @@ sensor values, and the controller's duty, state, faults, speed estimate and refe
 | Fault: encoder cable breaks | detected within: 9.20 ms | <= 30 ms | 1200 / 1200 |
 | Fault: encoder line A stuck low | detected within: 9.20 ms | <= 30 ms | 1200 / 1200 |
 | Fault: current sensor dead | detected within: 11.30 ms | <= 50 ms | 1200 / 1200 |
-| Fault: rotor jammed | detected within: 261.30 ms | <= 300 ms | 4000 / 4000 |
+| Fault: rotor jammed | detected within: 257.90 ms | <= 300 ms | 4000 / 4000 |
 | Fault: supply drops to 14 V | detected within: 0.00 ms | <= 1 ms | 1000 / 1000 |
 | Fault: current sensor offset at start-up | detected within: 6.40 ms | <= 10 ms | 200 / 200 |
 | Speed step again, over a damaged serial link | overshoot: 0.72 %<br>settling to 2 %: 32.10 ms<br>steady-state error: 0.07 rad/s<br>speed dip at 4 A load: 25.45 rad/s<br>load recovery to 2 %: 8.70 ms | <= 5 %<br><= 60 ms<br><= 0.5 rad/s<br><= 40 rad/s<br><= 20 ms | 2000 / 2000 |
@@ -65,19 +98,44 @@ sensor values, and the controller's duty, state, faults, speed estimate and refe
 
 | | |
 |---|---|
-| FPGA resources | 2571 LUT positions (12 %), 1423 flip-flops, 3 DSP48E1 (the motor needs 1), 0 block RAM |
-| FPGA timing | 139.6 MHz possible, 100 MHz needed (estimate by nextpnr, not Vivado sign-off) |
+| FPGA resources | 5540 LUT positions (27 %), 2544 flip-flops, 11 DSP48E1 (the motor needs 1), 14 of 50 block RAMs (monitor and recorder) |
+| FPGA timing | 119 MHz possible, 100 MHz needed (estimate by nextpnr, not Vivado sign-off) |
 | Motor step | 21 of 100 clock cycles |
-| Control step on the Tiva C | at most 592 cycles = 7.4 µs of the 100 µs available |
-| Firmware size | 5.5 KB flash, 0.5 KB static RAM |
+| Control step on the Tiva C | at most 606 cycles = 7.6 µs of the 100 µs available |
+| Firmware size | 6.7 KB flash, 0.5 KB static RAM |
 | Fixed-point error of the motor model | 11 mA and 0.07 rad/s against double-precision RK4 |
 | FPGA alone, random commands, faults and motors | 600,000 motor steps, 0 differences |
 
 ## How it works
 
+### Plugged together without wires
+
+The Tiva C has pins, the Basys 3 has sockets with the same spacing. A small physical simulation ([`connect/`](connect/)) tried all 576 ways to plug them together and checked
+collisions, voltages and usable signals: **14 work, 188 would put 5 V on the FPGA or short something.** The project uses position 1.
+
+![Connection guide](docs/images/connect.png)
+
+| Signal | Tiva C | Basys 3 | Direction |
+|---|---|---|---|
+| PWM, 20 kHz | PB6 | JC8 (M19) | Tiva → FPGA |
+| Direction | PB7 | JC9 (P17) | Tiva → FPGA |
+| Bridge enable | PC7 | JC2 (M18) | Tiva → FPGA |
+| SAMPLE: "measure now", its pulse width also carries the controller state | PA4 | JC7 (L17) | Tiva → FPGA |
+| Encoder A, B | PC5, PC6 | JC4 (P18), JC3 (N17) | FPGA → Tiva |
+| Current and supply voltage, 10 Mbaud with CRC-8 | PD6 | JC1 (K17) | FPGA → Tiva |
+
+> **Power order: Tiva C first, Basys 3 last. When switching off: Basys 3 first.** PB3 and PE0 of the Tiva touch the 3.3 V of the Basys 3. If only the Basys 3 is on, current flows into the unpowered Tiva through these pins.
+> PC4 and PF0 touch ground, so the firmware must never use these four pins as outputs. Another program on the Tiva may do that: **unplug the boards before flashing something else.**
+
+### The monitor ([`rtl/vga_scope.v`](rtl/vga_scope.v))
+
+800 x 600 at 72 Hz, drawn by the FPGA without a processor: two curves with the smallest and largest value of every column (so the PWM ripple is visible), a rotor, numbers and the diagnosis that the Tiva reports.
+Switches SW0 to SW7 or a click with a USB mouse break something; SW8 and SW9 change the time scale.
+
+
 ### The exact loop over USB (lockstep)
 
-There are no wires between the boards. Each message advances the motor by exactly one control period of 100 µs, then the FPGA waits.
+In this mode each message advances the motor by exactly one control period of 100 µs, then the FPGA waits.
 USB delays therefore cannot change the result, and every run can be repeated exactly. The price: motor time runs roughly 20 to 40 times slower
 than real time (250 to 500 control periods per second).
 
@@ -110,6 +168,9 @@ broken: if the encoder stands still it is the encoder, otherwise it is reported 
 
 ## Mistakes the test bench found
 
+**A broken encoder sometimes got the wrong name.** Only the real-time runs showed it: the controller asked "did the encoder move?" at fixed 5 ms marks, so depending on the moment of the failure
+it reported a sensor fault instead of an encoder fault (12 to 16 % of the moments at 200 and 300 rad/s, in simulation). Now it measures the time since the last movement: 300 of 300 moments are named correctly ([`host/check_phase.py`](host/check_phase.py)).
+
 **A dead current sensor was not noticed.** The first version required 10 ms of disagreement *in a row*. But without current feedback the
 loop oscillates, the disagreement keeps crossing zero, and each crossing reset the counter, while up to 28 A flowed. Now the counter counts back
 one step instead of restarting, and the threshold grows with the current. In simulation with random motors, detection rose from 9 of 60 (new threshold, old counter) to 40 of 40, with 0 false alarms in 80 healthy runs.
@@ -122,8 +183,8 @@ this delay during every ramp. Delaying the reference by the same time reduced th
 ## Limits
 
 - **No real motor was driven.** The motor is a model with constant parameters; heating, saturation and cogging are not included.
-- **The wired mode has not been tested with wires.** The FPGA side passes its simulation (PWM in, encoder and SPI out). The firmware side was
-  only checked without a motor connected: it runs, detects the missing encoder and stops when the PC goes silent.
+- **The direct link was tested for minutes, not days,** on one pair of boards.
+- **The FPGA is loaded over USB** and forgets the design when it is switched off.
 - **Detection takes time.** With a cut encoder the motor can still speed up strongly during the 9 ms before shutdown (from 1430 to about 3180 rpm in one live run),
   and with a dead current sensor 28 A flow before the bridge opens. A real drive also needs a hardware overcurrent switch-off.
 - A dead current sensor is only noticed once current flows. At very low load it can stay hidden.
@@ -136,7 +197,9 @@ Linux, Basys 3 and EK-TM4C123GXL connected by USB (Tiva: DEBUG port).
 scripts/get_tools.sh                                  # FPGA tools and Python packages into .tools/
 scripts/load_fpga.sh                                  # prebuilt bitstream, volatile
 make -C firmware flash                                # build and flash the controller
-.tools/venv/bin/python host/run_tests.py              # all 13 scenarios on the boards, about 1 minute
+.tools/venv/bin/python host/run_tests.py              # USB lockstep: all 13 scenarios, about 1 minute
+.tools/venv/bin/python host/run_direct.py             # direct link: 9 scenarios and an endurance run (SW15 up, SW0 to SW7 down)
+.tools/venv/bin/python host/measure.py                # timing with a logic analyzer (needs sigrok-cli; cables: connection guide above)
 .tools/venv/bin/python host/live.py                   # dashboard: http://localhost:8790
 ```
 
@@ -150,40 +213,24 @@ scripts/sim.sh                                        # Verilog simulations (Ver
 
 Rebuild the bitstream with `scripts/build_fpga.sh` (Yosys, nextpnr, Project X-Ray; no Vivado). `create_clock` and the pins are in [`constraints/basys3.xdc`](constraints/basys3.xdc).
 
-On the board: the display shows the speed in rpm, LD15 to LD8 the current (2 A each), LD7 to LD4 the active faults, LD3 wired mode, LD2 bridge on, LD1 link, LD0 heartbeat.
+On the board: the display shows the speed in rpm, LD15 to LD8 the current (2 A each), LD7 to LD4 the active faults, LD3 direct link, LD2 bridge on, LD1 link, LD0 heartbeat.
 The Tiva's LED is blue (idle), cyan (calibrating), green (running) or red (fault).
 
-## Wired mode (prepared, for later)
-
-With nine jumper wires the loop runs in real time: real PWM, encoder and SPI signals. Both boards use 3.3 V.
-**Connect the wires with both boards switched off, ground first.** Then set SW15 of the Basys 3 to 1 and send the parameter `HW_MODE = 1` to the Tiva C.
-
-| Signal | Tiva C pin | Basys 3 Pmod JA | Direction |
-|---|---|---|---|
-| PWM (M0PWM0) | PB6 | JA1 (J1) | Tiva → FPGA |
-| DIR | PE4 | JA2 (L2) | Tiva → FPGA |
-| EN | PE5 | JA3 (J2) | Tiva → FPGA |
-| Encoder A (PhA1) | PC5 | JA4 (G2) | FPGA → Tiva |
-| Encoder B (PhB1) | PC6 | JA7 (H1) | FPGA → Tiva |
-| SPI clock (SSI0Clk) | PA2 | JA8 (K2) | Tiva → FPGA |
-| SPI chip select (SSI0Fss) | PA3 | JA9 (H2) | Tiva → FPGA |
-| SPI data (SSI0Rx) | PA4 | JA10 (G3) | FPGA → Tiva |
-| Ground | GND | JA5 or JA11 | |
-
-Leave PD0 of the LaunchPad unused: it is connected to PB6 through resistor R9. In wired mode the supply voltage is assumed to be 24 V, so the undervoltage test needs lockstep mode.
+**Without a PC:** plug the boards together, SW15 up, load the FPGA once, then press SW1 on the Tiva C. The first press starts the motor at 100 rad/s, further presses change the speed, after a fault it clears and restarts, and holding it for a second stops the motor.
 
 ## Files
 
 | Path | Content |
 |---|---|
-| `rtl/` | Verilog: motor, PWM, encoder, ADC, SPI, UART, framing, top level |
+| `rtl/` | Verilog: motor, PWM, encoder, ADC, direct link, recorder, monitor, mouse, UART, framing, top level |
+| `connect/` | Physical simulation of all 576 plug positions, results, 3D viewer (`viewer.html`) |
 | `sim/` | Testbenches and the generator for random UART conversations (bad CRCs, repeats, cut-off frames, faults) |
 | `firmware/` | Tiva C: `control.c` (controller), `main.c` (drivers), start-up code, linker script |
 | `host/hil/` | Python: bit-exact motor model, PC build of the controller, serial links, scenarios |
 | `host/` | Test campaign, dashboard, single-board checks, figures |
 | `results/` | Hardware logs of every scenario and `summary.json` |
 | `prebuilt/` | Bitstream and firmware used for these results |
-| `video/` | The video and the scripts that made it |
+| `video/` | The video, the scripts that made it, and recordings for the next one (`material/`) |
 
 ---
 

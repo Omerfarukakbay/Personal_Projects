@@ -35,6 +35,7 @@ def worker():
     if not SIL:
         from hil.link import Fpga, Tiva
         fpga, tiva = Fpga(), Tiva()
+        fpga.write("USB_MODE", 1); tiva.param("HW_MODE", 0)
 
     def apply(tgt, name, val):
         (twin_c.param if tgt == "c" else twin_p.write)(name, val)

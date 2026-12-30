@@ -54,5 +54,23 @@ def main():
     ax[0].set_ylabel("motor current (A)")
     f.savefig(out / "dead_sensor.png", dpi=150); plt.close(f)
 
+    # ---- direct link
+    D = np.load(root / "results/direct_speed.npz"); t = ms(D["w"])
+    f, ax = plt.subplots(2, 1, figsize=(8, 4.8), sharex=True, layout="constrained")
+    for a, k, c, ttl in ((ax[0], "w", S1, "Speed (rad/s), real time over the direct link"), (ax[1], "i", S2, "Motor current (A)")):
+        a.plot(t, D[k], color=c, label="measured in the FPGA"); a.plot(t, D["sim_" + k], color=T1, lw=1, ls=(0, (4, 3)), label="simulation"); a.set(title=ttl)
+    ax[0].legend(frameon=False, loc="lower right", labelcolor=T2); ax[1].set(xlabel="time after the bridge is switched on (ms)")
+    f.savefig(out / "direct_speed.png", dpi=150); plt.close(f)
+
+    z = np.load(root / "results/logic_fault.npz"); d = z["d"]; tt = np.arange(len(d)) / 24.0; flt = np.argmax(d >> 6 & 1); smp = (d >> 2 & 1).astype(int)
+    first = [k for k in np.where(np.diff(smp) == 1)[0] + 1 if k < flt][-1]; tt = tt - tt[first]
+    f, ax = plt.subplots(figsize=(9, 4), layout="constrained"); names = ["PWM", "SAMPLE", "interrupt", "control step", "bridge enable", "fault flag"]
+    for r, ch in enumerate((0, 2, 3, 5, 4, 6)):
+        ax.plot(tt, (d >> ch & 1) * .7 + (5 - r), color=S1 if r < 4 else S2, lw=1.3, drawstyle="steps-post")
+    off = tt[np.where(np.diff((d >> 4 & 1).astype(int)) == -1)[0][0] + 1]
+    ax.axvline(0, color=T2, lw=1, ls=(0, (4, 3))); ax.axvline(off, color=T2, lw=1, ls=(0, (4, 3)))
+    ax.set(xlim=(-230, 130), yticks=[5.35 - r for r in range(6)], yticklabels=names, xlabel="time after the decisive sample (µs)", title=f"Logic analyzer: broken encoder recognised, bridge off {off:.0f} µs after the sample"); ax.grid(False)
+    f.savefig(out / "logic_fault.png", dpi=150); plt.close(f)
+
 
 if __name__ == "__main__": main()

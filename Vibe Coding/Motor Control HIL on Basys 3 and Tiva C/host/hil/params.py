@@ -35,8 +35,8 @@ class Motor:
 
 # register address of each coefficient in the FPGA
 REG = dict(CTRL=0x00, KV=0x01, KR=0x02, KE=0x03, KT=0x04, KB=0x05, KTH=0x06,
-           ILOAD=0x07, ICOUL=0x08, VBUS=0x09, FAULT=0x0A, NOISE=0x0B, ID=0x0F)
-ID_VALUE = 0x48494C31  # "HIL1"
+           ILOAD=0x07, ICOUL=0x08, VBUS=0x09, FAULT=0x0A, NOISE=0x0B, ID=0x0F, TRACE=0x10, EV_AT=0x11, EV_VALUE=0x12, USB_MODE=0x13)
+ID_VALUE = 0x48494C32  # "HIL2"
 
 # FPGA fault-injection bits
 F_ENC_FREEZE, F_ENC_A_STUCK, F_ADC_ZERO, F_ADC_OFFSET = 1, 2, 4, 8

@@ -78,3 +78,19 @@ def unpack_truth(p):
 def unpack_telem(p):
     """-> state, faults (u8), cycles (u16), speed, current reference, speed reference (float32)"""
     return struct.unpack("<BBHfff", p)
+
+
+# recorder and status of the direct link
+READ, TRACE, FSTAT = 0x03, 0x85, 0x86          # FPGA
+STATS, STATS_R = 0x14, 0x94                    # Tiva
+
+
+def unpack_fstat(p):
+    """-> dict: mode flags, switches, samples taken, reaction time (0.1 ms), recorded periods, report from the Tiva"""
+    fl, sw, n, react, cnt, st = struct.unpack("<BBIHHH", p)
+    return dict(wired=fl & 1, bridge=fl >> 1 & 1, tiva_up=fl >> 2 & 1, mouse=fl >> 3 & 1, switches=sw, samples=n, react=react,
+                recorded=cnt, fresh=st >> 12 & 1, state=st >> 10 & 3, mode=st >> 8 & 3, faults=st & 255)
+
+
+def unpack_stats(p):
+    return dict(zip(("periods", "bad", "max_cycles", "pos", "iadc", "vbus"), struct.unpack("<IIHHhH", p)))

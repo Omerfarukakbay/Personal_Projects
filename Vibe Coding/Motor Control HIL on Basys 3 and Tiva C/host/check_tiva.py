@@ -8,7 +8,7 @@ n = int(sys.argv[1]) if len(sys.argv) > 1 else 3000
 baud = int(sys.argv[2]) if len(sys.argv) > 2 else 921600
 rnd = random.Random(3); t, c = Tiva(baud=baud), Controller()
 def par(k, v): t.param(k, v); c.param(k, v)
-par("RESET", 0); par("ENABLE", 1); par("I_MAX", 9.5)
+t.param("HW_MODE", 0); par("RESET", 0); par("ENABLE", 1); par("I_MAX", 9.5)
 pos = v = 0.0; bad = 0; cyc = []; seen = set(); t0 = time.time()
 for k in range(1, n + 1):
     if k % 400 == 0:

@@ -25,6 +25,7 @@
 #define EMF_DIFF     40.0f                /* rad/s between encoder and back-EMF speed ... */
 #define EMF_DIFF_A   8.0f                 /* ... plus this per ampere: R is only known to about 40 % */
 #define EMF_TICKS    80u                  /* 8 ms net above the limit */
+#define STILL_TICKS  50u                  /* 5 ms without encoder movement */
 #define STALL_TICKS  2500u                /* 250 ms at the current limit without moving */
 #define CALIB_TICKS  64u
 #define CALIB_MAX_A  0.75f
@@ -164,12 +165,12 @@ static uint8_t supervise(ctrl_t *c, uint16_t vbus_mv)
     c->w_filt   += 0.03f * (c->w - c->w_filt);
     c->i_filt   += 0.03f * (absf(c->i) - c->i_filt);
 
-    /* did the encoder move by more than a jitter in the last 5 ms? */
-    if (++c->t_mark >= 50u) {
-        int32_t d = c->cnt - c->cnt_mark;
-        c->moved = d > 2 || d < -2;
-        c->cnt_mark = c->cnt; c->t_mark = 0;
-    }
+    /* Did the encoder move by more than a jitter in the last 5 ms? The time runs from the last real
+     * movement: checking at fixed 5 ms marks named a broken encoder wrongly if it failed just after a mark. */
+    int32_t d = c->cnt - c->cnt_mark;
+    if (d > 2 || d < -2) { c->cnt_mark = c->cnt; c->t_mark = 0; }
+    else if (c->t_mark < STILL_TICKS) c->t_mark++;
+    c->moved = c->t_mark < STILL_TICKS;
     if (absf(c->emf_filt - c->w_filt) > EMF_DIFF + EMF_DIFF_A * c->i_filt) {
         if (++c->t_emf >= EMF_TICKS) f |= c->moved ? FLT_SENSOR : FLT_ENCODER;
     } else if (c->t_emf > 0u) c->t_emf--;        /* leaky: with a dead current sensor the loop

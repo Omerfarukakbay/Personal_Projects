@@ -7,4 +7,5 @@
 `define KTH0 18'd43748
 `define ICOUL0 25'd26214
 `define VBUS0 16'd24000
-`define HIL_ID 32'h48494C31
+`define KV14 18'd9395
+`define HIL_ID 32'h48494C32

@@ -17,6 +17,7 @@ if not sil_only:
     from hil.link import Fpga, Tiva
     fpga, tiva = Fpga(), Tiva()
     assert fpga.write("ID", 0) == ID_VALUE, "the FPGA does not run this design"
+    fpga.write("USB_MODE", 1); tiva.param("HW_MODE", 0)      # lockstep, whatever SW15 says
 summary, all_ok = [], True
 for sc in SCENARIOS:
     if names and sc.key not in names:

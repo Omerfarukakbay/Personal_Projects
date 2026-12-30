@@ -1,0 +1,11 @@
+{
+ "events_seconds": {
+  "target": 1.2,
+  "load": 4.23,
+  "encoder": 9.28,
+  "restart": 13.29,
+  "jam": 16.54,
+  "stall": 25.41,
+  "end": 29.91
+ }
+}

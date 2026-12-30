@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-30 02:20",
+ "steady": {
+  "seconds": 0.5,
+  "activity": {
+   "PWM": 9999,
+   "DIR": 0,
+   "SAMPLE": 5000,
+   "INTERRUPT": 5000,
+   "EN": 0,
+   "STEP": 5000,
+   "FAULT": 0,
+   "TENTH": 500
+  },
+  "pwm_kHz": 19.9985,
+  "pwm_duty_%": [
+   49.0,
+   51.5
+  ],
+  "sample_after_pulse_centre_us": [
+   0.98,
+   1.04,
+   1.27
+  ],
+  "control_period_us": [
+   99.75,
+   100.01,
+   100.25
+  ],
+  "reports": 294,
+  "bad_reports": 0,
+  "last_report": [
+   2,
+   1,
+   0
+  ],
+  "interrupt_us": [
+   19.17,
+   19.41,
+   21.08
+  ],
+  "control_step_us": [
+   5.54,
+   5.76,
+   7.38
+  ],
+  "speed_loop_Hz": 999.93
+ },
+ "encoder_cut": {
+  "seconds": 0.5,
+  "activity": {
+   "PWM": 3791,
+   "DIR": 0,
+   "SAMPLE": 5000,
+   "INTERRUPT": 5000,
+   "EN": 0,
+   "STEP": 5000,
+   "FAULT": 1,
+   "TENTH": 500
+  },
+  "pwm_kHz": 19.9985,
+  "pwm_duty_%": [
+   42.5,
+   97.08
+  ],
+  "sample_after_pulse_centre_us": [
+   0.98,
+   1.03,
+   1.25
+  ],
+  "control_period_us": [
+   99.75,
+   100.01,
+   100.25
+  ],
+  "reports": 294,
+  "bad_reports": 0,
+  "last_report": [
+   3,
+   1,
+   2
+  ],
+  "interrupt_us": [
+   16.21,
+   17.46,
+   21.29
+  ],
+  "control_step_us": [
+   2.58,
+   3.81,
+   7.67
+  ],
+  "speed_loop_Hz": 999.93,
+  "fault_flag_to_bridge_off_us": -0.33,
+  "sample_to_bridge_off_us": 18.21,
+  "pwm_edges_after_bridge_off": 0
+ }
+}
