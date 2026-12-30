@@ -1,0 +1,5 @@
+300 wheel 45
+1300 move 430 524
+2000 click
+7600 click
+8300 end
