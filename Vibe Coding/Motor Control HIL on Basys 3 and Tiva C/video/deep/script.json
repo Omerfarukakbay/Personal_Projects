@@ -1,0 +1,74 @@
+[
+{"id":"01_intro","chapter":"What this is","lines":[
+ "This project is a test bench for motor controllers. It consists of two small boards that are plugged directly into each other: a Basys 3 with an FPGA, and a Tiva C with a microcontroller.",
+ "The unusual part is this: there is no motor. The FPGA calculates, one million times per second, how a real motor would behave. The microcontroller believes that it controls a real machine.",
+ "The code was written by an A.I., Claude, in a vibe coding project for Ömer Faruk Akbay. This video explains which part does which job, how it works, and what was really measured."],
+ "visual":"Title. Then two board shapes sliding together (positions from connect/boards.py). Then 'no motor' idea: motor symbol dissolves into equations inside the FPGA."},
+{"id":"02_why","chapter":"Why test without a motor","lines":[
+ "Imagine you write software for an electric drive, and you make one mistake: a wrong sign, or a missing check. With a real motor, the current rises until something burns.",
+ "Some failures you want to test on purpose: a broken encoder cable, a jammed rotor, a dead current sensor. On real hardware, every such test is expensive and dangerous, and it never happens twice in exactly the same way.",
+ "That is why the car and aerospace industries use hardware in the loop testing. The controller is real. The machine around it is simulated, so fast that the controller cannot tell the difference."],
+ "visual":"Left: real motor path with a wrong sign, current curve running away. Right: list of faults. Then a loop diagram: real controller <-> simulated machine."},
+{"id":"03_map","chapter":"Who does what","lines":[
+ "Let us look at the loop. The microcontroller sends three signals: a P.W.M. signal that sets the voltage, a direction, and an enable signal that switches the power stage on.",
+ "The FPGA reads these signals, calculates the motor, and answers like real sensors would. Two encoder lines report the rotation. A serial line reports the measured current and the supply voltage.",
+ "One round takes one hundred microseconds. So the controller corrects the motor ten thousand times per second. A computer is only needed for the tests. In normal operation, the two boards run alone."],
+ "visual":"Block diagram that builds up signal by signal with the pin names from the README table 'Plugged together without wires'. A dot runs round the loop."},
+{"id":"04_plug","chapter":"Plugging two boards together","lines":[
+ "The Tiva C has pins. The Basys 3 has sockets with the same spacing. So can you simply plug them together? You can, but most positions are wrong, and some would destroy the FPGA, because one pin of the Tiva carries five volts.",
+ "So all five hundred and seventy six possible positions were simulated first. For each one, a program pushed the two boards together until something touched, and then checked every single contact.",
+ "One hundred and eighty eight positions are dangerous. Three hundred have too few signals. In seventy four, a button gets pressed. Only fourteen work.",
+ "In the chosen position, the Tiva stands upright in the port called J C. One rule remains: the Tiva must get its power first, because two of its pins touch the supply of the other board."],
+ "visual":"Animate positions sliding past (use connect/positions.json and the geometry of connect/viewer_template.html), counters 14 / 74 / 300 / 188, then docs/images/connect.png right half."},
+{"id":"05_motor","chapter":"Inside the FPGA: the motor","lines":[
+ "A direct current motor can be described with three short equations. The first one says how the current changes: the applied voltage, minus the loss in the winding, minus the voltage that the turning motor produces itself.",
+ "The second one says how the speed changes: the torque of the current, minus the load and the friction. The third one adds up the speed, and gives the angle.",
+ "The FPGA solves these equations once every microsecond. Eight multiplications are needed for one step. All of them share one single multiplier, one after the other. That takes twenty one clock cycles, and one hundred are available.",
+ "Compared with a very precise calculation on a computer, the error stays below eleven point one milliamperes, and below zero point zero seven radians per second."],
+ "visual":"The three equations from the README, terms highlighted while they are named. Then a 100-slot clock bar with the 8 multiplications (schedule in rtl/plant.v: issue slots 1,2,3,7,8,9,10,17; finished at 21)."},
+{"id":"06_sensors","chapter":"Inside the FPGA: the sensors","lines":[
+ "A controller never sees the true motor. It only sees sensors, and sensors are not perfect. So the FPGA also imitates the sensors.",
+ "The encoder has two lines that switch one after the other. The order tells the direction, and four thousand and ninety six steps make one turn. The current sensor has only twelve bits, and it can add noise.",
+ "And every sensor can be broken on purpose, with a switch, or with a mouse click on the monitor."],
+ "visual":"Quadrature signals A/B from a turning disc, forward and backward. A staircase (12 bit, 0.0156 A per step) over a smooth current curve, with noise switched on. Then the fault names of the monitor."},
+{"id":"07_control","chapter":"Inside the microcontroller: three loops","lines":[
+ "The controller is written in plain C, without an operating system and without libraries from the manufacturer. It consists of three loops, one inside the other.",
+ "The outer loop looks at the position, and asks for a speed. The middle loop looks at the speed, and asks for a current. The inner loop looks at the current, and sets the voltage.",
+ "Current changes fastest, so the inner loop runs ten thousand times per second. The other two run one thousand times per second.",
+ "The moment of measurement matters. The current goes up and down with every pulse. Exactly in the middle of a pulse it equals its average, and that is when the microcontroller asks for a measurement."],
+ "visual":"Three nested boxes position 1 kHz > speed 1 kHz > current 10 kHz. Then current ripple with PWM pulse and the sample point in the middle."},
+{"id":"08_cycle","chapter":"One control period, step by step","lines":[
+ "This recording comes from a logic analyzer, a separate device that watches the pins from outside. We look at one hundred microseconds.",
+ "First, the microcontroller raises the sample line. The FPGA measures, and sends six bytes. They arrive after about six microseconds, protected by a checksum.",
+ "Then the control step runs. It takes about six microseconds, at most seven point four. After about nineteen microseconds everything is finished, and the new voltage is set. The remaining eighty microseconds are reserve.",
+ "The analyzer confirms the rhythm: one hundred point zero one microseconds on average, and never more than a quarter of a microsecond away from that."],
+ "visual":"Real data: results/logic_steady.npz (24 MHz, channels in host/logic.py). Zoom from several periods into one, highlight SAMPLE, interrupt, control step. Numbers are in results/logic.json."},
+{"id":"09_faults","chapter":"Recognising failures","lines":[
+ "Now the most important job: noticing that something is wrong. The controller compares two opinions about the speed. One comes from the encoder. The other one is calculated from voltage and current.",
+ "If both disagree for too long, a sensor must be broken. If the encoder stands still, it is the encoder. Otherwise, it is reported as a sensor fault. Then the power stage is switched off.",
+ "Here the encoder is cut. The controller still sees the old position, so the real motor speeds up. After nine point three milliseconds the failure is recognised.",
+ "And here is the last moment, measured from outside: eighteen microseconds after the decisive measurement, the power stage is off."],
+ "visual":"results/direct_enc_freeze.npz: w and pos-derived speed, fault at tick 800, enable drops at tick 893. Then results/logic_fault.npz as in docs/images/logic_fault.png."},
+{"id":"10_monitor","chapter":"The picture without a computer","lines":[
+ "This picture is not made by a computer. The FPGA draws it itself, line by line, seventy two times per second, and sends it to a normal monitor.",
+ "The upper curve is the speed, the lower one is the current. On the right you see the rotor, the numbers, and what the microcontroller reports. First a load pulls on the motor, then the encoder is cut, and finally the rotor is jammed.",
+ "A jammed rotor is hard to judge, because a high current is also normal when a motor starts. So the controller waits a quarter of a second at the current limit, before it switches off."],
+ "visual":"video/material/scope.mp4 full screen (800x600, 14.5 s, slowed down 20 times: say so on screen; computed from the Verilog with recorded hardware data). Freeze and mark the areas while they are named."},
+{"id":"11_exact","chapter":"Proof, bit by bit","lines":[
+ "How do you know that the simulation in the FPGA is right? For this there is a second mode. The boards exchange messages over U.S.B., and the motor waits for each answer. This is slower than real time, but nothing depends on timing any more.",
+ "The same test also runs completely on a computer, and then every value is compared. In twenty two thousand six hundred control periods, not a single bit was different.",
+ "In real time, small differences are normal, because the two boards have their own clocks. Even so, the measured speed stays within two radians per second of the simulation in all tests, except with the dead current sensor, where the loop oscillates."],
+ "visual":"video/material/dashboard.mp4 (events in dashboard.json) for the USB mode, then docs/images/direct_speed.png redrawn from results/direct_speed.npz (measured over simulated)."},
+{"id":"12_bugs","chapter":"Mistakes that the test bench found","lines":[
+ "A test bench is only useful if it finds mistakes. This one found several in its own controller.",
+ "When the current sensor died, the first version did not notice it, and the current swung between plus twenty and minus twenty eight amperes. The warning counter was reset every time the error crossed zero.",
+ "The second mistake only appeared in real time. A broken encoder was detected, but sometimes it got the wrong name. The reason: the program checked for movement only at fixed moments. Now it measures the time since the last movement, and three hundred out of three hundred test cases are named correctly."],
+ "visual":"docs/images/dead_sensor.png idea (redraw: before = simulation of the first version, after = results/adc_zero.npz). Then a time line with fixed 5 ms marks versus 'time since last movement'."},
+{"id":"13_results","chapter":"Results and limits","lines":[
+ "The results on the real boards: all nine scenarios in real time passed, and all thirteen in the exact mode. In a two minute endurance run, one point two million control periods passed without one damaged message.",
+ "And the limits: the motor is a model with constant values. No real motor was driven. The direct connection was tested for minutes, not for days. And a real drive also needs a switch-off in hardware, because with a dead sensor, high currents flow before the software reacts."],
+ "visual":"Two columns: results (from results/direct.json and results/summary.json) and limits. Equal size, limits not hidden."},
+{"id":"14_end","chapter":"Try it yourself","lines":[
+ "Everything is on GitHub: the hardware description, the C code, the tests, all measurements, and a three dimensional viewer for the plug positions. Most of it also runs without any board. Thank you for watching."],
+ "visual":"github.com/Omerfarukakbay/Personal_Projects, Vibe Coding / Motor Control HIL on Basys 3 and Tiva C. 'Vibe-coded with Claude Code. Voice: Piper, synthetic.'"}
+]
