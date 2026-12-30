@@ -1,0 +1,34 @@
+   915.94 s  ECU says: too fast (130.6 km/h)
+   919.00 s  ECU says: ok (126.6 km/h)
+   926.76 s  engine: silent
+   926.86 s  fault memory: 0759020dc100000d
+   931.48 s  engine: ok
+   931.86 s  fault memory: 0759020dc100000c
+   933.71 s  engine: counter frozen
+   933.86 s  fault memory: 100b59020dc10000
+   934.84 s  engine: ok
+   937.44 s  brakes: counter frozen
+   937.50 s  ECU says: no speed (100.6 km/h)
+   937.86 s  fault memory: 100f59020dc10000
+   941.20 s  brakes: ok
+   941.26 s  ECU says: ok (100.6 km/h)
+   945.18 s  ECU says: no speed (100.6 km/h)
+   945.20 s  brakes: silent
+   945.36 s  fault memory: 101359020dc10000
+   946.84 s  brakes: ok
+   946.90 s  ECU says: ok (100.6 km/h)
+   949.70 s  bits are being disturbed
+   955.28 s  engine: wrong CRC
+   958.39 s  engine: ok
+   959.74 s  bits are being disturbed
+   962.26 s  ECU says: no speed (100.6 km/h)
+   962.30 s  ECU says: ok (100.6 km/h)
+   962.36 s  fault memory: 101759020dc10000
+   963.74 s  brakes: wrong CRC
+   963.80 s  ECU says: no speed (100.6 km/h)
+   966.80 s  brakes: ok
+   966.88 s  ECU says: ok (100.6 km/h)
+   978.68 s  ECU says: too fast (130.4 km/h)
+   990.66 s  ECU says: ok (124.0 km/h)
+   994.11 s  clear faults clicked
+   994.36 s  fault memory: 0359020dcccccccc

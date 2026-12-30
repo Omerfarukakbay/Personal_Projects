@@ -90,6 +90,7 @@ Projects built together with an AI assistant (Claude).
 | Project | What it covers |
 |---|---|
 | [Motor Control HIL on Basys 3 and Tiva C](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C) | Hardware-in-the-loop motor test bench: the FPGA simulates a DC motor in 1 µs steps, the Tiva C, plugged straight into it, controls it in real time in bare-metal C — fault injection, live VGA scope drawn by the FPGA, checked with a logic analyzer and bit-exact against simulation, [video](./Vibe%20Coding/Motor%20Control%20HIL%20on%20Basys%203%20and%20Tiva%20C/video/motor_hil.mp4) |
+| [CAN Car Network on Basys 3 and Tiva C](./Vibe%20Coding/CAN%20Car%20Network%20on%20Basys%203%20and%20Tiva%20C) | A small car network: own CAN controller in Verilog, a control unit in bare-metal C with diagnosis (UDS, ISO-TP), fault injection of single bits, live VGA bus monitor with mouse control — tested on both boards against udsoncan, python-can-isotp and sigrok's CAN decoder |
 
 ### 📜 [Certificates](./Certificates)
 

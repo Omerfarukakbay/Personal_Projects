@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-30 08:24",
+ "failed": 0,
+ "tests": [
+  {
+   "test": "6,000 frames in bursts: the ECU received every one",
+   "ok": true,
+   "info": "6000 sent + 267 from the car, ECU counted 6270, 4034 per second"
+  },
+  {
+   "test": "no error on the bus, nothing overwritten",
+   "ok": true,
+   "info": "about 95 % bus load"
+  },
+  {
+   "test": "status messages of the ECU: CRC right, none missing",
+   "ok": true,
+   "info": "89 messages"
+  },
+  {
+   "test": "1269 frames on the real wire decoded, compared with the FPGA's log",
+   "ok": true,
+   "info": "0 differences, 0.63 s recorded"
+  },
+  {
+   "test": "vehicle number (17 bytes, several frames)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "software version",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "speed and engine values from the car",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "unknown identifier 0x31, writing in the default session 0x7F",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "writing while locked 0x33",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "wrong key 0x35",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "limit written with the right key, used at once",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "limit out of range 0x31",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "answers of 58 bytes with 5 flow control settings",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "300 requests: time from request to answer",
+   "ok": true,
+   "info": "middle 0.25 ms, longest 0.48 ms, allowed 50 ms",
+   "ms": [
+    0.2459999999473439,
+    0.2460000000041873,
+    0.48399999997172927
+   ]
+  },
+  {
+   "test": "90 km/h, limit 100: valid, no warning",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "warning above 100.00, off below 98.00 km/h",
+   "ok": true,
+   "info": "[0, 1, 1, 1, 1, 0, 0]"
+  },
+  {
+   "test": "time from the speed message to the warning on the bus",
+   "ok": true,
+   "info": "longest 11.1 ms, status is sent every 20 ms"
+  },
+  {
+   "test": "engine messages missing: value not trusted, right fault stored, other value still valid",
+   "ok": true,
+   "info": "noticed after 64 ms"
+  },
+  {
+   "test": "brake messages missing: value not trusted, right fault stored, other value still valid",
+   "ok": true,
+   "info": "noticed after 106 ms"
+  },
+  {
+   "test": "engine CRC wrong: value not trusted, right fault stored, other value still valid",
+   "ok": true,
+   "info": "noticed after 46 ms"
+  },
+  {
+   "test": "brake CRC wrong: value not trusted, right fault stored, other value still valid",
+   "ok": true,
+   "info": "noticed after 66 ms"
+  },
+  {
+   "test": "engine counter stands still: value not trusted, right fault stored, other value still valid",
+   "ok": true,
+   "info": "noticed after 46 ms"
+  },
+  {
+   "test": "brake counter stands still: value not trusted, right fault stored, other value still valid",
+   "ok": true,
+   "info": "noticed after 86 ms"
+  },
+  {
+   "test": "reset: back on the bus, limit and stored fault survive",
+   "ok": true,
+   "info": "first message 39 ms after the answer"
+  },
+  {
+   "test": "session ends after 5 s of silence",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "one inverted bit in 17 places of the ECU's frame: noticed, repeated, nothing lost or doubled",
+   "ok": true,
+   "info": "ECU counted 17 errors"
+  },
+  {
+   "test": "last bit of the frame: the sender repeats it, the receiver has it already (doubled, as the standard says)",
+   "ok": true,
+   "info": "[7, 7, 8, 9, 10]"
+  },
+  {
+   "test": "the same places in a request: answered exactly once",
+   "ok": true,
+   "info": "[]"
+  },
+  {
+   "test": "Tiva C: bus-off after exactly 32 errors, comes back alone, fault stored",
+   "ok": true,
+   "info": "32 errors in 3.5 ms, silent for 54 ms, counter before 0, bus-off +1, faults ['0xc07300']"
+  },
+  {
+   "test": "other nodes were not affected",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "test": "our controller: the same 32 errors, then sent after 128 x 11 free bits",
+   "ok": true,
+   "info": "3.2 ms, silent for 3.1 ms"
+  },
+  {
+   "test": "31 errors are not enough: counter 248, then minus 1",
+   "ok": true,
+   "info": "247"
+  },
+  {
+   "test": "without acknowledge the ECU keeps trying, but never switches itself off (counter stays at 128)",
+   "ok": true,
+   "info": "counter 127 just afterwards"
+  },
+  {
+   "test": "every request answered correctly, in time (FPGA clock)",
+   "ok": true,
+   "info": "29038 requests, longest 0.71 ms"
+  },
+  {
+   "test": "every status message arrived once and in order",
+   "ok": true,
+   "info": "30015 messages"
+  },
+  {
+   "test": "nothing lost on the way to the PC, no message overwritten, no bus-off",
+   "ok": true,
+   "info": "323327 frames, 29038 disturbed bits"
+  },
+  {
+   "test": "no fault stored by mistake",
+   "ok": true,
+   "info": "{}"
+  },
+  {
+   "test": "computing time of the ECU",
+   "ok": true,
+   "info": "interrupt at most 1.9 us, main loop at most 129 us"
+  }
+ ]
+}
