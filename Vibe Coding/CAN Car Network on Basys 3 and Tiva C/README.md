@@ -6,7 +6,24 @@ other participants, faults on demand, and a bus monitor on the VGA screen.
 **Result:** both boards talk over a real CAN bus. In a 10-minute test with 29,038 deliberately disturbed bits, no message was lost and every diagnostic request was answered correctly.
 The bus runs without a PC; the FPGA draws the live monitor, and a USB mouse breaks and repairs things.
 
-*A vibe-coding project: made by Claude (AI) for Ömer Faruk Akbay in December 2026. A video will follow.*
+*A vibe-coding project: made by Claude (AI) for Ömer Faruk Akbay in December 2026. [Explanation video, 8:48](video/can_network.mp4).*
+
+Chapters of the video:
+
+- 0:00 What this is
+- 0:39 Who does what
+- 1:24 Two boards, two cables
+- 1:50 One message, bit by bit
+- 2:35 When two want to speak
+- 3:12 Listening at the right moment
+- 3:48 What happens when a bit is wrong
+- 4:28 The control unit: trust nobody
+- 5:05 Talking to the workshop
+- 5:44 The live monitor
+- 6:12 Breaking things
+- 6:58 What was measured
+- 7:40 The bugs
+- 8:19 Limits and end
 
 ## The monitor
 
