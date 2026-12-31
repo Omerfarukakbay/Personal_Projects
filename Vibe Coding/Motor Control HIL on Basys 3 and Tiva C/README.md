@@ -6,7 +6,24 @@
 
 *The FPGA draws this picture itself on a VGA monitor. A jammed rotor was recognised and switched off after 258 ms (picture computed from the Verilog with recorded hardware data).*
 
-[▶ Video of the first version](video/motor_hil.mp4) (3 minutes; it shows the USB mode, before the boards were plugged together. A longer one is planned.)
+[▶ The long explanation video](video/motor_hil_explained.mp4) (9:11, synthetic voice). Chapters:
+
+- 0:00 What this is
+- 0:39 Why test without a motor
+- 1:18 Who does what
+- 1:56 Plugging two boards together
+- 2:48 Inside the FPGA: the motor
+- 3:38 Inside the FPGA: the sensors
+- 4:08 Inside the microcontroller: three loops
+- 4:51 One control period, step by step
+- 5:38 Recognising failures
+- 6:24 The picture without a computer
+- 7:00 Proof, bit by bit
+- 7:43 Mistakes that the test bench found
+- 8:22 Results and limits
+- 8:54 Try it yourself
+
+[▶ Video of the first version](video/motor_hil.mp4) (3 minutes; it shows the USB mode, before the boards were plugged together.)
 
 > **This is a vibe-coding project.** The code, tests, documentation and video were written by an AI (Claude Opus 5.6 in Claude Code),
 > working on its own on the connected boards after short briefings by Ömer Faruk Akbay, who also had the idea of plugging the boards together directly. It extends the hand-written FPGA projects
